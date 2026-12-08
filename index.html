@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Typist — Kelime Zindanı (test sürümü)</title>
+<meta name="claude:search" content="A roguelike typing game in the browser: type the words on approaching dungeon monsters to destroy them, pick a power-up after each room and face a boss every fifth room. Supports ten languages, a language-learning mode where you type the translation, topic word packs and a proverb mode. Dark dungeon look with glowing monsters; a typing shooter in the spirit of classic typing tutors.">
+
+<style>
+:root{--bg:#0b0d12;--panel:#151923;--line:#2a3142;--text:#e8ecf4;--dim:#8a93a6;--accent:#ffb547;--good:#5ee0a0;--bad:#ff5d6c;--ice:#8fd3ff}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow:hidden}
+canvas{display:block;position:fixed;inset:0;width:100%;height:100%}
+.overlay{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(5,6,10,.78);backdrop-filter:blur(3px);z-index:10;overflow:auto;padding:24px}
+.hidden{display:none!important}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:28px 30px;max-width:780px;width:100%;margin:auto}
+h1{margin:0;font-size:44px;letter-spacing:.01em;font-family:Consolas,"DejaVu Sans Mono",monospace}
+h1 span{color:var(--accent)}
+h2{margin:0 0 6px;font-size:26px}
+.sub{color:var(--dim);margin:6px 0 0;font-size:15px;line-height:1.5}
+.tag{display:inline-block;font-size:11px;background:#2a3142;color:var(--accent);padding:3px 9px;border-radius:999px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:10px}
+.row{margin-top:20px}
+.label{font-size:12px;text-transform:uppercase;letter-spacing:.12em;color:var(--dim);margin-bottom:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:#1d2230;border:1px solid var(--line);color:var(--text);padding:8px 13px;border-radius:999px;cursor:pointer;font:inherit;font-size:14px}
+.chip:hover{border-color:#4a5470}
+.chip.on{background:var(--accent);color:#1a1200;border-color:var(--accent);font-weight:600}
+.desc{color:var(--dim);font-size:14px;margin-top:10px;min-height:20px}
+.check{display:flex;gap:10px;align-items:center;color:var(--text);font-size:14px;cursor:pointer}
+.check input{width:18px;height:18px;accent-color:var(--accent)}
+.actions{display:flex;gap:12px;align-items:center;margin-top:24px;flex-wrap:wrap}
+.btn{background:var(--accent);color:#1a1200;border:0;padding:13px 22px;border-radius:10px;font-weight:700;font-size:16px;cursor:pointer;font-family:inherit}
+.btn.ghost{background:transparent;color:var(--text);border:1px solid var(--line)}
+.key{display:inline-block;border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:0 7px;font-family:Consolas,monospace;font-size:12px;color:var(--dim);background:#11141c}
+.help{color:var(--dim);font-size:13px;line-height:1.8}
+.upg{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+.upg button{text-align:left;background:#1d2230;border:1px solid var(--line);border-radius:12px;padding:16px;color:var(--text);cursor:pointer;font:inherit;display:flex;flex-direction:column;gap:8px}
+.upg button:hover{border-color:var(--accent);transform:translateY(-2px)}
+.upg b{font-size:16px}
+.upg small{color:var(--dim);font-size:13px;line-height:1.45}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
+.stat{background:#1d2230;border-radius:10px;padding:12px}
+.stat div{color:var(--dim);font-size:12px;text-transform:uppercase;letter-spacing:.08em}
+.stat b{font-size:22px;font-family:Consolas,monospace}
+.missed{margin-top:14px;max-height:180px;overflow:auto;font-size:14px;line-height:1.8;columns:2}
+.missed span{color:var(--accent)}
+@media (max-width:640px){.upg,.stats{grid-template-columns:1fr}.missed{columns:1}h1{font-size:34px}}
+</style>
+</head>
+<body>
+<canvas id="game"></canvas>
+
+<!-- MENU -->
+<div id="menu" class="overlay">
+  <div class="card">
+    <div class="tag">Test sürümü</div>
+    <h1>typ<span>.</span>ist</h1>
+    <p class="sub">Kelime zindanına in. Düşmanların üzerindeki kelimeyi yazarak onları yok et, her odadan sonra bir güç seç, her 5. odada boss seni bekliyor.</p>
+
+    <div class="row"><div class="label">Mod</div><div class="chips" id="modeChips"></div><div class="desc" id="modeDesc"></div></div>
+    <div class="row" id="langRow"><div class="label">Oyun dili</div><div class="chips" id="langChips"></div></div>
+    <div class="row hidden" id="srcRow"><div class="label">Bildiğim dil (ekranda görünen)</div><div class="chips" id="srcChips"></div></div>
+    <div class="row hidden" id="tgtRow"><div class="label">Öğrendiğim dil (yazacağım)</div><div class="chips" id="tgtChips"></div></div>
+    <div class="row hidden" id="packRow"><div class="label">Konu paketi</div><div class="chips" id="packChips"></div></div>
+    <div class="row"><label class="check"><input type="checkbox" id="tolerant" checked> Aksan esnekliği (é = e, ş = s, ı = i … klavyende özel harf yoksa açık bırak)</label></div>
+
+    <div class="actions">
+      <button class="btn" id="startBtn">Zindana gir</button>
+      <span class="help"><span class="key">Enter</span> ile de başlar</span>
+    </div>
+    <div class="row help">
+      <span class="key">harfler</span> hedefe kilitlen ve yaz &nbsp;·&nbsp;
+      <span class="key">Enter</span> Buz Novası (herkesi dondurur) &nbsp;·&nbsp;
+      <span class="key">Esc</span> hedefi bırak / duraklat
+      <div id="best"></div>
+    </div>
+  </div>
+</div>
+
+<!-- UPGRADE -->
+<div id="upgrade" class="overlay hidden">
+  <div class="card">
+    <div class="tag" id="upTag">Oda temizlendi</div>
+    <h2 id="upTitle">Bir güç seç</h2>
+    <p class="sub" id="upSub"></p>
+    <div class="upg" id="upCards"></div>
+    <p class="help" style="margin-top:14px"><span class="key">1</span> <span class="key">2</span> <span class="key">3</span> tuşlarıyla da seçebilirsin</p>
+  </div>
+</div>
+
+<!-- PAUSE -->
+<div id="pause" class="overlay hidden">
+  <div class="card" style="max-width:420px;text-align:center">
+    <h2>Duraklatıldı</h2>
+    <p class="sub"><span class="key">Esc</span> ile devam et</p>
+    <div class="actions" style="justify-content:center">
+      <button class="btn" id="resumeBtn">Devam</button>
+      <button class="btn ghost" id="quitBtn">Ana menü</button>
+    </div>
+  </div>
+</div>
+
+<!-- GAME OVER -->
+<div id="over" class="overlay hidden">
+  <div class="card">
+    <div class="tag">Zindan seni yuttu</div>
+    <h2 id="overTitle">Oyun bitti</h2>
+    <p class="sub" id="overSub"></p>
+    <div class="stats" id="overStats"></div>
+    <div id="overMissed"></div>
+    <div class="actions">
+      <button class="btn" id="againBtn">Tekrar dene</button>
+      <button class="btn ghost" id="menuBtn">Ana menü</button>
+      <span class="help"><span class="key">Enter</span> tekrar · <span class="key">Esc</span> menü</span>
+    </div>
+  </div>
+</div>
+
+<script>
+"use strict";
+const store={get(k){try{return localStorage.getItem(k);}catch(e){return null;}},set(k,v){try{localStorage.setItem(k,v);}catch(e){}}};
+/* ================= DATA ================= */
+const LANGS=[
+  {code:'tr',name:'Türkçe',locale:'tr'},
+  {code:'en',name:'English',locale:'en'},
+  {code:'de',name:'Deutsch',locale:'de'},
+  {code:'es',name:'Español',locale:'es'},
+  {code:'fr',name:'Français',locale:'fr'},
+  {code:'it',name:'Italiano',locale:'it'},
+  {code:'pt',name:'Português',locale:'pt'},
+  {code:'nl',name:'Nederlands',locale:'nl'},
+  {code:'pl',name:'Polski',locale:'pl'},
+  {code:'ru',name:'Русский',locale:'ru'},
+];
+const LANG_BY=Object.fromEntries(LANGS.map((l,i)=>[l.code,{...l,i}]));
+
+// tr | en | de | es | fr | it | pt | nl | pl | ru
+const CONCEPTS=`su|water|Wasser|agua|eau|acqua|água|water|woda|вода
+ateş|fire|Feuer|fuego|feu|fuoco|fogo|vuur|ogień|огонь
+ev|house|Haus|casa|maison|casa|casa|huis|dom|дом
+kitap|book|Buch|libro|livre|libro|livro|boek|książka|книга
+kedi|cat|Katze|gato|chat|gatto|gato|kat|kot|кошка
+köpek|dog|Hund|perro|chien|cane|cão|hond|pies|собака
+elma|apple|Apfel|manzana|pomme|mela|maçã|appel|jabłko|яблоко
+ekmek|bread|Brot|pan|pain|pane|pão|brood|chleb|хлеб
+güneş|sun|Sonne|sol|soleil|sole|sol|zon|słońce|солнце
+ay|moon|Mond|luna|lune|luna|lua|maan|księżyc|луна
+yıldız|star|Stern|estrella|étoile|stella|estrela|ster|gwiazda|звезда
+deniz|sea|Meer|mar|mer|mare|mar|zee|morze|море
+dağ|mountain|Berg|montaña|montagne|montagna|montanha|berg|góra|гора
+ağaç|tree|Baum|árbol|arbre|albero|árvore|boom|drzewo|дерево
+çiçek|flower|Blume|flor|fleur|fiore|flor|bloem|kwiat|цветок
+kılıç|sword|Schwert|espada|épée|spada|espada|zwaard|miecz|меч
+kalkan|shield|Schild|escudo|bouclier|scudo|escudo|schild|tarcza|щит
+ejderha|dragon|Drache|dragón|dragon|drago|dragão|draak|smok|дракон
+kale|castle|Burg|castillo|château|castello|castelo|kasteel|zamek|замок
+kapı|door|Tür|puerta|porte|porta|porta|deur|drzwi|дверь
+anahtar|key|Schlüssel|llave|clé|chiave|chave|sleutel|klucz|ключ
+altın|gold|Gold|oro|or|oro|ouro|goud|złoto|золото
+gece|night|Nacht|noche|nuit|notte|noite|nacht|noc|ночь
+gün|day|Tag|día|jour|giorno|dia|dag|dzień|день
+zaman|time|Zeit|tiempo|temps|tempo|tempo|tijd|czas|время
+yol|path|Weg|camino|chemin|cammino|caminho|pad|ścieżka|путь
+arkadaş|friend|Freund|amigo|ami|amico|amigo|vriend|przyjaciel|друг
+el|hand|Hand|mano|main|mano|mão|hand|ręka|рука
+kafa|head|Kopf|cabeza|tête|testa|cabeça|hoofd|głowa|голова
+okul|school|Schule|escuela|école|scuola|escola|school|szkoła|школа
+şehir|city|Stadt|ciudad|ville|città|cidade|stad|miasto|город
+kral|king|König|rey|roi|re|rei|koning|król|король
+kraliçe|queen|Königin|reina|reine|regina|rainha|koningin|królowa|королева
+savaş|war|Krieg|guerra|guerre|guerra|guerra|oorlog|wojna|война
+barış|peace|Frieden|paz|paix|pace|paz|vrede|pokój|мир
+büyü|magic|Magie|magia|magie|magia|magia|magie|magia|магия
+gölge|shadow|Schatten|sombra|ombre|ombra|sombra|schaduw|cień|тень
+ışık|light|Licht|luz|lumière|luce|luz|licht|światło|свет
+rüzgar|wind|Wind|viento|vent|vento|vento|wind|wiatr|ветер
+buz|ice|Eis|hielo|glace|ghiaccio|gelo|ijs|lód|лёд
+taş|stone|Stein|piedra|pierre|pietra|pedra|steen|kamień|камень
+kuş|bird|Vogel|pájaro|oiseau|uccello|pássaro|vogel|ptak|птица
+balık|fish|Fisch|pez|poisson|pesce|peixe|vis|ryba|рыба
+at|horse|Pferd|caballo|cheval|cavallo|cavalo|paard|koń|лошадь
+yemek|food|Essen|comida|nourriture|cibo|comida|eten|jedzenie|еда
+süt|milk|Milch|leche|lait|latte|leite|melk|mleko|молоко
+kırmızı|red|rot|rojo|rouge|rosso|vermelho|rood|czerwony|красный
+mavi|blue|blau|azul|bleu|blu|azul|blauw|niebieski|синий
+yeşil|green|grün|verde|vert|verde|verde|groen|zielony|зелёный
+siyah|black|schwarz|negro|noir|nero|preto|zwart|czarny|чёрный
+küçük|small|klein|pequeño|petit|piccolo|pequeno|klein|mały|маленький
+hızlı|fast|schnell|rápido|rapide|veloce|rápido|snel|szybki|быстрый
+güçlü|strong|stark|fuerte|fort|forte|forte|sterk|silny|сильный
+orman|forest|Wald|bosque|forêt|foresta|floresta|bos|las|лес
+nehir|river|Fluss|río|rivière|fiume|rio|rivier|rzeka|река
+hazine|treasure|Schatz|tesoro|trésor|tesoro|tesouro|schat|skarb|сокровище
+canavar|monster|Monster|monstruo|monstre|mostro|monstro|monster|potwór|чудовище
+kahraman|hero|Held|héroe|héros|eroe|herói|held|bohater|герой
+zindan|dungeon|Kerker|mazmorra|donjon|prigione|masmorra|kerker|loch|темница
+iksir|potion|Trank|poción|potion|pozione|poção|drankje|eliksir|зелье
+kemik|bone|Knochen|hueso|os|osso|osso|bot|kość|кость
+ruh|soul|Seele|alma|âme|anima|alma|ziel|dusza|душа
+bilgelik|wisdom|Weisheit|sabiduría|sagesse|saggezza|sabedoria|wijsheid|mądrość|мудрость
+cesaret|courage|Mut|valor|courage|coraggio|coragem|moed|odwaga|смелость
+yolculuk|journey|Reise|viaje|voyage|viaggio|viagem|reis|podróż|путешествие
+pencere|window|Fenster|ventana|fenêtre|finestra|janela|raam|okno|окно
+masa|table|Tisch|mesa|table|tavolo|mesa|tafel|stół|стол
+sandalye|chair|Stuhl|silla|chaise|sedia|cadeira|stoel|krzesło|стул
+bilgisayar|computer|Computer|ordenador|ordinateur|computer|computador|computer|komputer|компьютер`.trim().split('\n').map(l=>l.split('|'));
+
+const PROVERBS={
+  tr:['damlaya damlaya göl olur','sakla samanı gelir zamanı','ak akçe kara gün içindir','bin bilsen de bir bilene danış'],
+  en:['practice makes perfect','actions speak louder than words','better late than never','knowledge is power'],
+  de:['Übung macht den Meister','Morgenstund hat Gold im Mund','aller Anfang ist schwer','Ende gut alles gut'],
+  es:['poco a poco se va lejos','más vale tarde que nunca','querer es poder','el saber no ocupa lugar'],
+  fr:["petit à petit l'oiseau fait son nid",'mieux vaut tard que jamais',"vouloir c'est pouvoir",'après la pluie le beau temps'],
+  it:['chi va piano va sano e va lontano','meglio tardi che mai','volere è potere',"l'unione fa la forza"],
+  pt:['devagar se vai ao longe','mais vale tarde do que nunca','querer é poder','a união faz a força'],
+  nl:['oefening baart kunst','beter laat dan nooit','eendracht maakt macht','wie niet waagt die niet wint'],
+  pl:['ćwiczenie czyni mistrza','lepiej późno niż wcale','kto pyta nie błądzi','nie od razu Kraków zbudowano'],
+  ru:['повторение мать учения','лучше поздно чем никогда','тише едешь дальше будешь','век живи век учись'],
+};
+
+const PACKS={
+  software:{name:'Yazılım terimleri (EN)',lang:'en',words:'bug|code|loop|array|class|cache|merge|commit|branch|server|python|syntax|kernel|binary|string|integer|boolean|pointer|runtime|deploy|browser|network|compiler|function|variable|database|protocol|interface|framework|recursion|algorithm|javascript|encryption|repository|dependency'.split('|')},
+  academic:{name:'IELTS / YDS akademik (EN)',lang:'en',words:'vary|issue|occur|period|method|theory|factor|assess|assume|derive|benefit|concept|context|require|respond|acquire|analyse|crucial|evident|indicate|identify|involve|research|estimate|abundant|accurate|adequate|approach|criteria|economy|establish|principle|structure|specific|interpret|individual|consistent|constitute|distribute|legislation|significant|environment'.split('|')},
+};
+
+const MODES=[
+  {v:'classic',label:'Klasik',desc:'Seçtiğin dilde kelimeler. Katlar ilerledikçe kelimeler uzar.'},
+  {v:'learn',label:'Dil öğren',desc:'Düşmanın üstünde bildiğin dildeki kelime çıkar, öğrendiğin dildeki karşılığını yazarsın. Yaklaşan düşmanın cevabı görünür hale gelir.'},
+  {v:'pack',label:'Konu paketi',desc:'Belirli bir alanın kelimeleri: yazılım ya da IELTS/YDS akademik kelimeler.'},
+  {v:'text',label:'Kısa metin',desc:'Kelimelerin arasına atasözleri karışır, bosslar tamamen cümlelerden oluşur. Zor mod.'},
+];
+
+const ROOMS_PER_FLOOR=5; // 4 normal + 1 boss
+const FLOOR_HUES=[215,275,150,25,330,190];
+const MONO='Consolas,"DejaVu Sans Mono","Courier New",monospace';
+const TAU=Math.PI*2;
+
+/* ================= SETTINGS / MENU ================= */
+const S=JSON.parse(store.get('typist.settings')||'null')||{mode:'classic',lang:'tr',src:'tr',tgt:'en',pack:'software',tolerant:true};
+let screen='menu';
+const $=id=>document.getElementById(id);
+
+function chipGroup(el,items,cur,set){
+  el.innerHTML='';
+  for(const it of items){
+    const b=document.createElement('button');
+    b.className='chip'+(cur===it.v?' on':'');
+    b.textContent=it.label;
+    b.onclick=()=>{set(it.v);b.blur();renderMenu();};
+    el.appendChild(b);
+  }
+}
+function renderMenu(){
+  if(S.src===S.tgt) S.tgt=S.src==='en'?'tr':'en';
+  const L=LANGS.map(l=>({v:l.code,label:l.name}));
+  chipGroup($('modeChips'),MODES,S.mode,v=>S.mode=v);
+  $('modeDesc').textContent=MODES.find(m=>m.v===S.mode).desc;
+  chipGroup($('langChips'),L,S.lang,v=>S.lang=v);
+  chipGroup($('srcChips'),L,S.src,v=>S.src=v);
+  chipGroup($('tgtChips'),L.filter(l=>l.v!==S.src),S.tgt,v=>S.tgt=v);
+  chipGroup($('packChips'),Object.entries(PACKS).map(([k,p])=>({v:k,label:p.name})),S.pack,v=>S.pack=v);
+  $('langRow').classList.toggle('hidden',!(S.mode==='classic'||S.mode==='text'));
+  $('srcRow').classList.toggle('hidden',S.mode!=='learn');
+  $('tgtRow').classList.toggle('hidden',S.mode!=='learn');
+  $('packRow').classList.toggle('hidden',S.mode!=='pack');
+  $('tolerant').checked=S.tolerant;
+  const b=+store.get(bestKey())||0;
+  $('best').textContent=b?`Bu ayarda en iyi skorun: ${b.toLocaleString('tr-TR')}`:'';
+  store.set('typist.settings',JSON.stringify(S));
+}
+$('tolerant').onchange=e=>{S.tolerant=e.target.checked;renderMenu();};
+function bestKey(){return 'typist.best.'+S.mode+'.'+(S.mode==='learn'?S.src+'-'+S.tgt:S.mode==='pack'?S.pack:S.lang);}
+function modeLabel(){
+  if(S.mode==='learn') return LANG_BY[S.src].name+' → '+LANG_BY[S.tgt].name;
+  if(S.mode==='pack') return PACKS[S.pack].name;
+  return LANG_BY[S.lang].name+(S.mode==='text'?' · kısa metin':'');
+}
+
+/* ================= CANVAS ================= */
+const cv=$('game'),ctx=cv.getContext('2d');
+let W=0,H=0,DPR=1;
+function resize(){DPR=Math.min(2,window.devicePixelRatio||1);W=innerWidth;H=innerHeight;cv.width=W*DPR;cv.height=H*DPR;ctx.setTransform(DPR,0,0,DPR,0,0);}
+addEventListener('resize',resize);resize();
+const playerPos=()=>({px:W/2,py:H-70});
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+const rand=(a,b)=>a+Math.random()*(b-a);
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+
+/* ================= GAME ================= */
+let G=null;
+const CHAR_MAP={'ı':'i','ł':'l','’':"'",'‘':"'",'`':"'",'ø':'o','æ':'ae'};
+function normChar(ch){
+  if(!ch) return '';
+  let c=ch.toLocaleLowerCase(G?G.locale:'en');
+  if(c==='’'||c==='‘') c="'";
+  if(S.tolerant){
+    if(c.charCodeAt(0)<0x400) c=c.normalize('NFD').replace(/[̀-ͯ]/g,'');
+    c=CHAR_MAP[c]||c;
+  }
+  return c;
+}
+
+function buildPool(){
+  let items;
+  if(S.mode==='learn'){
+    const a=LANG_BY[S.src].i,b=LANG_BY[S.tgt].i;
+    items=CONCEPTS.map(c=>({answer:c[b],prompt:c[a]}));
+  }else if(S.mode==='pack'){
+    items=PACKS[S.pack].words.map(w=>({answer:w,prompt:null}));
+  }else{
+    const i=LANG_BY[S.lang].i;
+    items=CONCEPTS.map(c=>({answer:c[i],prompt:null}));
+  }
+  // dedupe answers (e.g. "casa" in es/it/pt share; within one language duplicates like "magia")
+  const seen=new Set();items=items.filter(it=>{const k=it.answer.toLowerCase();if(seen.has(k))return false;seen.add(k);return true;});
+  return items.sort((x,y)=>Array.from(x.answer).length-Array.from(y.answer).length);
+}
+
+function newGame(){
+  const ansLang=S.mode==='learn'?S.tgt:S.mode==='pack'?PACKS[S.pack].lang:S.lang;
+  G={
+    mode:S.mode,locale:LANG_BY[ansLang].locale,floor:1,room:1,
+    hp:5,maxHp:5,novaMax:1,nova:1,shieldMax:0,shield:0,regen:0,mult:1,slow:1,chain:0,precise:false,hintAt:0.55,
+    upgrades:[],score:0,combo:0,maxCombo:0,correct:0,wrong:0,kills:0,playTime:0,
+    enemies:[],bullets:[],parts:[],floats:[],target:null,toSpawn:0,spawnTimer:0,bossPending:false,
+    freeze:0,shake:0,banner:null,missed:new Map(),learned:new Map(),recent:[],sentQueue:[],
+    state:'play',pool:buildPool(),
+  };
+  startRoom();
+}
+
+function startRoom(){
+  const g=G,boss=g.room===ROOMS_PER_FLOOR;
+  g.nova=g.novaMax;g.shield=g.shieldMax;
+  g.toSpawn=boss?3+g.floor:5+g.floor*2+g.room;
+  if(g.mode==='text') g.toSpawn=Math.ceil(g.toSpawn*0.7);
+  g.bossPending=boss;g.spawnTimer=1.8;g.target=null;
+  g.banner={text:boss?`KAT ${g.floor} — BOSS`:`KAT ${g.floor} — ODA ${g.room}`,t:2.2,max:2.2};
+  g.state='play';
+}
+
+function pickItem(){
+  const g=G,pool=g.pool;
+  const frac=Math.min(1,0.3+(g.floor-1)*0.2+(g.room-1)*0.05);
+  const max=Math.min(pool.length,Math.max(10,Math.floor(pool.length*frac)));
+  const used=new Set(g.enemies.map(e=>normChar(e.chars[e.progress])));
+  const active=new Set(g.enemies.map(e=>e.answer));
+  let it;
+  for(let i=0;i<50;i++){
+    it=pool[Math.floor(Math.random()*max)];
+    if(active.has(it.answer)||g.recent.includes(it.answer)) continue;
+    if(i<35&&used.has(normChar(Array.from(it.answer)[0]))) continue;
+    break;
+  }
+  g.recent.push(it.answer);if(g.recent.length>Math.min(14,max-4))g.recent.shift();
+  return it;
+}
+function pickSentence(){
+  const g=G;
+  if(!g.sentQueue.length) g.sentQueue=shuffle(PROVERBS[S.lang].slice());
+  return {answer:g.sentQueue.pop(),prompt:null};
+}
+
+function makeEnemy(item,boss){
+  const g=G,{px,py}=playerPos();
+  const chars=Array.from(item.answer);
+  const x=boss?W/2:rand(70,W-70),y=boss?90:-24;
+  const base=Math.max(5,13-(g.floor-1)*1.4-(g.room-1)*0.35);
+  const travel=boss?60:base*(1+Math.max(0,chars.length-6)*0.07);
+  const e={answer:item.answer,prompt:item.prompt,chars,progress:0,x,y,
+    speed:Math.hypot(px-x,py-y)/travel,r:boss?34:14,boss,phases:null,phase:0,
+    hue:(FLOOR_HUES[(g.floor-1)%FLOOR_HUES.length]+150+rand(-30,30))%360,flash:0,hint:false,dead:false,wob:rand(0,TAU)};
+  g.enemies.push(e);return e;
+}
+function spawnEnemy(){
+  const g=G;
+  const item=(g.mode==='text'&&Math.random()<0.45)?pickSentence():pickItem();
+  makeEnemy(item,false);
+}
+function spawnBoss(){
+  const g=G;let phases;
+  if(g.mode==='text'){phases=[pickSentence(),pickSentence(),pickSentence()];}
+  else{const top=shuffle(g.pool.slice(-Math.min(18,g.pool.length)));phases=top.slice(0,3);}
+  const e=makeEnemy(phases[0],true);e.phases=phases;
+}
+function setPhase(e,i){const p=e.phases[i];e.phase=i;e.answer=p.answer;e.prompt=p.prompt;e.chars=Array.from(p.answer);e.progress=0;e.hint=false;}
+
+/* ---------- typing ---------- */
+function distToPlayer(e){const {px,py}=playerPos();return Math.hypot(px-e.x,py-e.y);}
+function typeChar(ch){
+  const g=G,c=normChar(ch);
+  if(!g.target){
+    if(ch===' ') return;
+    let best=null;
+    for(const e of g.enemies){
+      if(e.dead||e.y<-10) continue;
+      if(normChar(e.chars[e.progress])===c&&(!best||distToPlayer(e)<distToPlayer(best))) best=e;
+    }
+    if(!best){miss(null);return;}
+    g.target=best;
+  }
+  const e=g.target;
+  if(normChar(e.chars[e.progress])===c){
+    e.progress++;g.correct++;g.combo++;g.maxCombo=Math.max(g.maxCombo,g.combo);
+    g.score+=Math.round(10*g.mult*(1+Math.min(g.combo,60)*0.025)*(1+(g.floor-1)*0.15));
+    e.flash=0.08;
+    const {px,py}=playerPos();g.bullets.push({x:px,y:py-26,e,tx:e.x,ty:e.y});
+    if(e.progress>=e.chars.length) complete(e,true);
+  }else miss(e);
+}
+function miss(e){
+  const g=G;g.wrong++;
+  if(!g.precise) g.combo=0;
+  if(e) e.flash=-0.15;
+  g.shake=Math.max(g.shake,0.12);
+}
+function complete(e,byPlayer){
+  const g=G;
+  if(g.mode==='learn'&&e.prompt) g.learned.set(e.prompt,e.answer);
+  if(e.boss&&e.phase<e.phases.length-1){
+    burst(e.x,e.y,`hsl(${e.hue},80%,65%)`,26);
+    g.floats.push(ft(e.x,e.y-50,`${e.phase+1}/${e.phases.length}`,'#ffb547',26));
+    setPhase(e,e.phase+1);
+    const {px,py}=playerPos(),d=Math.hypot(px-e.x,py-e.y);
+    e.x-=(px-e.x)/d*70;e.y-=(py-e.y)/d*70;
+    if(g.target===e) g.target=null;
+    return;
+  }
+  kill(e,byPlayer);
+}
+function kill(e,byPlayer){
+  const g=G;
+  e.dead=true;g.kills++;
+  if(g.target===e) g.target=null;
+  const bonus=Math.round(e.chars.length*15*g.mult*(e.boss?5:1));g.score+=bonus;
+  burst(e.x,e.y,`hsl(${e.hue},80%,65%)`,e.boss?60:18);
+  g.floats.push(ft(e.x,e.y-20,'+'+bonus,'#5ee0a0',e.boss?24:16));
+  if(byPlayer&&g.chain>0){
+    for(let n=0;n<g.chain;n++){
+      let best=null;
+      for(const o of g.enemies){if(o.dead||o.y<0||o.progress>=o.chars.length-1)continue;if(!best||distToPlayer(o)<distToPlayer(best))best=o;}
+      if(!best) break;
+      best.progress++;
+      if(best.chars[best.progress]===' ') best.progress++;
+      g.bullets.push({x:e.x,y:e.y,e:best,tx:best.x,ty:best.y,chain:true});
+    }
+  }
+}
+function useNova(){
+  const g=G;if(g.nova<=0||g.freeze>0)return;
+  g.nova--;g.freeze=3;
+  const {px,py}=playerPos();burst(px,py,'#8fd3ff',50,420);
+  g.floats.push(ft(px,py-60,'BUZ NOVASI','#8fd3ff',22));
+}
+function hitPlayer(e){
+  const g=G;e.dead=true;
+  if(g.target===e) g.target=null;
+  const {px,py}=playerPos();
+  if(g.mode==='learn'&&e.prompt){g.missed.set(e.prompt,e.answer);g.floats.push(ft(px,py-110,`${e.prompt} → ${e.answer}`,'#ffb547',26,2.8));}
+  if(g.shield>0){g.shield--;g.floats.push(ft(px,py-60,'Kalkan!','#8fd3ff',18));burst(px,py,'#8fd3ff',20);return;}
+  g.hp-=e.boss?3:1;g.combo=0;g.shake=0.45;
+  burst(px,py,'#ff5d6c',24);
+  if(g.hp<=0) gameOver();
+}
+
+/* ---------- fx ---------- */
+function ft(x,y,text,color,size,life=1.1){return {x,y,text,color,size,life,max:life};}
+function burst(x,y,color,n,sp=260){for(let i=0;i<n;i++){const a=rand(0,TAU),s=rand(40,sp);G.parts.push({x,y,vx:Math.cos(a)*s,vy:Math.sin(a)*s,life:rand(.3,.8),color});}}
+
+/* ---------- upgrades ---------- */
+const UPGRADES=[
+  {id:'heal',name:'Şifa İksiri',desc:'3 can yenile.',apply:g=>g.hp=Math.min(g.maxHp,g.hp+3),ok:g=>g.hp<g.maxHp},
+  {id:'maxhp',name:'Demir Yürek',desc:'+1 maksimum can, 1 can yenile.',apply:g=>{g.maxHp++;g.hp++;}},
+  {id:'slow',name:'Zaman Büyüsü',desc:'Tüm düşmanlar %12 daha yavaş.',apply:g=>g.slow*=0.88},
+  {id:'chain',name:'Zincir Şimşek',desc:'Her öldürmede en yakın düşmanın 1 harfi kendiliğinden yazılır. Birikir.',apply:g=>g.chain++},
+  {id:'nova',name:'Buz Novası+',desc:'Buz Novası şarjı +1 (Enter, her odada yenilenir).',apply:g=>{g.novaMax++;g.nova++;}},
+  {id:'shield',name:'Rün Kalkanı',desc:'Her odanın başında 1 darbeyi emen kalkan. Birikir.',apply:g=>{g.shieldMax++;g.shield++;}},
+  {id:'regen',name:'Yenilenme',desc:'Her oda sonunda 1 can yenile.',apply:g=>g.regen++},
+  {id:'mult',name:'Altın Dil',desc:'Puan çarpanı +%50.',apply:g=>g.mult+=0.5},
+  {id:'precise',name:'Sükûnet',desc:'Yanlış tuş artık komboyu sıfırlamaz.',unique:true,apply:g=>g.precise=true},
+  {id:'hint',name:'Kâhin Gözü',desc:'Cevaplar çok daha erken görünür.',unique:true,learnOnly:true,apply:g=>g.hintAt=0.3},
+];
+let upChoices=[];
+function roomCleared(){
+  const g=G,wasBoss=g.room===ROOMS_PER_FLOOR;
+  g.hp=Math.min(g.maxHp,g.hp+g.regen);
+  const bonus=Math.round(200*g.floor*g.mult);g.score+=bonus;
+  if(wasBoss){g.floor++;g.room=1;}else g.room++;
+  g.state='upgrade';g.target=null;
+  const pool=UPGRADES.filter(u=>!(u.unique&&g.upgrades.includes(u.name))&&!(u.learnOnly&&g.mode!=='learn')&&(!u.ok||u.ok(g)));
+  upChoices=shuffle(pool.slice()).slice(0,3);
+  $('upTag').textContent=wasBoss?'Boss yenildi!':'Oda temizlendi';
+  $('upTitle').textContent=wasBoss?`Kat ${g.floor}'e iniyorsun — bir güç seç`:'Bir güç seç';
+  $('upSub').textContent=`+${bonus} oda bonusu · Can ${g.hp}/${g.maxHp} · Sıradaki: Kat ${g.floor}, ${g.room===ROOMS_PER_FLOOR?'BOSS':'Oda '+g.room}`;
+  const box=$('upCards');box.innerHTML='';
+  upChoices.forEach((u,i)=>{
+    const b=document.createElement('button');
+    b.innerHTML=`<span class="key">${i+1}</span><b>${u.name}</b><small>${u.desc}</small>`;
+    b.onclick=()=>chooseUpgrade(i);box.appendChild(b);
+  });
+  $('upgrade').classList.remove('hidden');
+}
+function chooseUpgrade(i){
+  const u=upChoices[i];if(!u||!G||G.state!=='upgrade')return;
+  u.apply(G);G.upgrades.push(u.name);
+  $('upgrade').classList.add('hidden');
+  startRoom();
+}
+
+/* ---------- flow ---------- */
+function startGame(){
+  ['menu','over','pause','upgrade'].forEach(id=>$(id).classList.add('hidden'));
+  screen='game';newGame();
+}
+function toMenu(){
+  G=null;screen='menu';
+  ['over','pause','upgrade'].forEach(id=>$(id).classList.add('hidden'));
+  $('menu').classList.remove('hidden');renderMenu();
+}
+function pause(){if(G&&G.state==='play'){G.state='pause';$('pause').classList.remove('hidden');}}
+function resume(){if(G&&G.state==='pause'){G.state='play';$('pause').classList.add('hidden');}}
+function gameOver(){
+  const g=G;g.state='over';
+  const key=bestKey(),prev=+store.get(key)||0,isBest=g.score>prev;
+  if(isBest) store.set(key,g.score);
+  const acc=g.correct+g.wrong?Math.round(100*g.correct/(g.correct+g.wrong)):0;
+  const wpm=g.playTime>5?Math.round((g.correct/5)/(g.playTime/60)):0;
+  $('overTitle').textContent=isBest?'Yeni rekor!':'Oyun bitti';
+  $('overSub').textContent=`${modeLabel()} · Kat ${g.floor}, ${g.room===ROOMS_PER_FLOOR?'boss odası':'oda '+g.room}`;
+  const stats=[['Skor',g.score.toLocaleString('tr-TR')],['En iyi',Math.max(prev,g.score).toLocaleString('tr-TR')],['Doğruluk','%'+acc],['Hız',wpm+' kel/dk'],['En uzun kombo',g.maxCombo],['Yok edilen',g.kills]];
+  $('overStats').innerHTML=stats.map(([k,v])=>`<div class="stat"><div>${k}</div><b>${v}</b></div>`).join('');
+  let m='';
+  if(g.mode==='learn'){
+    m+=`<p class="sub" style="margin-top:16px">Doğru yazdığın kelime: <b style="color:var(--good)">${g.learned.size}</b>${g.missed.size?' · Tekrar etmen gerekenler:':''}</p>`;
+    if(g.missed.size) m+='<div class="missed">'+[...g.missed].map(([p,a])=>`<div>${esc(p)} → <span>${esc(a)}</span></div>`).join('')+'</div>';
+  }
+  if(g.upgrades.length) m+=`<p class="help" style="margin-top:12px">Güçlerin: ${g.upgrades.map(esc).join(' · ')}</p>`;
+  $('overMissed').innerHTML=m;
+  $('over').classList.remove('hidden');
+}
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+
+$('startBtn').onclick=startGame;
+$('againBtn').onclick=startGame;
+$('menuBtn').onclick=toMenu;
+$('resumeBtn').onclick=resume;
+$('quitBtn').onclick=toMenu;
+addEventListener('blur',pause);
+
+addEventListener('keydown',ev=>{
+  if(screen==='menu'){if(ev.key==='Enter'){ev.preventDefault();startGame();}return;}
+  if(!G) return;
+  if(G.state==='upgrade'){if(['1','2','3'].includes(ev.key)){ev.preventDefault();chooseUpgrade(+ev.key-1);}return;}
+  if(G.state==='over'){if(ev.key==='Enter'){ev.preventDefault();startGame();}else if(ev.key==='Escape')toMenu();return;}
+  if(G.state==='pause'){if(ev.key==='Escape'||ev.key==='Enter'){ev.preventDefault();resume();}return;}
+  if(ev.key==='Escape'){ev.preventDefault();if(G.target)G.target=null;else pause();return;}
+  if(ev.key==='Enter'){ev.preventDefault();useNova();return;}
+  if(ev.key==='Backspace'||ev.key==='Tab'){ev.preventDefault();return;}
+  if(ev.metaKey||(ev.ctrlKey&&!ev.altKey)) return;
+  if(Array.from(ev.key).length!==1) return;
+  ev.preventDefault();
+  typeChar(ev.key);
+});
+
+/* ---------- update ---------- */
+function update(dt){
+  const g=G;
+  g.shake=Math.max(0,g.shake-dt);
+  for(const p of g.parts){p.x+=p.vx*dt;p.y+=p.vy*dt;p.vx*=0.93;p.vy*=0.93;p.life-=dt;}
+  g.parts=g.parts.filter(p=>p.life>0);
+  for(const f of g.floats){f.y-=28*dt;f.life-=dt;}
+  g.floats=g.floats.filter(f=>f.life>0);
+  for(const b of g.bullets){
+    if(!b.e.dead){b.tx=b.e.x;b.ty=b.e.y;}
+    const dx=b.tx-b.x,dy=b.ty-b.y,d=Math.hypot(dx,dy),s=1600*dt;
+    if(d<=s){b.done=true;if(!b.e.dead)b.e.flash=0.08;}else{b.x+=dx/d*s;b.y+=dy/d*s;}
+  }
+  g.bullets=g.bullets.filter(b=>!b.done);
+  if(g.state!=='play') return;
+
+  g.playTime+=dt;
+  if(g.banner){g.banner.t-=dt;if(g.banner.t<=0)g.banner=null;}
+  if(g.freeze>0) g.freeze=Math.max(0,g.freeze-dt);
+  g.spawnTimer-=dt;
+  if(g.spawnTimer<=0){
+    if(g.bossPending){spawnBoss();g.bossPending=false;g.spawnTimer=3;}
+    else if(g.toSpawn>0){spawnEnemy();g.toSpawn--;g.spawnTimer=Math.max(0.6,2.3-g.floor*0.15-g.room*0.06)*(g.mode==='text'?1.9:1);}
+  }
+  const {px,py}=playerPos();
+  for(const e of g.enemies){
+    if(e.dead) continue;
+    e.wob+=dt*4;
+    if(e.flash>0)e.flash=Math.max(0,e.flash-dt);else if(e.flash<0)e.flash=Math.min(0,e.flash+dt);
+    if(g.freeze<=0){
+      const dx=px-e.x,dy=py-e.y,d=Math.hypot(dx,dy);
+      if(d<=e.r+20){hitPlayer(e);if(g.state!=='play')return;continue;}
+      const st=e.speed*g.slow*dt;e.x+=dx/d*st;e.y+=dy/d*st;
+    }
+    if(g.mode==='learn'&&!e.hint&&e.y>py*g.hintAt) e.hint=true;
+  }
+  g.enemies=g.enemies.filter(e=>!e.dead);
+  if(g.toSpawn===0&&!g.bossPending&&g.enemies.length===0) roomCleared();
+}
+
+/* ---------- draw ---------- */
+function rr(x,y,w,h,r){ctx.beginPath();ctx.moveTo(x+r,y);ctx.arcTo(x+w,y,x+w,y+h,r);ctx.arcTo(x+w,y+h,x,y+h,r);ctx.arcTo(x,y+h,x,y,r);ctx.arcTo(x,y,x+w,y,r);ctx.closePath();}
+let menuT=0;
+function draw(dt){
+  const g=G;
+  const hue=g?FLOOR_HUES[(g.floor-1)%FLOOR_HUES.length]:230;
+  const grd=ctx.createLinearGradient(0,0,0,H);
+  grd.addColorStop(0,`hsl(${hue},35%,6%)`);grd.addColorStop(1,`hsl(${hue},40%,12%)`);
+  ctx.fillStyle=grd;ctx.fillRect(0,0,W,H);
+  ctx.save();
+  if(g&&g.shake>0){const k=g.shake*22;ctx.translate(rand(-k,k),rand(-k,k));}
+  // dungeon tiles
+  ctx.strokeStyle=`hsla(${hue},40%,50%,0.06)`;ctx.lineWidth=1;ctx.beginPath();
+  const ts=48;for(let x=0;x<W;x+=ts){ctx.moveTo(x+.5,0);ctx.lineTo(x+.5,H);}
+  for(let y=0;y<H;y+=ts){ctx.moveTo(0,y+.5);ctx.lineTo(W,y+.5);}ctx.stroke();
+  // vignette
+  const vg=ctx.createRadialGradient(W/2,H*0.7,Math.min(W,H)*0.2,W/2,H*0.6,Math.max(W,H)*0.8);
+  vg.addColorStop(0,'rgba(0,0,0,0)');vg.addColorStop(1,'rgba(0,0,0,0.55)');ctx.fillStyle=vg;ctx.fillRect(0,0,W,H);
+
+  if(!g){drawMenuBg(dt,hue);ctx.restore();return;}
+  const {px,py}=playerPos();
+
+  // laser to target
+  if(g.target&&!g.target.dead){ctx.strokeStyle='rgba(255,181,71,0.25)';ctx.lineWidth=2;ctx.setLineDash([4,6]);ctx.beginPath();ctx.moveTo(px,py-26);ctx.lineTo(g.target.x,g.target.y);ctx.stroke();ctx.setLineDash([]);}
+
+  // bullets
+  for(const b of g.bullets){ctx.fillStyle=b.chain?'#c79bff':'#ffd38a';ctx.beginPath();ctx.arc(b.x,b.y,b.chain?4:3,0,TAU);ctx.fill();}
+
+  // enemies (bodies first, labels after)
+  for(const e of g.enemies) drawEnemy(e,g);
+  for(const e of g.enemies) drawLabel(e,g);
+
+  // player
+  ctx.fillStyle=`hsla(${hue},70%,60%,0.13)`;ctx.beginPath();ctx.arc(px,py,34,0,TAU);ctx.fill();
+  if(g.shield>0){ctx.strokeStyle='rgba(143,211,255,0.8)';ctx.lineWidth=2;for(let i=0;i<g.shield;i++){ctx.beginPath();ctx.arc(px,py,40+i*6,0,TAU);ctx.stroke();}}
+  ctx.fillStyle='#2a2f45';rr(px-16,py-2,32,22,6);ctx.fill();
+  ctx.fillStyle='#e8ecf4';ctx.beginPath();ctx.moveTo(px,py-30);ctx.lineTo(px+17,py+4);ctx.lineTo(px-17,py+4);ctx.closePath();ctx.fill();
+  ctx.fillStyle='#ffb547';ctx.beginPath();ctx.arc(px,py-30,4,0,TAU);ctx.fill();
+
+  // particles & floats
+  for(const p of g.parts){ctx.globalAlpha=clamp(p.life/0.6,0,1);ctx.fillStyle=p.color;ctx.fillRect(p.x-2,p.y-2,4,4);}
+  ctx.globalAlpha=1;
+  ctx.textAlign='center';
+  for(const f of g.floats){ctx.globalAlpha=clamp(f.life/f.max*1.5,0,1);ctx.font=`700 ${f.size}px system-ui,sans-serif`;ctx.fillStyle=f.color;ctx.fillText(f.text,f.x,f.y);}
+  ctx.globalAlpha=1;ctx.textAlign='left';
+
+  if(g.freeze>0){ctx.fillStyle=`rgba(143,211,255,${0.08*Math.min(1,g.freeze)})`;ctx.fillRect(0,0,W,H);}
+  ctx.restore();
+  drawHud(g);
+}
+
+function drawEnemy(e,g){
+  const frozen=g.freeze>0;
+  const bob=Math.sin(e.wob)*2;
+  const col=e.flash>0?'#ffffff':e.flash<0?'#ff5d6c':frozen?'#8fd3ff':`hsl(${e.hue},60%,52%)`;
+  ctx.save();ctx.translate(e.x,e.y+bob);
+  // glow
+  ctx.fillStyle=`hsla(${e.hue},70%,55%,0.18)`;ctx.beginPath();ctx.arc(0,0,e.r*1.8,0,TAU);ctx.fill();
+  if(e.boss){
+    ctx.fillStyle=col;ctx.beginPath();ctx.moveTo(-e.r*0.8,-e.r*0.5);ctx.lineTo(-e.r*1.1,-e.r*1.4);ctx.lineTo(-e.r*0.3,-e.r*0.9);ctx.closePath();ctx.fill();
+    ctx.beginPath();ctx.moveTo(e.r*0.8,-e.r*0.5);ctx.lineTo(e.r*1.1,-e.r*1.4);ctx.lineTo(e.r*0.3,-e.r*0.9);ctx.closePath();ctx.fill();
+  }
+  ctx.fillStyle=col;ctx.beginPath();ctx.arc(0,0,e.r,0,TAU);ctx.fill();
+  // eyes
+  ctx.fillStyle='#0b0d12';const ex=e.r*0.38,ey=-e.r*0.12,er=Math.max(2.2,e.r*0.17);
+  ctx.beginPath();ctx.arc(-ex,ey,er,0,TAU);ctx.arc(ex,ey,er,0,TAU);ctx.fill();
+  if(g.target===e){ctx.strokeStyle='#ffb547';ctx.lineWidth=2;ctx.beginPath();ctx.arc(0,0,e.r+6,0,TAU);ctx.stroke();}
+  if(e.boss){for(let i=0;i<e.phases.length;i++){ctx.fillStyle=i<e.phase?'#3a4157':'#ff5d6c';ctx.beginPath();ctx.arc((i-1)*14,-e.r-14,4.5,0,TAU);ctx.fill();}}
+  ctx.restore();
+}
+
+function drawLabel(e,g){
+  const learn=g.mode==='learn';
+  let fs=e.boss?22:18;
+  ctx.font=`600 ${fs}px ${MONO}`;
+  const typed=e.chars.slice(0,e.progress).join('');
+  const restArr=e.chars.slice(e.progress).map((c,j)=>{
+    const i=j+e.progress;
+    if(!learn||c===' '||e.hint||i===0) return c;
+    return '_';
+  });
+  const rest=restArr.join('');
+  let w=ctx.measureText(typed+rest).width;
+  if(w>W-30){fs=Math.max(11,Math.floor(fs*(W-30)/w));ctx.font=`600 ${fs}px ${MONO}`;w=ctx.measureText(typed+rest).width;}
+  const wT=ctx.measureText(typed).width;
+  const lx=clamp(e.x-w/2,10,W-w-10),ly=e.y+e.r+fs+8;
+  ctx.fillStyle=g.target===e?'rgba(30,22,6,0.88)':'rgba(8,10,16,0.78)';
+  rr(lx-8,ly-fs-2,w+16,fs+12,6);ctx.fill();
+  if(g.target===e){ctx.strokeStyle='rgba(255,181,71,0.6)';ctx.lineWidth=1;ctx.stroke();}
+  ctx.fillStyle=g.target===e?'#ffb547':'#5ee0a0';ctx.fillText(typed,lx,ly);
+  ctx.fillStyle=learn&&e.hint?'#9aa6c0':'#ffffff';ctx.fillText(rest,lx+wT,ly);
+  if(learn&&e.prompt){
+    ctx.font=`600 ${e.boss?18:15}px system-ui,sans-serif`;
+    const pw=ctx.measureText(e.prompt).width;const tx=clamp(e.x-pw/2,10,W-pw-10),ty=e.y-e.r-(e.boss?26:10);
+    ctx.fillStyle='rgba(8,10,16,0.7)';rr(tx-6,ty-15,pw+12,21,5);ctx.fill();
+    ctx.fillStyle='#ffb547';ctx.fillText(e.prompt,tx,ty);
+  }
+}
+
+function drawHud(g){
+  ctx.textAlign='left';
+  ctx.font='700 13px system-ui,sans-serif';ctx.fillStyle='#8a93a6';
+  ctx.fillText(`KAT ${g.floor} · ${g.room===ROOMS_PER_FLOOR?'BOSS':'ODA '+g.room+'/'+(ROOMS_PER_FLOOR-1)}   ·   ${modeLabel()}`,18,28);
+  ctx.font='20px system-ui,sans-serif';
+  for(let i=0;i<g.maxHp;i++){ctx.fillStyle=i<g.hp?'#ff5d6c':'#3a4157';ctx.fillText('♥',18+i*22,56);}
+  if(g.shield>0){ctx.fillStyle='#8fd3ff';ctx.fillText('◆'.repeat(g.shield),18+g.maxHp*22+8,56);}
+  ctx.textAlign='right';
+  ctx.font=`700 28px ${MONO}`;ctx.fillStyle='#e8ecf4';ctx.fillText(g.score.toLocaleString('tr-TR'),W-18,38);
+  ctx.font='600 14px system-ui,sans-serif';ctx.fillStyle=g.combo>=10?'#ffb547':'#8a93a6';
+  const acc=g.correct+g.wrong?Math.round(100*g.correct/(g.correct+g.wrong)):100;
+  ctx.fillText(`kombo x${g.combo}   ·   doğruluk %${acc}`,W-18,60);
+  // bottom
+  ctx.textAlign='left';ctx.font='600 13px system-ui,sans-serif';
+  ctx.fillStyle=g.nova>0?'#8fd3ff':'#4a5470';
+  ctx.fillText(`ENTER  Buz Novası ×${g.nova}`,18,H-20);
+  if(g.upgrades.length){ctx.textAlign='right';ctx.fillStyle='#8a93a6';const counts={};g.upgrades.forEach(u=>counts[u]=(counts[u]||0)+1);
+    ctx.fillText(Object.entries(counts).map(([k,v])=>v>1?`${k} ×${v}`:k).join('  ·  '),W-18,H-20);}
+  if(g.banner){
+    const a=clamp(Math.min(g.banner.t,g.banner.max-g.banner.t)*2,0,1);
+    ctx.globalAlpha=a;ctx.textAlign='center';ctx.font=`800 ${Math.min(46,W/14)}px system-ui,sans-serif`;
+    ctx.fillStyle=g.room===ROOMS_PER_FLOOR?'#ff5d6c':'#e8ecf4';ctx.fillText(g.banner.text,W/2,H*0.4);
+    ctx.globalAlpha=1;
+  }
+  ctx.textAlign='left';
+}
+
+// floating words behind the menu
+const menuWords=[];
+function drawMenuBg(dt,hue){
+  menuT+=dt;
+  if(menuWords.length<14&&Math.random()<0.05){const c=CONCEPTS[Math.floor(Math.random()*CONCEPTS.length)];menuWords.push({t:c[Math.floor(Math.random()*10)],x:rand(40,W-40),y:-20,s:rand(15,40)});}
+  ctx.font=`600 18px ${MONO}`;ctx.textAlign='center';
+  for(const m of menuWords){m.y+=m.s*dt;ctx.fillStyle=`hsla(${hue},40%,70%,0.18)`;ctx.fillText(m.t,m.x,m.y);}
+  for(let i=menuWords.length-1;i>=0;i--)if(menuWords[i].y>H+30)menuWords.splice(i,1);
+  ctx.textAlign='left';
+}
+
+/* ---------- loop ---------- */
+let last=performance.now();
+function frame(t){
+  const dt=Math.min(0.05,(t-last)/1000);last=t;
+  if(G) update(dt);
+  draw(dt);
+  requestAnimationFrame(frame);
+}
+renderMenu();
+requestAnimationFrame(frame);
+</script>
+</body>
+</html>
