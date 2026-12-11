@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 0 1080 470" role="img" aria-label="typ.ist">
+<!-- typ.ist — sharp version. Dot = the mage's staff crystal (same silhouette, colours,
+     claws and gold band as drawStaff() in index.html), refined with more facets and light. -->
+<style>
+  .pulse{animation:p 1.3s ease-in-out infinite alternate}
+  .flick{animation:f .9s ease-in-out infinite alternate}
+  @keyframes p{from{opacity:.6}to{opacity:1}}
+  @keyframes f{from{opacity:.5;transform:translateY(2px)}to{opacity:1;transform:translateY(-3px)}}
+  @media (prefers-reduced-motion:reduce){.pulse,.flick{animation:none}}
+</style>
+<defs>
+  <path id="w" fill-rule="evenodd" d="M70 70L120 40L120 120L170 120L180 130L170 140L120 140L120 300L140 310L170 280L180 290L150 340L100 340L70 310L70 140L50 140L50 120L70 120ZM210 140L240 110L260 130L260 290L280 310L310 290L310 130L340 110L360 130L360 370L310 430L230 430L210 400L230 390L250 410L290 410L310 370L310 330L270 350L240 350L210 320ZM400 140L430 110L450 130L490 110L520 110L550 140L550 300L510 340L450 340L450 410L470 430L390 430L400 410ZM450 160L490 140L510 160L510 290L490 310L450 310ZM610 120L660 120L700 100L720 120L720 310L740 330L720 350L690 340L670 320L670 150L620 150ZM695 25L725 55L695 85L665 55ZM800 120L890 110L900 130L880 150L830 150L820 170L900 230L900 300L870 340L780 350L770 330L790 310L850 310L860 290L860 270L770 210L770 150ZM950 70L1000 40L1000 120L1050 120L1060 130L1050 140L1000 140L1000 300L1020 310L1050 280L1060 290L1030 340L980 340L950 310L950 140L930 140L930 120L950 120Z"/>
+  <clipPath id="wc"><use href="#w" clip-rule="evenodd"/></clipPath>
+  <linearGradient id="face" gradientUnits="userSpaceOnUse" x1="0" y1="30" x2="0" y2="430">
+    <stop offset="0" stop-color="#ffffff"/><stop offset=".22" stop-color="#e4e4e8"/>
+    <stop offset=".6" stop-color="#9c9ca4"/><stop offset="1" stop-color="#46464e"/></linearGradient>
+  <linearGradient id="ext" gradientUnits="userSpaceOnUse" x1="0" y1="60" x2="0" y2="450">
+    <stop offset="0" stop-color="#3a3a42"/><stop offset="1" stop-color="#121216"/></linearGradient>
+  <mask id="hi"><rect width="1200" height="500" fill="#fff"/><use href="#w" x="3.5" y="4"/></mask>
+  <mask id="sh"><rect width="1200" height="500" fill="#fff"/><use href="#w" x="-7" y="-4"/></mask>
+
+  <radialGradient id="glow" cx="610" cy="275" r="125" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#ff2a5a" stop-opacity=".7"/><stop offset=".4" stop-color="#ff2a5a" stop-opacity=".22"/><stop offset="1" stop-color="#ff2a5a" stop-opacity="0"/></radialGradient>
+  <radialGradient id="core" cx="606" cy="272" r="26" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset=".45" stop-color="#ffd0dc" stop-opacity=".55"/><stop offset="1" stop-color="#ff3c6e" stop-opacity="0"/></radialGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#7a4a0c"/><stop offset=".4" stop-color="#ffe08a"/><stop offset=".6" stop-color="#ffc84a"/><stop offset="1" stop-color="#5a360a"/></linearGradient>
+  <linearGradient id="wood" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#6a3e26"/><stop offset=".5" stop-color="#3a1e12"/><stop offset="1" stop-color="#140804"/></linearGradient>
+  <linearGradient id="silver" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#c8c8d0"/><stop offset="1" stop-color="#55555e"/></linearGradient>
+  <linearGradient id="flame" x1="0" y1="1" x2="0" y2="0">
+    <stop offset="0" stop-color="#ff9a50"/><stop offset=".5" stop-color="#ff5aa8"/><stop offset="1" stop-color="#ffd0e8" stop-opacity="0"/></linearGradient>
+  <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4"/></filter>
+  <clipPath id="gemC"><path d="M610 222L636 280 623 285 610 287 597 285 584 280Z M584 280L597 285 610 287 623 285 636 280 610 324Z"/></clipPath>
+  <path id="claw" d="M603 330C585 322 572 296 589 244L592 262C585 290 593 316 609 325Z"/>
+  <path id="clawIn" d="M607 330C595 318 592 292 600 252L603 266C600 292 603 316 611 326Z"/>
+</defs>
+
+<!-- ================= LETTERS ================= -->
+<!-- sharp extrusion -->
+<g fill="url(#ext)" stroke="#0c0c0e" stroke-width="16" stroke-linejoin="miter" stroke-miterlimit="6">
+  <use href="#w" x="3" y="18"/></g>
+<g fill="url(#ext)"><use href="#w" x="2.5" y="15"/><use href="#w" x="2" y="12"/><use href="#w" x="1.5" y="9"/><use href="#w" x="1" y="6"/><use href="#w" x=".5" y="3"/></g>
+<use href="#w" fill="none" stroke="#0c0c0e" stroke-width="15" stroke-linejoin="miter" stroke-miterlimit="6"/>
+<g clip-path="url(#wc)">
+  <use href="#w" fill="url(#face)"/>
+  <!-- hard diagonal sheen -->
+  <path d="M0 170L1200 20V70L0 220Z" fill="#fff" opacity=".16"/>
+  <path d="M0 236L1200 86V96L0 246Z" fill="#fff" opacity=".22"/>
+  <!-- crisp chisel: dark lower-right edge, bright upper-left edge -->
+  <use href="#w" fill="#24242a" mask="url(#sh)"/>
+  <use href="#w" fill="#ffffff" mask="url(#hi)"/>
+  <!-- two-tone cut on the i's diamond -->
+  <path d="M695 25L695 85 665 55Z" fill="#fff" opacity=".35"/>
+  <path d="M695 25L725 55 695 85Z" fill="#24242a" opacity=".35"/>
+</g>
+
+<!-- ================= CHAIN ================= -->
+<g fill="none" stroke-linejoin="round">
+  <g stroke="#0c0c0e" stroke-width="9">
+    <rect x="612" y="142" width="10" height="16" rx="5"/><rect x="607" y="158" width="10" height="26" rx="5"/>
+    <rect x="606" y="186" width="10" height="26" rx="5"/><path d="M611 212v12"/></g>
+  <g stroke="url(#silver)" stroke-width="3.5">
+    <rect x="612" y="142" width="10" height="16" rx="5"/><rect x="607" y="158" width="10" height="26" rx="5"/>
+    <rect x="606" y="186" width="10" height="26" rx="5"/><path d="M611 212v12"/></g>
+</g>
+
+<!-- ================= STAFF CRYSTAL ================= -->
+<circle cx="610" cy="275" r="125" fill="url(#glow)" class="pulse"/>
+<!-- pink fire licking off the crystal, as on the staff -->
+<g class="flick" filter="url(#soft)" opacity=".8">
+  <path d="M603 232Q594 214 600 196Q603 214 610 224Z" fill="#ff5aa8"/>
+  <path d="M617 232Q627 216 621 200Q617 216 610 224Z" fill="#ff9a50"/>
+</g>
+<g class="flick">
+  <path d="M604 230Q597 216 601 202Q604 216 609 224Z" fill="url(#flame)"/>
+  <path d="M616 230Q624 218 620 206Q616 218 611 224Z" fill="url(#flame)"/>
+</g>
+
+<!-- blackwood claws, sharp tips capped in gold -->
+<g stroke="#0c0c0e" stroke-width="2.5" stroke-linejoin="miter">
+  <use href="#claw" fill="url(#wood)"/><use href="#claw" fill="url(#wood)" transform="translate(1220 0) scale(-1 1)"/>
+  <use href="#clawIn" fill="url(#wood)"/><use href="#clawIn" fill="url(#wood)" transform="translate(1220 0) scale(-1 1)"/>
+</g>
+
+<!-- faceted blood-crystal: crown -->
+<g stroke-linejoin="miter">
+  <path d="M610 222L584 280 597 285Z" fill="#ffb4c8"/>
+  <path d="M610 222L597 285 610 287Z" fill="#ff6a8c"/>
+  <path d="M610 222L610 287 623 285Z" fill="#e01c44"/>
+  <path d="M610 222L623 285 636 280Z" fill="#9a0828"/>
+  <!-- pavilion -->
+  <path d="M584 280L597 285 610 324Z" fill="#d4183e"/>
+  <path d="M597 285L610 287 610 324Z" fill="#b40c30"/>
+  <path d="M610 287L623 285 610 324Z" fill="#8a0624"/>
+  <path d="M623 285L636 280 610 324Z" fill="#5a0214"/>
+  <!-- inner light -->
+  <rect x="580" y="220" width="60" height="106" fill="url(#core)" clip-path="url(#gemC)" class="pulse"/>
+  <!-- facet edges -->
+  <path d="M610 222L597 285M610 222L610 287M610 222L623 285M584 280L597 285 610 287 623 285 636 280M597 285L610 324M610 287L610 324M623 285L610 324" fill="none" stroke="#ffe1eb" stroke-opacity=".7" stroke-width="1.4"/>
+  <!-- specular slivers -->
+  <path d="M606 236L591 272 595 273 607 242Z" fill="#fff" opacity=".9"/>
+  <path d="M600 292L604 304 606 303 603 292Z" fill="#fff" opacity=".55"/>
+  <path d="M610 222L636 280 610 324 584 280Z" fill="none" stroke="#0c0c0e" stroke-width="5" stroke-miterlimit="8"/>
+</g>
+
+<!-- gold band with a tiny set stone -->
+<path d="M590 325H630L626 341H594Z" fill="url(#gold)" stroke="#0c0c0e" stroke-width="4" stroke-linejoin="miter"/>
+<path d="M593 331H627" stroke="#7a4a0c" stroke-width="1.5"/>
+<path d="M610 328L614 333 610 338 606 333Z" fill="#ff2a5a" stroke="#0c0c0e" stroke-width="1.2"/>
+<!-- gold tips on the claws -->
+<g fill="#ffe08a" stroke="#0c0c0e" stroke-width="2">
+  <path d="M589 244L593 256 588 258Z"/><path d="M631 244L627 256 632 258Z"/>
+</g>
+
+<!-- star flare -->
+<g class="pulse">
+  <path d="M600 250L601.2 248.8 632 250 601.2 251.2Z M600 250L598.8 251.2 568 250 598.8 248.8Z" fill="#fff" opacity=".9"/>
+  <path d="M600 250L601.2 251.2 600 276 598.8 251.2Z M600 250L598.8 248.8 600 226 601.2 248.8Z" fill="#fff" opacity=".9"/>
+  <path d="M600 250L604 246 600 254 596 246Z M600 250L604 254 600 246 596 254Z" fill="#fff"/>
+  <circle cx="600" cy="250" r="3" fill="#fff"/>
+</g>
+<!-- motes -->
+<g fill="#ffd0e0"><circle cx="562" cy="292" r="4.5"/><circle cx="660" cy="300" r="4.5"/><circle cx="642" cy="226" r="3" opacity=".7"/><circle cx="578" cy="318" r="2.5" opacity=".6"/></g>
+</svg>
