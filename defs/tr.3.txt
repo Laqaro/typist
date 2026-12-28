@@ -1,0 +1,264 @@
+bağımsızlık|bir kişinin ya da ülkenin başkasına bağlı olmadan kendi kendini yönetmesidir.
+demokrasi|halkın yönetime seçimle katıldığı yönetim biçimidir.
+eşitlik|herkesin aynı hak ve fırsatlara sahip olmasıdır.
+adalet|herkese hakkını veren, haklıyı haksızdan ayıran ilkedir.
+hoşgörü|farklı düşünce ve davranışlara saygıyla yaklaşmaktır.
+anlaşmazlık|kişiler ya da taraflar arasındaki görüş ayrılığıdır.
+müzakere|bir uzlaşmaya varmak için yapılan karşılıklı görüşmedir.
+uzlaşma|tarafların karşılıklı ödün vererek anlaşmasıdır.
+gerilim|kişiler ya da gruplar arasındaki gergin durumdur.
+kriz|ani gelişen, tehlikeli ve zor durumdur.
+işsizlik|çalışmak isteyenlerin iş bulamaması durumudur.
+yatırım|ileride kazanç sağlamak için para ya da emek harcamaktır.
+rekabet|aynı amaca ulaşmak isteyenler arasındaki yarıştır.
+girişimci|risk alarak yeni bir iş kuran kişidir.
+sürdürmek|bir şeyi devam ettirmektir.
+kaynak|bir şeyin çıktığı yer ya da yararlanılan değerdir.
+kirlilik|havanın, suyun ya da toprağın zararlı maddelerle bozulmasıdır.
+yenilenebilir|tükenmeden kendini yenileyebilen anlamına gelir.
+nüfus|bir yerde yaşayan insanların sayısıdır.
+göç|insanların ya da hayvanların bir yerden başka bir yere yerleşmek için gitmesidir.
+kimlik|bir kişiyi tanımlayan özelliklerin ya da belgenin bütünüdür.
+miras|ölen birinden kalan mal ya da kuşaklardan aktarılan değerdir.
+psikoloji|insan davranışını ve zihnini inceleyen bilimdir.
+algı|duyular aracılığıyla çevreyi tanıma ve yorumlamadır.
+hipotez|doğruluğu henüz kanıtlanmamış bilimsel varsayımdır.
+kanıtlamak|bir şeyin doğruluğunu delille göstermektir.
+belirsizlik|sonucun ya da durumun açık olmamasıdır.
+karmaşık|birçok parçadan oluşan, anlaşılması güç anlamına gelir.
+olağanüstü|alışılmışın çok dışında olan, şaşırtıcı anlamına gelir.
+vazgeçilmez|onsuz olunamayan, çok gerekli anlamına gelir.
+sorgulamak|bir şeyin doğruluğunu araştırıp soru yöneltmektir.
+değerlendirmek|bir şeyin değerini ya da niteliğini ölçüp yargıya varmaktır.
+vurgulamak|bir şeyin önemini özellikle belirtmektir.
+eleştirmek|bir şeyin iyi ve kötü yanlarını ortaya koymaktır.
+savunmak|birini ya da bir düşünceyi saldırıya karşı korumaktır.
+ikna etmek|birini bir düşünceyi kabul etmeye inandırmaktır.
+tahmin etmek|olacak bir şeyi önceden kestirmektir.
+ertelemek|bir işi daha sonraki bir zamana bırakmaktır.
+abartmak|bir şeyi olduğundan büyük göstermektir.
+küçümsemek|bir şeyi ya da birini olduğundan değersiz görmektir.
+dayanışma|bir topluluğun üyelerinin birbirine destek olmasıdır.
+özgüven|kişinin kendi yeteneklerine güvenmesidir.
+kararlılık|bir hedeften vazgeçmeden sonuna kadar gitme tutumudur.
+dürüstlük|doğruyu söyleme ve hileden uzak durma erdemidir.
+sadakat|birine ya da bir şeye bağlılık ve vefadır.
+nezaket|başkalarına karşı kibar ve saygılı davranmaktır.
+cesaretlendirmek|birine bir şeyi yapması için güç ve istek vermektir.
+güvensizlik|kendine ya da başkasına güvenememe durumudur.
+uluslararası|birden fazla ülkeyi ilgilendiren anlamına gelir.
+bilgilendirmek|birine bir konu hakkında bilgi vermektir.
+iletişim|duygu, düşünce ve bilgilerin aktarılmasıdır.
+araştırmacı|bilimsel araştırma yapan kişidir.
+istatistik|sayısal verileri toplayıp çözümleyen bilim dalıdır.
+matematik|sayıları, şekilleri ve aralarındaki ilişkileri inceleyen bilimdir.
+mimarlık|yapıları tasarlama ve inşa etme sanatıdır.
+edebiyat|duygu ve düşüncelerin dil aracılığıyla sanatlı biçimde anlatılmasıdır.
+anlatım|bir olayın ya da düşüncenin sözle ya da yazıyla aktarılmasıdır.
+soruşturma|bir suçun ya da olayın gerçeğini ortaya çıkarmak için yapılan araştırmadır.
+doğrulamak|bir şeyin doğru olduğunu teyit etmektir.
+yorum|bir şeye getirilen açıklama ya da kişisel değerlendirmedir.
+öncelik|bir şeyin ötekilerden önce gelmesi gereken önemidir.
+hayranlık|birine ya da bir şeye karşı duyulan derin beğenidir.
+pişmanlık|yapılan bir şeyden sonra duyulan üzüntüdür.
+minnettarlık|yapılan iyiliğe karşı duyulan şükran duygusudur.
+huzursuzluk|içten gelen tedirginlik ve rahatsızlıktır.
+uyum|parçaların birbiriyle ahenkli olmasıdır.
+denge|karşıt güçlerin birbirini dengelediği durumdur.
+tutarsızlık|söz ya da davranışların birbiriyle çelişmesidir.
+belirti|bir hastalığın ya da durumun varlığını gösteren işarettir.
+teşhis|bir hastalığın ne olduğunun belirlenmesidir.
+tedavi|bir hastalığı iyileştirmek için yapılan uygulamalardır.
+bağışıklık|vücudun hastalıklara karşı direnme gücüdür.
+salgın|bir hastalığın kısa sürede çok kişiye yayılmasıdır.
+aşı|vücudu bir hastalığa karşı korumak için verilen preparattır.
+cerrah|ameliyat yapan uzman hekimdir.
+ameliyat|hastalığı tedavi etmek için vücuda yapılan cerrahi müdahaledir.
+iyileşme|hastalıktan ya da kötü durumdan kurtulma sürecidir.
+yasama|yasa yapma işi ve yetkisidir.
+anayasa|bir devletin temel yapısını ve haklarını belirleyen en üst yasadır.
+egemenlik|bir devletin kendi topraklarında en üstün yönetim gücüdür.
+diplomasi|devletler arasındaki ilişkileri yürütme sanatıdır.
+yaptırım|bir kurala uymamaya karşı uygulanan zorlayıcı önlemdir.
+antlaşma|devletler arasında yapılan resmî sözleşmedir.
+müttefik|ortak amaç için birleşmiş taraflardan her biridir.
+ittifak|devletler ya da gruplar arasında kurulan birliktir.
+isyan|yönetime karşı topluca ayaklanmadır.
+devrim|toplumsal ya da siyasal düzende köklü ve ani değişimdir.
+propaganda|bir düşünceyi yaymak için yapılan yönlendirici tanıtımdır.
+sansür|yayınların ya da sözlerin denetlenip yasaklanmasıdır.
+ideoloji|bir topluluğun siyasi ve toplumsal düşünce sistemidir.
+bürokrasi|devlet işlerinin kurallara ve kırtasiyeye bağlı yürütülmesidir.
+vatandaşlık|bir kişinin bir devlete hukuki olarak bağlı olmasıdır.
+mülteci|savaş ya da baskı nedeniyle ülkesinden kaçmak zorunda kalan kişidir.
+azınlık|bir toplumda sayıca az olan topluluktur.
+çoğunluk|bir topluluğun yarısından fazlasını oluşturan kesimdir.
+toplumsal|topluma ait, toplumla ilgili anlamına gelir.
+kurum|belirli bir amaçla kurulmuş resmî ya da özel kuruluştur.
+mevzuat|bir alandaki yasa ve yönetmeliklerin bütünüdür.
+denetim|bir işin kurallara uygun yapılıp yapılmadığını gözetmektir.
+vergi|devletin kamu giderleri için vatandaştan aldığı paradır.
+bütçe|belli bir dönem için gelir ve giderlerin planıdır.
+gelir|bir kişinin ya da kurumun kazandığı paradır.
+gider|harcanan para ya da masraftır.
+kâr|gelirin giderden fazla olan kısmı, kazançtır.
+zarar|kayıp ya da giderin gelirden fazla olmasıdır.
+hisse|bir şirketin sermayesindeki pay ya da bir şeydeki paydır.
+iflas|borçlarını ödeyemeyecek duruma düşmektir.
+tüketici|mal ve hizmetleri satın alıp kullanan kişidir.
+tedarik|gerekli malın sağlanıp temin edilmesidir.
+talep|bir mala ya da hizmete duyulan istektir.
+ihracat|bir ülkenin başka ülkelere mal satmasıdır.
+ithalat|bir ülkenin başka ülkelerden mal almasıdır.
+pazarlama|ürünlerin tanıtılıp satılması için yapılan çalışmalardır.
+sözleşme|taraflar arasındaki hak ve yükümlülükleri belirleyen anlaşmadır.
+anlaşma|tarafların bir konuda uzlaşıp söz birliği etmesidir.
+ortaklık|birden fazla kişinin bir işte birlikte pay sahibi olmasıdır.
+strateji|bir amaca ulaşmak için izlenecek genel plandır.
+analiz|bir bütünü parçalarına ayırarak incelemektir.
+yöntem|bir işi yapmak için izlenen düzenli yoldur.
+kavram|bir şeyin zihindeki soyut düşüncesidir.
+kuram|olguları açıklayan sistemli düşünce bütünüdür.
+ilke|davranışlara yön veren temel kuraldır.
+ölçüt|bir şeyi değerlendirmek için kullanılan kriterdir.
+değişken|değeri değişebilen nicelik ya da etkendir.
+örüntü|tekrar eden düzenli yapı ya da biçimdir.
+eğilim|bir yöne doğru yönelme, yatkınlık ya da modadır.
+etken|bir sonucu doğuran nedenlerden her biridir.
+olgu|gözlemlenebilen gerçek durum ya da olaydır.
+iddia|doğruluğu ileri sürülen ama kanıtlanmamış söylemdir.
+gerekçe|bir kararın ya da davranışın dayandığı nedendir.
+yanılgı|yanlış bilgiye ya da düşünceye kapılmadır.
+önerme|doğru ya da yanlış olabilen yargı bildiren sözdür.
+soyut|duyularla algılanamayan, düşüncede var olan anlamına gelir.
+somut|duyularla algılanabilen, elle tutulur anlamına gelir.
+nesnel|kişisel duygulara dayanmayan, tarafsız anlamına gelir.
+öznel|kişisel görüş ve duygulara dayanan anlamına gelir.
+göreceli|başka bir şeye göre değişen anlamına gelir.
+mutlak|hiçbir koşula bağlı olmayan, kesin anlamına gelir.
+evrensel|her yerde ve herkes için geçerli anlamına gelir.
+geçici|kısa bir süre için var olan anlamına gelir.
+kalıcı|uzun süre ya da sürekli olarak kalan anlamına gelir.
+gizli|başkalarından saklanan anlamına gelir.
+belirgin|açıkça görülen, kolayca fark edilen anlamına gelir.
+ayrıntılı|en küçük noktalarına kadar ele alınan anlamına gelir.
+kapsamlı|her yönü içine alan, geniş anlamına gelir.
+yüzeysel|derinlemesine olmayan, üstünkörü anlamına gelir.
+özgün|başkasından alınmamış, kendine özgü anlamına gelir.
+yaratıcı|yeni ve özgün şeyler ortaya koyabilen anlamına gelir.
+esnek|kolayca eğilip bükülebilen ya da duruma uyum sağlayabilen anlamına gelir.
+katı|sert ve biçim değiştirmeyen ya da kurallarda gevşemeyen anlamına gelir.
+sürekli|aralıksız devam eden anlamına gelir.
+aralıklı|belirli aralarla kesilip yeniden başlayan anlamına gelir.
+belirleyici|sonucu kesinleştiren, etkili anlamına gelir.
+olası|gerçekleşmesi mümkün olan anlamına gelir.
+muhtemel|büyük ihtimalle gerçekleşecek anlamına gelir.
+benzersiz|eşi ve benzeri olmayan anlamına gelir.
+çeşitli|birbirinden farklı türlerde olan anlamına gelir.
+ilgili|bir konuyla bağlantısı olan anlamına gelir.
+uygun|amaca ya da duruma yakışan anlamına gelir.
+yetersiz|ihtiyacı karşılamayan, eksik anlamına gelir.
+gereksiz|ihtiyaç duyulmayan anlamına gelir.
+zorunlu|yapılması kaçınılmaz, mecburi anlamına gelir.
+isteğe bağlı|yapılıp yapılmaması kişinin seçimine kalan anlamına gelir.
+yasal|yasalara uygun anlamına gelir.
+yasadışı|yasalara aykırı anlamına gelir.
+ahlaki|ahlakla ilgili ya da ahlaka uygun anlamına gelir.
+etik|doğru ve yanlış davranışı inceleyen ahlak felsefesidir.
+vicdan|kişinin iyiyi kötüden ayırt eden iç sesidir.
+erdem|ahlaki açıdan değerli olan iyi niteliktir.
+kibir|kendini başkalarından üstün görme duygusudur.
+alçakgönüllülük|kendini üstün görmeyen, mütevazı tutumdur.
+bencillik|yalnızca kendi çıkarını düşünmektir.
+fedakârlık|başkaları için kendi çıkarından vazgeçmektir.
+ihanet|güvene karşı yapılan hainliktir.
+intikam|uğranılan kötülüğe karşılık kötülük yapmaktır.
+bağışlama|bir suçu ya da kusuru affetmektir.
+öfke|şiddetli kızgınlık duygusudur.
+endişe|olabilecek kötü bir şey için duyulan kaygıdır.
+hayal kırıklığı|beklentilerin gerçekleşmemesiyle duyulan üzüntüdür.
+coşku|büyük heyecan ve sevinç duygusudur.
+özlem|uzak kalınan bir kişiye ya da yere duyulan hasrettir.
+yalnızlık|kimsesi olmama ya da tek başına kalma duygusudur.
+mahremiyet|kişinin özel yaşamının başkalarından korunmasıdır.
+gözetim|birinin ya da bir şeyin sürekli izlenmesidir.
+algoritma|bir sorunu çözmek için izlenen adım adım yoldur.
+veritabanı|verilerin düzenli biçimde saklandığı bilgisayar sistemidir.
+yazılım|bilgisayarın çalışmasını sağlayan programların bütünüdür.
+donanım|bilgisayarın fiziksel parçalarının bütünüdür.
+yapay|doğal olmayan, insan eliyle yapılmış anlamına gelir.
+zekâ|düşünme, öğrenme ve sorun çözme yeteneğidir.
+otomasyon|işlerin insan müdahalesi olmadan makinelerce yapılmasıdır.
+şifreleme|bilgiyi yetkisiz kişilerin okuyamayacağı biçime getirmektir.
+siber|bilgisayar ağları ve internetle ilgili anlamına gelir.
+yörünge|bir gök cisminin başka bir cismin çevresinde izlediği yoldur.
+yerçekimi|cisimleri Dünya'nın merkezine doğru çeken kuvvettir.
+molekül|bir maddenin özelliklerini taşıyan en küçük atom grubudur.
+hücre|canlıların yapısını oluşturan en küçük yaşam birimidir.
+evrim|canlıların kuşaklar boyunca yavaş yavaş değişmesidir.
+genetik|kalıtımı ve genleri inceleyen bilim dalıdır.
+fosil|taşlaşmış eski canlı kalıntısıdır.
+kıta|okyanuslarla çevrili büyük kara parçasıdır.
+yarımada|üç tarafı suyla çevrili kara parçasıdır.
+takımada|birbirine yakın adalardan oluşan topluluktur.
+buzul|yavaşça hareket eden büyük buz kütlesidir.
+kuraklık|uzun süre yağış olmaması sonucu oluşan susuzluktur.
+kıtlık|yiyeceğin çok az bulunması, açlık dönemidir.
+yoksulluk|temel ihtiyaçları karşılayamayacak kadar fakir olmaktır.
+refah|bolluk ve rahatlık içinde yaşama durumudur.
+kalkınma|ekonomik ve toplumsal olarak ilerlemedir.
+gerileme|daha kötü bir duruma düşmedir.
+çöküş|bir yapının ya da düzenin tamamen yıkılmasıdır.
+yeniden yapılanma|bir kurumun ya da sistemin baştan düzenlenmesidir.
+dönüşüm|bir biçimden başka bir biçime geçiştir.
+yenilik|yeni bir fikir, yöntem ya da üründür.
+icat|daha önce olmayan bir şeyin bulunmasıdır.
+mucit|yeni bir şey icat eden kişidir.
+patent|bir buluşun sahibine verilen yasal haktır.
+telif|bir eserin sahibine tanınan yasal haktır.
+yayıncı|kitap ya da dergi yayımlayan kişi ya da kuruluştur.
+eleştirmen|sanat ve edebiyat eserlerini değerlendiren kişidir.
+seyirci|bir gösteriyi izleyen kişidir.
+sahne|tiyatroda oyunun oynandığı yükseltilmiş yerdir.
+başyapıt|bir sanatçının ya da dönemin en değerli eseridir.
+heykel|taş, metal gibi maddelerden yontulmuş biçimdir.
+mimar|yapıları tasarlayan meslek sahibidir.
+anıt|bir kişiyi ya da olayı anmak için dikilen yapıdır.
+kalıntı|yıkılmış bir şeyden geriye kalan parçadır.
+arkeoloji|eski uygarlıkları kalıntılarından inceleyen bilimdir.
+el yazması|elle yazılmış eski kitap ya da belgedir.
+çeviri|bir metni bir dilden başka bir dile aktarmaktır.
+çevirmen|çeviri yapan kişidir.
+lehçe|bir dilin belirli bir bölgede konuşulan farklı biçimidir.
+deyim|kalıplaşmış, gerçek anlamından farklı anlam taşıyan söz grubudur.
+mecaz|bir sözün gerçek anlamı dışında kullanılmasıdır.
+ironi|söylenenin tersini kastetme sanatıdır.
+anlatıcı|bir hikâyeyi anlatan kişidir.
+kahramanlık|büyük cesaret ve yiğitlik gösterme durumudur.
+efsane|olağanüstü olayları anlatan halk anlatısıdır.
+mitoloji|bir ulusun tanrı ve kahraman efsanelerinin bütünüdür.
+kehanet|gelecekte olacakları önceden bildirmedir.
+lanet|birine kötülük gelmesi dileği ya da büyüsüdür.
+tılsım|kötülüklerden koruduğuna inanılan nesnedir.
+iksirci|eski çağlarda madenleri altına çevirmeye çalışan kişi, simyacıdır.
+kuşatma|bir kaleyi ya da şehri çevirip abluka altına alma.
+kale burcu|kale surlarından dışarı taşan savunma kulesidir.
+zırh|savaşta vücudu korumak için giyilen metal örtüdür.
+mızrak|ucunda sivri demir bulunan uzun saplı silahtır.
+okçu|okla atış yapan savaşçıdır.
+paralı asker|para karşılığında başka bir devlet için savaşan askerdir.
+hükümdar|bir ülkeyi yöneten kral ya da sultandır.
+imparatorluk|birçok ülke ve halkı tek yönetim altında toplayan devlettir.
+hanedan|bir ülkeyi kuşaklar boyu yöneten ailedir.
+soyluluk|asil bir aileden gelme durumu ya da soylular sınıfıdır.
+köle|özgürlüğü elinden alınıp başkasının malı sayılan kişidir.
+özgürleşme|baskıdan ya da kölelikten kurtulmadır.
+biyoçeşitlilik|bir bölgedeki canlı türlerinin çeşitliliğidir.
+mükemmeliyetçilik|her şeyin kusursuz olmasını isteme tutumudur.
+sorumsuzluk|görev ve davranışlarını üstlenmeme durumudur.
+karşılaştırılabilir|başka bir şeyle karşılaştırılabilecek kadar benzer anlamına gelir.
+küreselleşme|dünya ülkelerinin ekonomik ve kültürel olarak birbirine bağlanmasıdır.
+özelleştirme|devlet kuruluşlarının özel sektöre devredilmesidir.
+sürdürülebilirlik|kaynakları gelecek kuşakları düşünerek kullanmadır.
+kaçınılmazlık|bir şeyin önlenemez olma durumudur.
+bilinç|kişinin kendini ve çevresini algılama durumudur.

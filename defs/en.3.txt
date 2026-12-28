@@ -1,0 +1,264 @@
+bağımsızlık|freedom from being controlled by another person or country.
+demokrasi|a system of government in which people choose their leaders by voting.
+eşitlik|the state of everyone having the same rights and chances.
+adalet|fair treatment that gives everyone what they deserve.
+hoşgörü|willingness to accept views and ways different from your own.
+anlaşmazlık|a situation in which people do not agree.
+müzakere|formal discussion aimed at reaching an agreement.
+uzlaşma|an agreement in which each side gives up something.
+gerilim|a strained feeling between people or groups.
+kriz|a time of great difficulty or danger.
+işsizlik|the state of not having a job.
+yatırım|money put into something in order to make a profit.
+rekabet|a contest between people trying to win the same thing.
+girişimci|a person who starts a business, taking financial risks.
+sürdürmek|to keep something going.
+kaynak|a supply of something useful, or the place where it comes from.
+kirlilik|damage to air, water or land caused by harmful substances.
+yenilenebilir|able to be replaced naturally and not run out.
+nüfus|the number of people living in a place.
+göç|the movement of people or animals to a new place to live.
+kimlik|who or what a person is; also the document that shows it.
+miras|money or property left by someone who has died; traditions handed down.
+psikoloji|the scientific study of the mind and behaviour.
+algı|the way something is seen or understood through the senses.
+hipotez|an idea that has not yet been proved, used as a basis for study.
+kanıtlamak|to show that something is true.
+belirsizlik|the state of not being certain.
+karmaşık|made of many connected parts and hard to understand.
+olağanüstü|very unusual and remarkable.
+vazgeçilmez|so important that you cannot do without it.
+sorgulamak|to ask questions about something, doubting it.
+değerlendirmek|to judge the quality or value of something.
+vurgulamak|to give special importance to something.
+eleştirmek|to say what is wrong with something.
+savunmak|to protect against attack or argue in support of.
+ikna etmek|to make someone agree to do or believe something.
+tahmin etmek|to say what will happen in the future.
+ertelemek|to move something to a later time.
+abartmak|to make something seem bigger or more important than it is.
+küçümsemek|to think something is smaller or less important than it is.
+dayanışma|support and unity among members of a group.
+özgüven|belief in your own abilities.
+kararlılık|the quality of not giving up on a goal.
+dürüstlük|the quality of telling the truth and not cheating.
+sadakat|faithful support for a person or cause.
+nezaket|polite and considerate behaviour.
+cesaretlendirmek|to give someone confidence or hope.
+güvensizlik|a lack of confidence or of trust.
+uluslararası|involving more than one country.
+bilgilendirmek|to give someone information.
+iletişim|the sharing of information and ideas.
+araştırmacı|a person who carries out research.
+istatistik|the science of collecting and analysing numerical data.
+matematik|the science of numbers, quantities and shapes.
+mimarlık|the art and practice of designing buildings.
+edebiyat|written works valued as art, such as novels and poems.
+anlatım|the act of telling a story or describing something.
+soruşturma|an official examination of facts, especially about a crime.
+doğrulamak|to check that something is true.
+yorum|an explanation of the meaning of something.
+öncelik|something more important than other things.
+hayranlık|a feeling of great respect and approval.
+pişmanlık|a feeling of sadness about something you did.
+minnettarlık|the feeling of being thankful.
+huzursuzluk|a feeling of being uneasy or worried.
+uyum|a pleasing agreement between parts.
+denge|a state in which different forces are equal.
+tutarsızlık|the state of not being consistent.
+belirti|a sign of an illness or problem.
+teşhis|the identification of an illness.
+tedavi|medical care given to cure an illness.
+bağışıklık|the body's ability to resist disease.
+salgın|a disease spreading quickly among many people.
+aşı|a substance given to protect the body against a disease.
+cerrah|a doctor who performs operations.
+ameliyat|medical treatment in which the body is cut open.
+iyileşme|the process of getting well again.
+yasama|the process of making laws.
+anayasa|the set of basic laws by which a country is governed.
+egemenlik|the supreme power of a state to govern itself.
+diplomasi|the management of relations between countries.
+yaptırım|a penalty imposed for breaking a rule.
+antlaşma|a formal agreement between countries.
+müttefik|a country or person that joins with another for a common purpose.
+ittifak|a union formed between countries or groups.
+isyan|an organised attempt to fight against those in power.
+devrim|a sudden, complete change in government or society.
+propaganda|information used to spread a political idea, often misleadingly.
+sansür|the banning of parts of books, films or news.
+ideoloji|a set of political or social beliefs.
+bürokrasi|a system of government with many complicated rules.
+vatandaşlık|the legal status of belonging to a country.
+mülteci|a person forced to leave their country because of war or danger.
+azınlık|a smaller group within a larger population.
+çoğunluk|the larger part of a group.
+toplumsal|relating to society.
+kurum|a large organisation with a particular purpose.
+mevzuat|the body of laws and regulations in an area.
+denetim|the act of watching over work to make sure it is done correctly.
+vergi|money that people must pay to the government.
+bütçe|a plan of how much money will be earned and spent.
+gelir|money that is earned.
+gider|money that is spent.
+kâr|money gained when income is greater than costs.
+zarar|money lost when costs are greater than income.
+hisse|a part of a company that can be owned and traded.
+iflas|the state of being unable to pay debts.
+tüketici|a person who buys and uses goods and services.
+tedarik|the act of providing what is needed.
+talep|the desire of people to buy goods or services.
+ihracat|selling goods to other countries.
+ithalat|buying goods from other countries.
+pazarlama|the work of promoting and selling products.
+sözleşme|a written legal agreement.
+anlaşma|an arrangement agreed between people.
+ortaklık|a relationship in which people share a business.
+strateji|a plan for achieving a long-term goal.
+analiz|a detailed study of something's parts.
+yöntem|a way of doing something.
+kavram|an abstract idea.
+kuram|a set of ideas intended to explain facts.
+ilke|a basic rule or belief that guides behaviour.
+ölçüt|a standard by which something is judged.
+değişken|a quantity or factor that can change.
+örüntü|a regular arrangement or repeated way something happens.
+eğilim|a likelihood to behave or develop in a certain way.
+etken|one of the things that causes a result.
+olgu|something that exists and can be observed.
+iddia|a statement that something is true, without proof.
+gerekçe|a good reason for doing something.
+yanılgı|a mistaken belief.
+önerme|a statement that can be true or false.
+soyut|existing as an idea rather than a physical thing.
+somut|real and able to be touched.
+nesnel|not influenced by personal feelings.
+öznel|based on personal feelings.
+göreceli|judged in comparison with something else.
+mutlak|complete and not depending on anything else.
+evrensel|true or relevant for everyone everywhere.
+geçici|lasting for a short time.
+kalıcı|lasting for a long time or for ever.
+gizli|kept out of sight or secret.
+belirgin|easy to see or notice.
+ayrıntılı|including many details.
+kapsamlı|including everything.
+yüzeysel|not deep or thorough.
+özgün|new and not copied.
+yaratıcı|able to produce new and original ideas.
+esnek|able to bend or change easily.
+katı|hard and unable to bend; strict.
+sürekli|going on without stopping.
+aralıklı|stopping and starting at intervals.
+belirleyici|having the power to decide the outcome.
+olası|able to happen.
+muhtemel|likely to happen.
+benzersiz|unlike anything else.
+çeşitli|of many different kinds.
+ilgili|connected with what is being discussed.
+uygun|right for a purpose.
+yetersiz|not enough.
+gereksiz|not needed.
+zorunlu|required by a rule; obligatory.
+isteğe bağlı|left to your own choice.
+yasal|allowed by law.
+yasadışı|against the law.
+ahlaki|relating to right and wrong.
+etik|the study of what is morally right and wrong.
+vicdan|the inner sense of right and wrong.
+erdem|a morally good quality.
+kibir|the belief that you are better than others.
+alçakgönüllülük|the quality of not thinking you are better than others.
+bencillik|caring only about yourself.
+fedakârlık|giving up something for the sake of others.
+ihanet|the act of betraying someone's trust.
+intikam|harm done to someone in return for harm they did.
+bağışlama|the act of pardoning someone.
+öfke|a strong feeling of displeasure.
+endişe|a feeling of worry about what might happen.
+hayal kırıklığı|sadness when hopes are not met.
+coşku|great excitement and interest.
+özlem|a strong desire for someone or something far away.
+yalnızlık|the sad feeling of being alone.
+mahremiyet|the right to keep your personal life to yourself.
+gözetim|close watching of a person or place.
+algoritma|a set of steps for solving a problem.
+veritabanı|an organised collection of data stored on a computer.
+yazılım|the programs that run on a computer.
+donanım|the physical parts of a computer.
+yapay|made by people rather than nature.
+zekâ|the ability to learn, understand and think.
+otomasyon|the use of machines to do work without people.
+şifreleme|the process of turning information into a secret code.
+siber|relating to computers and the internet.
+yörünge|the curved path of an object around a star or planet.
+yerçekimi|the force that pulls things towards the Earth.
+molekül|the smallest unit of a substance, made of atoms.
+hücre|the smallest unit of a living thing.
+evrim|the gradual change of living things over generations.
+genetik|the study of genes and heredity.
+fosil|the remains of an ancient living thing preserved in rock.
+kıta|one of the large land masses of the Earth.
+yarımada|a piece of land almost surrounded by water.
+takımada|a group of islands.
+buzul|a large, slowly moving mass of ice.
+kuraklık|a long period without rain.
+kıtlık|a severe shortage of food.
+yoksulluk|the state of being very poor.
+refah|the state of living well and comfortably.
+kalkınma|economic and social growth.
+gerileme|a fall to a worse state.
+çöküş|a sudden failure or fall.
+yeniden yapılanma|reorganising something in a new way.
+dönüşüm|a complete change in form or nature.
+yenilik|a new idea, method or product.
+icat|the creation of something new.
+mucit|a person who invents things.
+patent|the legal right to be the only one to make or sell an invention.
+telif|the legal right to own a written or artistic work.
+yayıncı|a company that produces books or magazines.
+eleştirmen|a person who judges works of art.
+seyirci|the people watching a performance.
+sahne|the raised area where actors perform.
+başyapıt|an outstanding work of art.
+heykel|a figure carved or shaped from stone, metal or wood.
+mimar|a person who designs buildings.
+anıt|a structure built to remember a person or event.
+kalıntı|what is left after the rest has been destroyed.
+arkeoloji|the study of ancient peoples through their remains.
+el yazması|a book or document written by hand.
+çeviri|the act of changing words into another language.
+çevirmen|a person who translates.
+lehçe|a form of a language spoken in a particular region.
+deyim|a phrase whose meaning differs from its separate words.
+mecaz|a word used to mean something other than its literal meaning.
+ironi|the use of words to mean the opposite of what they say.
+anlatıcı|the person who tells a story.
+kahramanlık|great courage.
+efsane|an old story about extraordinary events.
+mitoloji|the myths and legends of a people.
+kehanet|a statement that something will happen in the future.
+lanet|a wish that harm will come to someone, cast as a spell.
+tılsım|an object believed to protect against evil.
+iksirci|a person who practised alchemy, trying to turn metals into gold.
+kuşatma|surrounding a castle or city to force it to surrender.
+kale burcu|a part of a fortress wall that sticks out for defence.
+zırh|metal covering worn to protect the body in battle.
+mızrak|a weapon with a long pole and a pointed tip.
+okçu|a person who shoots with a bow and arrows.
+paralı asker|a soldier who fights for money.
+hükümdar|a person who rules a country.
+imparatorluk|a group of countries ruled by one leader.
+hanedan|a family that rules a country for generations.
+soyluluk|the class of people with high social rank by birth.
+köle|a person owned by another and forced to work.
+özgürleşme|the act of being set free.
+biyoçeşitlilik|the variety of living things in an area.
+mükemmeliyetçilik|the need for everything to be perfect.
+sorumsuzluk|the lack of a sense of responsibility.
+karşılaştırılabilir|similar enough to be compared.
+küreselleşme|the process by which the world's economies and cultures become connected.
+özelleştirme|the transfer of a state business to private owners.
+sürdürülebilirlik|the use of resources in a way that does not use them up.
+kaçınılmazlık|the quality of being unavoidable.
+bilinç|awareness of yourself and your surroundings.

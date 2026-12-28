@@ -1,0 +1,271 @@
+su|the clear, colourless liquid that falls as rain and that all living things need.
+ateş|the flames, heat and light given off when something burns.
+ev|a building where people live.
+kitap|a set of printed pages bound together inside a cover, written to be read.
+kedi|a small furry animal with whiskers, often kept as a pet, that says "meow".
+köpek|a four-legged animal that barks, kept as a pet or for work; man's oldest companion.
+elma|a round fruit with red, yellow or green skin and crisp white flesh.
+ekmek|a basic food made from flour, water and yeast, baked in an oven.
+güneş|the star at the centre of our solar system that gives Earth light and heat.
+ay|the natural satellite that circles Earth and shines at night.
+yıldız|a huge ball of burning gas seen as a point of light in the night sky.
+deniz|the large body of salt water that covers most of Earth's surface.
+dağ|a very high natural rise of land, much taller than a hill.
+ağaç|a tall plant with a wooden trunk, branches and leaves.
+çiçek|the coloured, often sweet-smelling part of a plant that makes seeds.
+kılıç|a weapon with a long, sharp metal blade and a handle.
+kalkan|a broad piece of armour carried to block blows in battle.
+ejderha|a huge winged reptile of legends that breathes fire.
+kale|a large, strong building with thick walls, built for defence.
+kapı|a movable panel that opens and closes the entrance to a room or building.
+anahtar|a small shaped piece of metal used to open and close a lock.
+altın|a precious, shiny yellow metal that does not rust.
+gece|the dark part of each day, between sunset and sunrise.
+gün|a period of twenty-four hours, the time Earth takes to turn once.
+zaman|the ongoing passage of moments, measured in seconds, hours and years.
+yol|a way or track from one place to another.
+arkadaş|a person you know well, like and trust.
+el|the part at the end of the arm with four fingers and a thumb.
+kafa|the top part of the body that holds the brain, eyes and mouth.
+okul|a place where children go to be taught.
+şehir|a large town where many people live and work.
+kral|a man who rules a country, usually by birth.
+kraliçe|a woman who rules a country, or the wife of a king.
+savaş|armed fighting between countries or groups.
+barış|a time without war, when people live in calm and agreement.
+büyü|the power to make impossible things happen with spells and charms.
+gölge|the dark shape made when something blocks the light.
+ışık|the energy from the sun or a lamp that lets us see things.
+rüzgar|air moving across the land, sometimes gently, sometimes strongly.
+buz|water that has frozen solid.
+taş|a small piece of rock; the hard, solid material of the ground.
+kuş|an animal with feathers, wings and a beak that lays eggs.
+balık|an animal with fins and gills that lives in water.
+at|a large, strong animal with a mane, used for riding and pulling loads.
+yemek|things eaten to stay alive, especially a cooked meal.
+süt|the white liquid mammals make to feed their young.
+kırmızı|the colour of blood and of ripe strawberries.
+mavi|the colour of a clear sky and of the sea.
+yeşil|the colour of grass and leaves.
+siyah|the darkest colour, reflecting no light.
+küçük|little in size, amount or importance.
+hızlı|moving or able to move quickly.
+güçlü|having great strength, force or influence.
+orman|a large area covered with trees.
+nehir|a large stream of water flowing to the sea or a lake.
+hazine|a hidden store of gold, jewels and valuable things.
+canavar|a large, frightening and often wicked creature.
+kahraman|a person admired for courage and great deeds.
+zindan|a dark prison or cellar, often underground.
+iksir|a drink believed to have magical or healing powers.
+kemik|one of the hard parts that make up a skeleton.
+ruh|the invisible part of a person believed to give life and live on after death.
+bilgelik|the ability to use knowledge and experience to judge well.
+cesaret|the strength to face danger or fear.
+yolculuk|the act of travelling from one place to another.
+pencere|an opening in a wall, usually with glass, that lets in light and air.
+masa|a piece of furniture with a flat top and legs.
+sandalye|a seat with a back, made for one person.
+bilgisayar|an electronic machine that stores and processes information.
+tehlike|the chance of being harmed or hurt.
+deneyim|knowledge or skill gained by doing or living through things.
+özgürlük|the power to act, speak and think without being held back.
+karar|a choice made after thinking about the options.
+sağlık|the condition of the body and mind, especially being free from illness.
+bilgi|facts and understanding gained through learning or experience.
+gelecek|the time that is still to come.
+tarih|the study of past events, or those events themselves.
+hayal|an image or idea formed in the mind, not real.
+savaşçı|a brave and skilled fighter.
+sorumluluk|the duty to deal with something and to answer for your actions.
+güvenilir|able to be trusted to do what is expected.
+kaçınılmaz|certain to happen and impossible to avoid.
+tutarlı|always acting or thinking in the same way, without contradiction.
+kanıt|facts or signs showing that something is true.
+etkilemek|to have an effect on someone or something.
+başarmak|to succeed in doing something through effort.
+yeterli|as much as is needed.
+belirsiz|open to more than one meaning; unclear.
+tartışma|a discussion in which people argue opposing views.
+kuşku|a feeling of not being sure whether something is true.
+çaba|the work and energy put into trying to do something.
+olasılık|how likely it is that something will happen.
+yorumlamak|to explain or understand the meaning of something.
+sürdürülebilir|able to continue for a long time without using up resources.
+önyargı|an unfair opinion formed without knowing the facts.
+cömert|happy to give and share with others.
+anne|a woman who has given birth to or raises a child.
+baba|a man who is a parent.
+kardeş|a brother or sister.
+kız|a female child or young woman.
+oğlan|a male child or young man.
+adam|an adult male person.
+kadın|an adult female person.
+bebek|a very young child.
+öğretmen|a person whose job is to teach.
+öğrenci|a person who is studying at a school or university.
+doktor|a person trained to treat sick and injured people.
+yatak|a piece of furniture for sleeping on.
+oda|a part of a building separated by walls.
+mutfak|a room where food is prepared and cooked.
+bahçe|a piece of land next to a house where flowers, vegetables or trees are grown.
+köy|a small group of houses in the countryside.
+sokak|a road in a town, with buildings along it.
+araba|a road vehicle with an engine and four wheels.
+otobüs|a large vehicle that carries many passengers on the road.
+tren|a line of carriages pulled along a railway by an engine.
+uçak|a flying vehicle with wings and engines.
+gemi|a large boat that carries people or goods across the sea.
+bisiklet|a vehicle with two wheels that you ride by pushing pedals.
+para|coins and notes used to buy things.
+iş|an activity done to earn money, or any task that needs effort.
+sabah|the early part of the day, from sunrise until noon.
+akşam|the end of the day, between late afternoon and night.
+hafta|a period of seven days.
+yıl|a period of twelve months, the time Earth takes to go round the sun.
+saat|a period of sixty minutes.
+dakika|a period of sixty seconds.
+bugün|this present day.
+yarın|the day after today; more broadly, the near future.
+dün|the day before today.
+peynir|a food made from pressed and ripened milk curds.
+yumurta|the oval object laid by birds, in which a young one grows.
+et|the flesh of animals eaten as food.
+tavuk|a farm bird kept for its eggs and meat.
+çay|a hot drink made by soaking dried tea leaves in water.
+kahve|a hot, energising drink made from roasted coffee beans.
+şeker|a sweet substance made from sugar cane or sugar beet.
+tuz|a white substance used to flavour and preserve food.
+pirinç|small white grains from a plant grown in wet fields, eaten as food.
+çorba|a liquid food made by cooking meat or vegetables in water.
+muz|a long curved fruit with a yellow skin.
+portakal|a round, juicy citrus fruit with an orange skin.
+limon|a sour, juicy citrus fruit with a yellow skin.
+domates|a soft red fruit eaten as a vegetable.
+patates|a starchy vegetable that grows underground.
+sarı|the colour of lemons and of gold.
+beyaz|the colour of snow and milk; the lightest colour.
+büyük|large in size, amount or importance.
+sıcak|having a high temperature.
+soğuk|having a low temperature.
+yeni|recently made or used for the first time.
+eski|made or used a long time ago.
+güzel|pleasing to look at or to hear.
+iyi|of high quality or pleasant.
+kötü|unpleasant, harmful or of poor quality.
+uzun|measuring a great distance from end to end.
+kısa|small in length or brief in time.
+yavaş|moving at low speed.
+mutlu|feeling pleased and content.
+üzgün|feeling unhappy.
+kolay|not difficult; done without much effort.
+zor|difficult to do or understand.
+bir|the number 1, the first counting number.
+iki|the number 2, one more than one.
+üç|the number 3, one more than two.
+dört|the number 4, one more than three.
+beş|the number 5, one more than four.
+altı|the number 6, one more than five.
+yedi|the number 7, one more than six.
+sekiz|the number 8, one more than seven.
+dokuz|the number 9, one more than eight.
+on|the number 10, one more than nine.
+yüz|the number 100, ten times ten.
+baş|the top part of the body containing the brain and face.
+göz|the organ used for seeing.
+kulak|the organ used for hearing and keeping balance.
+burun|the part of the face used for smelling and breathing.
+ağız|the opening in the face used for eating and speaking.
+ayak|the part at the end of the leg that you stand on.
+kalp|the organ that pumps blood around the body.
+saç|the threads that grow on the head.
+diş|one of the hard white parts in the mouth used for biting and chewing.
+inek|a large female farm animal kept for milk and meat.
+fare|a small rodent with a long tail; also the device that moves a computer pointer.
+ayı|a large, heavy wild animal with thick fur.
+kurt|a wild animal like a large dog that hunts in packs.
+aslan|a large wild cat with a mane, called the king of beasts.
+yılan|a long reptile with no legs that slides along the ground.
+domuz|a farm animal with a thick body and short legs, kept for meat.
+koyun|a farm animal kept for its wool, milk and meat.
+yağmur|water falling in drops from clouds.
+kar|frozen water falling from clouds as soft white flakes.
+bulut|a white or grey mass of water vapour floating in the sky.
+gökyüzü|the space above the Earth that you see when you look up.
+göl|a large area of still water surrounded by land.
+ada|a piece of land surrounded by water.
+kum|tiny grains of rock found on beaches and in deserts.
+toprak|the loose top layer of the ground in which plants grow.
+yaprak|a flat, usually green part growing from a plant's stem.
+çanta|a container with handles or straps for carrying things.
+ayakkabı|a covering worn to protect the foot.
+elbise|a one-piece garment worn by women; also clothing in general.
+gömlek|a garment with a collar and buttons, worn on the upper body.
+şapka|a covering worn on the head.
+telefon|a device used to talk or send messages to someone far away.
+kalem|a tool used for writing or drawing.
+kağıt|thin sheets of material used for writing and printing.
+resim|an image made with paint, pencil or a camera.
+müzik|sounds arranged in rhythm and harmony as an art.
+oyun|an activity played for fun, following rules.
+şarkı|a short piece of music with words, sung aloud.
+dil|a system of words used by people to communicate; also the organ of taste in the mouth.
+kelime|a sound or group of letters that has a meaning on its own.
+isim|the word by which a person, place or thing is known.
+soru|something asked in order to get an answer.
+cevap|something said or written in reply to a question.
+renk|the quality of an object such as red or blue, seen when light reflects off it.
+hediye|something given to someone without asking for payment.
+doğum|the moment a baby or animal comes out of its mother's body.
+aile|a group of people related to each other, such as parents and children.
+yiyecek|anything that people and animals eat.
+içmek|to take liquid into the mouth and swallow it.
+uyumak|to rest with the eyes closed and the mind unconscious.
+koşmak|to move quickly on foot.
+yürümek|to move along by putting one foot in front of the other.
+okumak|to look at written words and understand them.
+yazmak|to form letters and words on a surface.
+görmek|to notice with the eyes.
+duymak|to notice sounds with the ears.
+konuşmak|to say words aloud.
+gelmek|to move towards the speaker or a place.
+gitmek|to move away to another place.
+vermek|to hand something to someone.
+almak|to get hold of something and keep it.
+sevmek|to feel deep affection for someone or something.
+bilmek|to have information in the mind.
+yapmak|to create or produce something.
+açmak|to move something so that it is no longer closed.
+kapatmak|to move something so that it is no longer open.
+oynamak|to take part in a game or have fun.
+şarkı söylemek|to make musical sounds with the voice.
+yüzmek|to move through water using the arms and legs.
+uçmak|to move through the air.
+beklemek|to stay where you are until something happens.
+satın almak|to get something by paying money for it.
+sormak|to say something in order to get information.
+yardım|support given to someone who needs it.
+evet|a word used to agree or say that something is true.
+hayır|a word used to refuse or disagree.
+merhaba|a word used to greet someone.
+teşekkürler|a word used to show gratitude.
+lütfen|a word used to make a request politely.
+hastane|a place where sick or injured people are cared for.
+kütüphane|a place where books are kept for reading or borrowing.
+restoran|a place where you can buy and eat a meal.
+market|a large shop selling food and household goods.
+havalimanı|a place where planes take off and land.
+istasyon|a place where trains or buses stop for passengers.
+köprü|a structure built over a river or road so people can cross.
+müze|a building where valuable objects of art or history are shown.
+tiyatro|a building where plays are performed, or the art of acting them.
+sinema|a building where films are shown, or the art of film.
+park|a public area of green land with trees in a town.
+plaj|an area of sand or pebbles beside the sea.
+otel|a building where travellers pay to stay the night.
+bilet|a small piece of paper showing you have paid to enter or travel.
+tatil|a time of rest away from work or school.
+seyahat|a trip from one place to another.
+harita|a drawing of an area showing its roads, rivers and places.
+ülke|an area of land with its own government and borders.
+dünya|the planet we live on.

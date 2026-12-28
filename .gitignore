@@ -1,0 +1,10 @@
+# denemeler ve eski taslaklar
+_*.html
+dbg.html
+logo-lab.html
+kat-gorselleri/
+monsters/
+monster_cizici.js
+# yalnızca yerelde kalanlar
+sunucu/
+STIL_VE_TELIF.md

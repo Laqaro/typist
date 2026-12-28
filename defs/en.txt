@@ -1,0 +1,1074 @@
+su|the clear, colourless liquid that falls as rain and that all living things need.
+ateş|the flames, heat and light given off when something burns.
+ev|a building where people live.
+kitap|a set of printed pages bound together inside a cover, written to be read.
+kedi|a small furry animal with whiskers, often kept as a pet, that says "meow".
+köpek|a four-legged animal that barks, kept as a pet or for work; man's oldest companion.
+elma|a round fruit with red, yellow or green skin and crisp white flesh.
+ekmek|a basic food made from flour, water and yeast, baked in an oven.
+güneş|the star at the centre of our solar system that gives Earth light and heat.
+ay|the natural satellite that circles Earth and shines at night.
+yıldız|a huge ball of burning gas seen as a point of light in the night sky.
+deniz|the large body of salt water that covers most of Earth's surface.
+dağ|a very high natural rise of land, much taller than a hill.
+ağaç|a tall plant with a wooden trunk, branches and leaves.
+çiçek|the coloured, often sweet-smelling part of a plant that makes seeds.
+kılıç|a weapon with a long, sharp metal blade and a handle.
+kalkan|a broad piece of armour carried to block blows in battle.
+ejderha|a huge winged reptile of legends that breathes fire.
+kale|a large, strong building with thick walls, built for defence.
+kapı|a movable panel that opens and closes the entrance to a room or building.
+anahtar|a small shaped piece of metal used to open and close a lock.
+altın|a precious, shiny yellow metal that does not rust.
+gece|the dark part of each day, between sunset and sunrise.
+gün|a period of twenty-four hours, the time Earth takes to turn once.
+zaman|the ongoing passage of moments, measured in seconds, hours and years.
+yol|a way or track from one place to another.
+arkadaş|a person you know well, like and trust.
+el|the part at the end of the arm with four fingers and a thumb.
+kafa|the top part of the body that holds the brain, eyes and mouth.
+okul|a place where children go to be taught.
+şehir|a large town where many people live and work.
+kral|a man who rules a country, usually by birth.
+kraliçe|a woman who rules a country, or the wife of a king.
+savaş|armed fighting between countries or groups.
+barış|a time without war, when people live in calm and agreement.
+büyü|the power to make impossible things happen with spells and charms.
+gölge|the dark shape made when something blocks the light.
+ışık|the energy from the sun or a lamp that lets us see things.
+rüzgar|air moving across the land, sometimes gently, sometimes strongly.
+buz|water that has frozen solid.
+taş|a small piece of rock; the hard, solid material of the ground.
+kuş|an animal with feathers, wings and a beak that lays eggs.
+balık|an animal with fins and gills that lives in water.
+at|a large, strong animal with a mane, used for riding and pulling loads.
+yemek|things eaten to stay alive, especially a cooked meal.
+süt|the white liquid mammals make to feed their young.
+kırmızı|the colour of blood and of ripe strawberries.
+mavi|the colour of a clear sky and of the sea.
+yeşil|the colour of grass and leaves.
+siyah|the darkest colour, reflecting no light.
+küçük|little in size, amount or importance.
+hızlı|moving or able to move quickly.
+güçlü|having great strength, force or influence.
+orman|a large area covered with trees.
+nehir|a large stream of water flowing to the sea or a lake.
+hazine|a hidden store of gold, jewels and valuable things.
+canavar|a large, frightening and often wicked creature.
+kahraman|a person admired for courage and great deeds.
+zindan|a dark prison or cellar, often underground.
+iksir|a drink believed to have magical or healing powers.
+kemik|one of the hard parts that make up a skeleton.
+ruh|the invisible part of a person believed to give life and live on after death.
+bilgelik|the ability to use knowledge and experience to judge well.
+cesaret|the strength to face danger or fear.
+yolculuk|the act of travelling from one place to another.
+pencere|an opening in a wall, usually with glass, that lets in light and air.
+masa|a piece of furniture with a flat top and legs.
+sandalye|a seat with a back, made for one person.
+bilgisayar|an electronic machine that stores and processes information.
+tehlike|the chance of being harmed or hurt.
+deneyim|knowledge or skill gained by doing or living through things.
+özgürlük|the power to act, speak and think without being held back.
+karar|a choice made after thinking about the options.
+sağlık|the condition of the body and mind, especially being free from illness.
+bilgi|facts and understanding gained through learning or experience.
+gelecek|the time that is still to come.
+tarih|the study of past events, or those events themselves.
+hayal|an image or idea formed in the mind, not real.
+savaşçı|a brave and skilled fighter.
+sorumluluk|the duty to deal with something and to answer for your actions.
+güvenilir|able to be trusted to do what is expected.
+kaçınılmaz|certain to happen and impossible to avoid.
+tutarlı|always acting or thinking in the same way, without contradiction.
+kanıt|facts or signs showing that something is true.
+etkilemek|to have an effect on someone or something.
+başarmak|to succeed in doing something through effort.
+yeterli|as much as is needed.
+belirsiz|open to more than one meaning; unclear.
+tartışma|a discussion in which people argue opposing views.
+kuşku|a feeling of not being sure whether something is true.
+çaba|the work and energy put into trying to do something.
+olasılık|how likely it is that something will happen.
+yorumlamak|to explain or understand the meaning of something.
+sürdürülebilir|able to continue for a long time without using up resources.
+önyargı|an unfair opinion formed without knowing the facts.
+cömert|happy to give and share with others.
+anne|a woman who has given birth to or raises a child.
+baba|a man who is a parent.
+kardeş|a brother or sister.
+kız|a female child or young woman.
+oğlan|a male child or young man.
+adam|an adult male person.
+kadın|an adult female person.
+bebek|a very young child.
+öğretmen|a person whose job is to teach.
+öğrenci|a person who is studying at a school or university.
+doktor|a person trained to treat sick and injured people.
+yatak|a piece of furniture for sleeping on.
+oda|a part of a building separated by walls.
+mutfak|a room where food is prepared and cooked.
+bahçe|a piece of land next to a house where flowers, vegetables or trees are grown.
+köy|a small group of houses in the countryside.
+sokak|a road in a town, with buildings along it.
+araba|a road vehicle with an engine and four wheels.
+otobüs|a large vehicle that carries many passengers on the road.
+tren|a line of carriages pulled along a railway by an engine.
+uçak|a flying vehicle with wings and engines.
+gemi|a large boat that carries people or goods across the sea.
+bisiklet|a vehicle with two wheels that you ride by pushing pedals.
+para|coins and notes used to buy things.
+iş|an activity done to earn money, or any task that needs effort.
+sabah|the early part of the day, from sunrise until noon.
+akşam|the end of the day, between late afternoon and night.
+hafta|a period of seven days.
+yıl|a period of twelve months, the time Earth takes to go round the sun.
+saat|a period of sixty minutes.
+dakika|a period of sixty seconds.
+bugün|this present day.
+yarın|the day after today; more broadly, the near future.
+dün|the day before today.
+peynir|a food made from pressed and ripened milk curds.
+yumurta|the oval object laid by birds, in which a young one grows.
+et|the flesh of animals eaten as food.
+tavuk|a farm bird kept for its eggs and meat.
+çay|a hot drink made by soaking dried tea leaves in water.
+kahve|a hot, energising drink made from roasted coffee beans.
+şeker|a sweet substance made from sugar cane or sugar beet.
+tuz|a white substance used to flavour and preserve food.
+pirinç|small white grains from a plant grown in wet fields, eaten as food.
+çorba|a liquid food made by cooking meat or vegetables in water.
+muz|a long curved fruit with a yellow skin.
+portakal|a round, juicy citrus fruit with an orange skin.
+limon|a sour, juicy citrus fruit with a yellow skin.
+domates|a soft red fruit eaten as a vegetable.
+patates|a starchy vegetable that grows underground.
+sarı|the colour of lemons and of gold.
+beyaz|the colour of snow and milk; the lightest colour.
+büyük|large in size, amount or importance.
+sıcak|having a high temperature.
+soğuk|having a low temperature.
+yeni|recently made or used for the first time.
+eski|made or used a long time ago.
+güzel|pleasing to look at or to hear.
+iyi|of high quality or pleasant.
+kötü|unpleasant, harmful or of poor quality.
+uzun|measuring a great distance from end to end.
+kısa|small in length or brief in time.
+yavaş|moving at low speed.
+mutlu|feeling pleased and content.
+üzgün|feeling unhappy.
+kolay|not difficult; done without much effort.
+zor|difficult to do or understand.
+bir|the number 1, the first counting number.
+iki|the number 2, one more than one.
+üç|the number 3, one more than two.
+dört|the number 4, one more than three.
+beş|the number 5, one more than four.
+altı|the number 6, one more than five.
+yedi|the number 7, one more than six.
+sekiz|the number 8, one more than seven.
+dokuz|the number 9, one more than eight.
+on|the number 10, one more than nine.
+yüz|the number 100, ten times ten.
+baş|the top part of the body containing the brain and face.
+göz|the organ used for seeing.
+kulak|the organ used for hearing and keeping balance.
+burun|the part of the face used for smelling and breathing.
+ağız|the opening in the face used for eating and speaking.
+ayak|the part at the end of the leg that you stand on.
+kalp|the organ that pumps blood around the body.
+saç|the threads that grow on the head.
+diş|one of the hard white parts in the mouth used for biting and chewing.
+inek|a large female farm animal kept for milk and meat.
+fare|a small rodent with a long tail; also the device that moves a computer pointer.
+ayı|a large, heavy wild animal with thick fur.
+kurt|a wild animal like a large dog that hunts in packs.
+aslan|a large wild cat with a mane, called the king of beasts.
+yılan|a long reptile with no legs that slides along the ground.
+domuz|a farm animal with a thick body and short legs, kept for meat.
+koyun|a farm animal kept for its wool, milk and meat.
+yağmur|water falling in drops from clouds.
+kar|frozen water falling from clouds as soft white flakes.
+bulut|a white or grey mass of water vapour floating in the sky.
+gökyüzü|the space above the Earth that you see when you look up.
+göl|a large area of still water surrounded by land.
+ada|a piece of land surrounded by water.
+kum|tiny grains of rock found on beaches and in deserts.
+toprak|the loose top layer of the ground in which plants grow.
+yaprak|a flat, usually green part growing from a plant's stem.
+çanta|a container with handles or straps for carrying things.
+ayakkabı|a covering worn to protect the foot.
+elbise|a one-piece garment worn by women; also clothing in general.
+gömlek|a garment with a collar and buttons, worn on the upper body.
+şapka|a covering worn on the head.
+telefon|a device used to talk or send messages to someone far away.
+kalem|a tool used for writing or drawing.
+kağıt|thin sheets of material used for writing and printing.
+resim|an image made with paint, pencil or a camera.
+müzik|sounds arranged in rhythm and harmony as an art.
+oyun|an activity played for fun, following rules.
+şarkı|a short piece of music with words, sung aloud.
+dil|a system of words used by people to communicate; also the organ of taste in the mouth.
+kelime|a sound or group of letters that has a meaning on its own.
+isim|the word by which a person, place or thing is known.
+soru|something asked in order to get an answer.
+cevap|something said or written in reply to a question.
+renk|the quality of an object such as red or blue, seen when light reflects off it.
+hediye|something given to someone without asking for payment.
+doğum|the moment a baby or animal comes out of its mother's body.
+aile|a group of people related to each other, such as parents and children.
+yiyecek|anything that people and animals eat.
+içmek|to take liquid into the mouth and swallow it.
+uyumak|to rest with the eyes closed and the mind unconscious.
+koşmak|to move quickly on foot.
+yürümek|to move along by putting one foot in front of the other.
+okumak|to look at written words and understand them.
+yazmak|to form letters and words on a surface.
+görmek|to notice with the eyes.
+duymak|to notice sounds with the ears.
+konuşmak|to say words aloud.
+gelmek|to move towards the speaker or a place.
+gitmek|to move away to another place.
+vermek|to hand something to someone.
+almak|to get hold of something and keep it.
+sevmek|to feel deep affection for someone or something.
+bilmek|to have information in the mind.
+yapmak|to create or produce something.
+açmak|to move something so that it is no longer closed.
+kapatmak|to move something so that it is no longer open.
+oynamak|to take part in a game or have fun.
+şarkı söylemek|to make musical sounds with the voice.
+yüzmek|to move through water using the arms and legs.
+uçmak|to move through the air.
+beklemek|to stay where you are until something happens.
+satın almak|to get something by paying money for it.
+sormak|to say something in order to get information.
+yardım|support given to someone who needs it.
+evet|a word used to agree or say that something is true.
+hayır|a word used to refuse or disagree.
+merhaba|a word used to greet someone.
+teşekkürler|a word used to show gratitude.
+lütfen|a word used to make a request politely.
+hastane|a place where sick or injured people are cared for.
+kütüphane|a place where books are kept for reading or borrowing.
+restoran|a place where you can buy and eat a meal.
+market|a large shop selling food and household goods.
+havalimanı|a place where planes take off and land.
+istasyon|a place where trains or buses stop for passengers.
+köprü|a structure built over a river or road so people can cross.
+müze|a building where valuable objects of art or history are shown.
+tiyatro|a building where plays are performed, or the art of acting them.
+sinema|a building where films are shown, or the art of film.
+park|a public area of green land with trees in a town.
+plaj|an area of sand or pebbles beside the sea.
+otel|a building where travellers pay to stay the night.
+bilet|a small piece of paper showing you have paid to enter or travel.
+tatil|a time of rest away from work or school.
+seyahat|a trip from one place to another.
+harita|a drawing of an area showing its roads, rivers and places.
+ülke|an area of land with its own government and borders.
+dünya|the planet we live on.
+hava|the state of the air outside, such as sun, rain or wind.
+mevsim|one of the four parts of the year: spring, summer, autumn and winter.
+ilkbahar|the season after winter, when plants begin to grow again.
+yaz|the warmest season of the year, after spring.
+sonbahar|the season after summer, when leaves fall from the trees.
+kış|the coldest season of the year, after autumn.
+hastalık|a condition in which the body or mind does not work properly.
+ilaç|a substance taken to treat or prevent illness.
+ağrı|an unpleasant feeling of hurting in part of the body.
+vücut|the whole physical form of a person or animal.
+parmak|one of the five long parts at the end of the hand or foot.
+omuz|the part of the body where the arm joins the trunk.
+diz|the joint in the middle of the leg.
+mide|the organ where food goes to be digested.
+kan|the red liquid that flows through the body carrying oxygen.
+sağlıklı|physically and mentally well; not ill.
+yorgun|needing rest or sleep.
+aç|wanting or needing food.
+kızgın|feeling strong displeasure; cross.
+korkmuş|feeling fear.
+şaşkın|feeling surprise at something unexpected.
+sessiz|making little or no noise.
+gürültülü|making a lot of noise.
+temiz|free from dirt or marks.
+kirli|covered with dirt or marks.
+pahalı|costing a lot of money.
+ucuz|costing little money.
+zengin|having a lot of money or possessions.
+fakir|having very little money.
+ağır|weighing a lot; hard to lift.
+hafif|weighing little; easy to lift.
+boş|containing nothing.
+dolu|containing as much as possible.
+yakın|a short distance away.
+uzak|a long distance away.
+erken|before the usual or expected time.
+geç|after the usual or expected time.
+her zaman|at all times; every time.
+asla|at no time; not ever.
+bazen|on some occasions but not always.
+şimdi|at this moment.
+burada|in this place.
+orada|in that place.
+mektup|a written message sent to someone, usually by post.
+haber|information about recent events.
+gazete|a printed paper published daily or weekly with news.
+dergi|a regular publication with articles and pictures.
+film|a story told in moving pictures, shown on a screen.
+fotoğraf|a picture taken with a camera.
+ekran|the flat surface on which pictures or information are shown.
+duvar|an upright structure that divides or surrounds a space.
+çatı|the structure covering the top of a building.
+merdiven|a set of steps leading from one floor to another.
+ayna|a piece of glass that reflects images.
+lamba|a device that gives light.
+bardak|a container made of glass for drinking from.
+tabak|a flat dish from which food is eaten.
+kaşık|a tool with a small bowl and handle for eating soup and soft food.
+çatal|a tool with prongs used to pick up food.
+bıçak|a tool with a sharp blade used for cutting.
+şişe|a container with a narrow neck for holding liquids.
+kutu|a container with flat sides and often a lid.
+tavşan|a small animal with long ears that hops quickly.
+tilki|a wild animal with red fur and a bushy tail, known for its cunning.
+kaplan|a large wild cat with orange fur and black stripes.
+fil|a very large animal with a trunk, tusks and big ears.
+maymun|a clever, agile animal that lives in trees and resembles humans.
+kartal|a large bird of prey with sharp eyes and strong claws.
+baykuş|a bird with large eyes that hunts at night.
+kelebek|an insect with large colourful wings that comes from a caterpillar.
+arı|a flying insect with a sting that makes honey.
+örümcek|a small creature with eight legs that spins webs.
+kurbağa|a small jumping animal that lives both in water and on land.
+kaplumbağa|a slow reptile with a hard shell around its body.
+yarasa|a flying mammal with wings that is active at night.
+mantar|a living thing that grows in damp places, some kinds of which can be eaten.
+çilek|a small, juicy red fruit with seeds on the outside.
+üzüm|a small round fruit that grows in bunches and is used to make wine.
+karpuz|a large fruit with a green rind and sweet, juicy red flesh.
+havuç|a long orange root vegetable.
+soğan|a round vegetable with layers and a strong smell.
+sarımsak|a plant with a strong taste, made up of small cloves.
+bal|a sweet, sticky substance made by bees from flowers.
+tereyağı|a soft yellow fat made from cream.
+pasta|a sweet baked food, often decorated with cream.
+dondurma|a sweet frozen food made from milk or cream.
+kahvaltı|the first meal of the day.
+akşam yemeği|the main meal eaten in the evening.
+spor|physical activity done for exercise or in competition.
+futbol|a game in which two teams kick a ball into the other team's goal.
+top|a round object used in games.
+takım|a group of people who work or play together.
+kazanmak|to be the best in a game or contest.
+kaybetmek|to be beaten in a game, or to no longer have something.
+öğrenmek|to gain knowledge or a skill.
+öğretmek|to help someone learn something.
+anlamak|to know the meaning of something.
+düşünmek|to use the mind to form ideas.
+hatırlamak|to bring back to the mind something from the past.
+unutmak|to stop remembering something.
+bulmak|to discover where something lost or wanted is.
+aramak|to look for something; also to call someone on the phone.
+göndermek|to make something go to a place or person.
+taşımak|to hold something and take it somewhere.
+çekmek|to move something towards yourself.
+itmek|to move something away from yourself.
+düşmek|to drop down to the ground.
+atlamak|to push yourself off the ground into the air.
+gülmek|to make sounds and smile because something is funny.
+ağlamak|to shed tears because of sadness or pain.
+dans|moving the body in rhythm to music.
+pişirmek|to prepare food by heating it.
+yıkamak|to clean something with water.
+temizlemek|to remove dirt from something.
+başlamak|to start doing something.
+bitirmek|to bring something to an end.
+toplum|people living together under shared rules and customs.
+hükümet|the group of people who run a country.
+ekonomi|the system of producing, buying and selling in a country.
+çevre|the natural world around people, animals and plants.
+eğitim|the process of teaching and learning.
+üniversite|an institution for higher education and research.
+araştırma|careful study done to discover new facts.
+deney|a scientific test done to see what happens.
+bilim|knowledge of the world gained through observation and experiment.
+sanat|the expression of ideas and feelings through creative work.
+kültür|the customs, arts and way of life of a group of people.
+gelenek|a custom passed down from generation to generation.
+din|a belief in and worship of a god or gods.
+siyaset|the activities involved in governing a country.
+seçim|a process in which people vote to choose leaders; also any choice.
+yasa|a rule made by a government that everyone must obey.
+mahkeme|a place where legal cases are decided by a judge.
+polis|the official body whose job is to keep order and stop crime.
+suç|an action that is against the law.
+hapishane|a building where criminals are kept as punishment.
+şirket|a business that makes or sells goods or services for profit.
+müdür|a person in charge of an organisation or department.
+toplantı|an occasion when people come together to discuss something.
+maaş|the fixed amount of money paid regularly for a job.
+fiyat|the amount of money something costs.
+fatura|a document showing how much is owed for goods or services.
+borç|money that is owed to someone.
+banka|a business that keeps and lends money.
+müşteri|a person who buys goods or services.
+ürün|something made to be sold.
+reklam|a public notice that promotes a product or service.
+başarı|the achievement of something you wanted.
+hata|something done wrongly.
+sorun|a difficult situation that needs to be dealt with.
+çözüm|a way of solving a problem.
+fikir|a thought or suggestion.
+görüş|what a person thinks about something.
+amaç|something you plan or hope to achieve.
+plan|a set of decisions about how to do something.
+fırsat|a chance to do something.
+tehdit|a warning or danger that harm may come.
+güven|the belief that someone or something is reliable.
+korku|the feeling caused by danger or threat.
+sevgi|a strong feeling of affection.
+nefret|a strong feeling of dislike.
+umut|the feeling that something good will happen.
+rüya|images and events experienced in the mind during sleep.
+anı|something remembered from the past.
+duygu|an emotion such as joy, anger or sadness.
+kıskançlık|the feeling of wanting what someone else has.
+utanç|the painful feeling of having done something wrong or foolish.
+gurur|satisfaction in your own achievements; too much of it is vanity.
+sabır|the ability to wait calmly without complaining.
+merak|the desire to know or learn something.
+dikkat|focusing the mind on something.
+yetenek|a natural ability to do something well.
+beceri|the ability to do something well, gained through practice.
+alışkanlık|something you do regularly, often without thinking.
+davranış|the way someone acts.
+kişilik|the qualities that make a person different from others.
+ilişki|the way two people or things are connected.
+evlilik|the legal union of two people as partners.
+komşu|a person who lives near you.
+misafir|a person who is visiting your home.
+yabancı|a person you do not know, or someone from another country.
+düşman|a person who hates or opposes another.
+asker|a member of an army.
+silah|an object used to attack or defend.
+zafer|success in a battle or contest.
+yenilgi|the state of being beaten.
+sınır|the line dividing two countries or areas.
+kalabalık|a large group of people gathered together.
+olay|something that happens, especially something important.
+kaza|an unexpected event that causes damage or injury.
+yangın|a large fire that destroys property.
+deprem|a sudden shaking of the ground.
+fırtına|violent weather with strong winds and rain.
+sel|a large amount of water covering land that is usually dry.
+iklim|the usual weather conditions of an area over many years.
+enerji|the power that makes things work or move.
+makine|a device with moving parts that does work.
+araç|a tool or vehicle used to do a job.
+teknoloji|the use of scientific knowledge for practical purposes.
+internet|the global network connecting computers around the world.
+şifre|a secret word used to get into an account or system.
+uygulama|a program that runs on a phone or computer.
+dosya|a collection of documents or data stored together.
+mesaj|a piece of information sent to someone.
+konu|the subject being talked or written about.
+hikaye|an account of real or imagined events.
+roman|a long written story about imaginary people and events.
+şiir|a piece of writing using rhythm and imagery to express feelings.
+yazar|a person who writes books or articles.
+ressam|an artist who paints pictures.
+şarkıcı|a person who sings, especially as a job.
+oyuncu|a person who acts in plays or films, or who plays a game.
+mühendis|a person who designs and builds machines or structures.
+avukat|a person trained to give legal advice and represent people in court.
+hemşire|a person trained to care for sick people.
+çiftçi|a person who grows crops or raises animals.
+balıkçı|a person who catches fish as a job.
+aşçı|a person who cooks food as a job.
+pilot|a person who flies a plane.
+gazeteci|a person who gathers and writes news.
+tarihçi|a person who studies and writes about history.
+dağcı|a person who climbs mountains.
+şövalye|an armoured warrior on horseback in the Middle Ages, bound by honour.
+büyücü|a man believed to have magical powers.
+cadı|a woman in stories who uses magic, often for evil.
+hayalet|the spirit of a dead person believed to appear to the living.
+dev|a creature of stories that is enormously tall and strong.
+cüce|a short creature of legends, often living in mines.
+prens|the son of a king or queen.
+prenses|the daughter of a king or queen, or a prince's wife.
+taç|a decorative headdress worn by a king or queen.
+saray|a large, grand house where a ruler lives.
+kule|a tall, narrow building or part of a building.
+mağara|a natural hollow space underground or in a cliff.
+çöl|a very dry area with little rain, often covered with sand.
+orman yangını|a large, uncontrolled fire in a forest or countryside.
+volkan|a mountain that throws out lava, ash and gas.
+şelale|a place where a river falls from a height.
+vadi|a low area of land between hills or mountains.
+okyanus|one of the huge bodies of salt water that separate continents.
+gezegen|a large body in space that moves around a star.
+evren|everything that exists, including all of space and time.
+yolcu|a person travelling in a vehicle.
+bavul|a large case for carrying clothes when travelling.
+pasaport|an official document needed to travel abroad.
+manzara|everything you can see when you look across a large area.
+macera|an exciting and unusual experience, often with danger.
+sır|something kept hidden from others.
+bulmaca|a game or problem that needs thought to solve.
+ödül|something given in recognition of an achievement.
+ceza|a penalty for breaking a rule or law.
+kural|an instruction saying what is allowed.
+izin|the right to do something given by someone in charge.
+seçenek|one of the things you can choose.
+neden|the cause or explanation of something.
+sonuç|what happens because of something else.
+değişim|the act of becoming different.
+gelişme|growth or progress towards a better state.
+yönetmek|to be in charge of and control something.
+korumak|to keep someone or something safe.
+saldırmak|to try to hurt or damage someone or something.
+kaçmak|to get away from a place or danger.
+saklanmak|to go where you cannot be seen.
+inanmak|to accept that something is true.
+hayal etmek|to form a picture of something in the mind.
+karşılaştırmak|to look at things to see how they are alike or different.
+açıklamak|to make something clear.
+tartışmak|to talk about something with others, sharing views.
+önermek|to put forward an idea for others to consider.
+reddetmek|to say you will not do or accept something.
+kabul etmek|to agree to take or believe something.
+geliştirmek|to make something better.
+yok etmek|to damage something so badly that it no longer exists.
+inşa etmek|to make a structure by putting parts together.
+keşfetmek|to find something for the first time.
+bağımsızlık|freedom from being controlled by another person or country.
+demokrasi|a system of government in which people choose their leaders by voting.
+eşitlik|the state of everyone having the same rights and chances.
+adalet|fair treatment that gives everyone what they deserve.
+hoşgörü|willingness to accept views and ways different from your own.
+anlaşmazlık|a situation in which people do not agree.
+müzakere|formal discussion aimed at reaching an agreement.
+uzlaşma|an agreement in which each side gives up something.
+gerilim|a strained feeling between people or groups.
+kriz|a time of great difficulty or danger.
+işsizlik|the state of not having a job.
+yatırım|money put into something in order to make a profit.
+rekabet|a contest between people trying to win the same thing.
+girişimci|a person who starts a business, taking financial risks.
+sürdürmek|to keep something going.
+kaynak|a supply of something useful, or the place where it comes from.
+kirlilik|damage to air, water or land caused by harmful substances.
+yenilenebilir|able to be replaced naturally and not run out.
+nüfus|the number of people living in a place.
+göç|the movement of people or animals to a new place to live.
+kimlik|who or what a person is; also the document that shows it.
+miras|money or property left by someone who has died; traditions handed down.
+psikoloji|the scientific study of the mind and behaviour.
+algı|the way something is seen or understood through the senses.
+hipotez|an idea that has not yet been proved, used as a basis for study.
+kanıtlamak|to show that something is true.
+belirsizlik|the state of not being certain.
+karmaşık|made of many connected parts and hard to understand.
+olağanüstü|very unusual and remarkable.
+vazgeçilmez|so important that you cannot do without it.
+sorgulamak|to ask questions about something, doubting it.
+değerlendirmek|to judge the quality or value of something.
+vurgulamak|to give special importance to something.
+eleştirmek|to say what is wrong with something.
+savunmak|to protect against attack or argue in support of.
+ikna etmek|to make someone agree to do or believe something.
+tahmin etmek|to say what will happen in the future.
+ertelemek|to move something to a later time.
+abartmak|to make something seem bigger or more important than it is.
+küçümsemek|to think something is smaller or less important than it is.
+dayanışma|support and unity among members of a group.
+özgüven|belief in your own abilities.
+kararlılık|the quality of not giving up on a goal.
+dürüstlük|the quality of telling the truth and not cheating.
+sadakat|faithful support for a person or cause.
+nezaket|polite and considerate behaviour.
+cesaretlendirmek|to give someone confidence or hope.
+güvensizlik|a lack of confidence or of trust.
+uluslararası|involving more than one country.
+bilgilendirmek|to give someone information.
+iletişim|the sharing of information and ideas.
+araştırmacı|a person who carries out research.
+istatistik|the science of collecting and analysing numerical data.
+matematik|the science of numbers, quantities and shapes.
+mimarlık|the art and practice of designing buildings.
+edebiyat|written works valued as art, such as novels and poems.
+anlatım|the act of telling a story or describing something.
+soruşturma|an official examination of facts, especially about a crime.
+doğrulamak|to check that something is true.
+yorum|an explanation of the meaning of something.
+öncelik|something more important than other things.
+hayranlık|a feeling of great respect and approval.
+pişmanlık|a feeling of sadness about something you did.
+minnettarlık|the feeling of being thankful.
+huzursuzluk|a feeling of being uneasy or worried.
+uyum|a pleasing agreement between parts.
+denge|a state in which different forces are equal.
+tutarsızlık|the state of not being consistent.
+belirti|a sign of an illness or problem.
+teşhis|the identification of an illness.
+tedavi|medical care given to cure an illness.
+bağışıklık|the body's ability to resist disease.
+salgın|a disease spreading quickly among many people.
+aşı|a substance given to protect the body against a disease.
+cerrah|a doctor who performs operations.
+ameliyat|medical treatment in which the body is cut open.
+iyileşme|the process of getting well again.
+yasama|the process of making laws.
+anayasa|the set of basic laws by which a country is governed.
+egemenlik|the supreme power of a state to govern itself.
+diplomasi|the management of relations between countries.
+yaptırım|a penalty imposed for breaking a rule.
+antlaşma|a formal agreement between countries.
+müttefik|a country or person that joins with another for a common purpose.
+ittifak|a union formed between countries or groups.
+isyan|an organised attempt to fight against those in power.
+devrim|a sudden, complete change in government or society.
+propaganda|information used to spread a political idea, often misleadingly.
+sansür|the banning of parts of books, films or news.
+ideoloji|a set of political or social beliefs.
+bürokrasi|a system of government with many complicated rules.
+vatandaşlık|the legal status of belonging to a country.
+mülteci|a person forced to leave their country because of war or danger.
+azınlık|a smaller group within a larger population.
+çoğunluk|the larger part of a group.
+toplumsal|relating to society.
+kurum|a large organisation with a particular purpose.
+mevzuat|the body of laws and regulations in an area.
+denetim|the act of watching over work to make sure it is done correctly.
+vergi|money that people must pay to the government.
+bütçe|a plan of how much money will be earned and spent.
+gelir|money that is earned.
+gider|money that is spent.
+kâr|money gained when income is greater than costs.
+zarar|money lost when costs are greater than income.
+hisse|a part of a company that can be owned and traded.
+iflas|the state of being unable to pay debts.
+tüketici|a person who buys and uses goods and services.
+tedarik|the act of providing what is needed.
+talep|the desire of people to buy goods or services.
+ihracat|selling goods to other countries.
+ithalat|buying goods from other countries.
+pazarlama|the work of promoting and selling products.
+sözleşme|a written legal agreement.
+anlaşma|an arrangement agreed between people.
+ortaklık|a relationship in which people share a business.
+strateji|a plan for achieving a long-term goal.
+analiz|a detailed study of something's parts.
+yöntem|a way of doing something.
+kavram|an abstract idea.
+kuram|a set of ideas intended to explain facts.
+ilke|a basic rule or belief that guides behaviour.
+ölçüt|a standard by which something is judged.
+değişken|a quantity or factor that can change.
+örüntü|a regular arrangement or repeated way something happens.
+eğilim|a likelihood to behave or develop in a certain way.
+etken|one of the things that causes a result.
+olgu|something that exists and can be observed.
+iddia|a statement that something is true, without proof.
+gerekçe|a good reason for doing something.
+yanılgı|a mistaken belief.
+önerme|a statement that can be true or false.
+soyut|existing as an idea rather than a physical thing.
+somut|real and able to be touched.
+nesnel|not influenced by personal feelings.
+öznel|based on personal feelings.
+göreceli|judged in comparison with something else.
+mutlak|complete and not depending on anything else.
+evrensel|true or relevant for everyone everywhere.
+geçici|lasting for a short time.
+kalıcı|lasting for a long time or for ever.
+gizli|kept out of sight or secret.
+belirgin|easy to see or notice.
+ayrıntılı|including many details.
+kapsamlı|including everything.
+yüzeysel|not deep or thorough.
+özgün|new and not copied.
+yaratıcı|able to produce new and original ideas.
+esnek|able to bend or change easily.
+katı|hard and unable to bend; strict.
+sürekli|going on without stopping.
+aralıklı|stopping and starting at intervals.
+belirleyici|having the power to decide the outcome.
+olası|able to happen.
+muhtemel|likely to happen.
+benzersiz|unlike anything else.
+çeşitli|of many different kinds.
+ilgili|connected with what is being discussed.
+uygun|right for a purpose.
+yetersiz|not enough.
+gereksiz|not needed.
+zorunlu|required by a rule; obligatory.
+isteğe bağlı|left to your own choice.
+yasal|allowed by law.
+yasadışı|against the law.
+ahlaki|relating to right and wrong.
+etik|the study of what is morally right and wrong.
+vicdan|the inner sense of right and wrong.
+erdem|a morally good quality.
+kibir|the belief that you are better than others.
+alçakgönüllülük|the quality of not thinking you are better than others.
+bencillik|caring only about yourself.
+fedakârlık|giving up something for the sake of others.
+ihanet|the act of betraying someone's trust.
+intikam|harm done to someone in return for harm they did.
+bağışlama|the act of pardoning someone.
+öfke|a strong feeling of displeasure.
+endişe|a feeling of worry about what might happen.
+hayal kırıklığı|sadness when hopes are not met.
+coşku|great excitement and interest.
+özlem|a strong desire for someone or something far away.
+yalnızlık|the sad feeling of being alone.
+mahremiyet|the right to keep your personal life to yourself.
+gözetim|close watching of a person or place.
+algoritma|a set of steps for solving a problem.
+veritabanı|an organised collection of data stored on a computer.
+yazılım|the programs that run on a computer.
+donanım|the physical parts of a computer.
+yapay|made by people rather than nature.
+zekâ|the ability to learn, understand and think.
+otomasyon|the use of machines to do work without people.
+şifreleme|the process of turning information into a secret code.
+siber|relating to computers and the internet.
+yörünge|the curved path of an object around a star or planet.
+yerçekimi|the force that pulls things towards the Earth.
+molekül|the smallest unit of a substance, made of atoms.
+hücre|the smallest unit of a living thing.
+evrim|the gradual change of living things over generations.
+genetik|the study of genes and heredity.
+fosil|the remains of an ancient living thing preserved in rock.
+kıta|one of the large land masses of the Earth.
+yarımada|a piece of land almost surrounded by water.
+takımada|a group of islands.
+buzul|a large, slowly moving mass of ice.
+kuraklık|a long period without rain.
+kıtlık|a severe shortage of food.
+yoksulluk|the state of being very poor.
+refah|the state of living well and comfortably.
+kalkınma|economic and social growth.
+gerileme|a fall to a worse state.
+çöküş|a sudden failure or fall.
+yeniden yapılanma|reorganising something in a new way.
+dönüşüm|a complete change in form or nature.
+yenilik|a new idea, method or product.
+icat|the creation of something new.
+mucit|a person who invents things.
+patent|the legal right to be the only one to make or sell an invention.
+telif|the legal right to own a written or artistic work.
+yayıncı|a company that produces books or magazines.
+eleştirmen|a person who judges works of art.
+seyirci|the people watching a performance.
+sahne|the raised area where actors perform.
+başyapıt|an outstanding work of art.
+heykel|a figure carved or shaped from stone, metal or wood.
+mimar|a person who designs buildings.
+anıt|a structure built to remember a person or event.
+kalıntı|what is left after the rest has been destroyed.
+arkeoloji|the study of ancient peoples through their remains.
+el yazması|a book or document written by hand.
+çeviri|the act of changing words into another language.
+çevirmen|a person who translates.
+lehçe|a form of a language spoken in a particular region.
+deyim|a phrase whose meaning differs from its separate words.
+mecaz|a word used to mean something other than its literal meaning.
+ironi|the use of words to mean the opposite of what they say.
+anlatıcı|the person who tells a story.
+kahramanlık|great courage.
+efsane|an old story about extraordinary events.
+mitoloji|the myths and legends of a people.
+kehanet|a statement that something will happen in the future.
+lanet|a wish that harm will come to someone, cast as a spell.
+tılsım|an object believed to protect against evil.
+iksirci|a person who practised alchemy, trying to turn metals into gold.
+kuşatma|surrounding a castle or city to force it to surrender.
+kale burcu|a part of a fortress wall that sticks out for defence.
+zırh|metal covering worn to protect the body in battle.
+mızrak|a weapon with a long pole and a pointed tip.
+okçu|a person who shoots with a bow and arrows.
+paralı asker|a soldier who fights for money.
+hükümdar|a person who rules a country.
+imparatorluk|a group of countries ruled by one leader.
+hanedan|a family that rules a country for generations.
+soyluluk|the class of people with high social rank by birth.
+köle|a person owned by another and forced to work.
+özgürleşme|the act of being set free.
+biyoçeşitlilik|the variety of living things in an area.
+mükemmeliyetçilik|the need for everything to be perfect.
+sorumsuzluk|the lack of a sense of responsibility.
+karşılaştırılabilir|similar enough to be compared.
+küreselleşme|the process by which the world's economies and cultures become connected.
+özelleştirme|the transfer of a state business to private owners.
+sürdürülebilirlik|the use of resources in a way that does not use them up.
+kaçınılmazlık|the quality of being unavoidable.
+bilinç|awareness of yourself and your surroundings.
+varsayım|something accepted as true without proof.
+çelişki|a situation in which two things cannot both be true.
+şeffaflık|the quality of being open and clear for all to see.
+ayrımcılık|unfair treatment of people because of who they are.
+yolsuzluk|dishonest behaviour by people in power for personal gain.
+enflasyon|a general rise in prices over time.
+altyapı|the basic systems a country needs, such as roads and power.
+medeniyet|an advanced stage of human society and culture.
+felsefe|the study of the nature of knowledge, reality and existence.
+farkındalık|knowledge that something exists.
+dayanıklılık|the ability to recover quickly from difficulties.
+kayıtsızlık|a lack of interest or concern.
+güvenilirlik|the quality of being dependable.
+anlaşılmaz|impossible to understand.
+verimlilik|the ability to work well without wasting time or energy.
+tanıklık|a formal statement of what someone has seen or knows.
+muğlaklık|the quality of having more than one meaning.
+kinaye|an indirect remark that suggests something unpleasant.
+ikilem|a situation requiring a choice between two difficult options.
+paradoks|a statement that seems to contradict itself but may be true.
+safsata|clever but false reasoning.
+totoloji|saying the same thing twice in different words.
+anakronizm|something placed in the wrong period of time.
+epistemoloji|the branch of philosophy that studies knowledge.
+ontoloji|the branch of philosophy that studies the nature of being.
+metafizik|the branch of philosophy dealing with reality beyond the physical.
+diyalektik|a method of reasoning through the conflict of opposing ideas.
+nihilizm|the belief that life has no meaning or values.
+şüphecilik|an attitude of doubting that knowledge can be certain.
+determinizm|the belief that all events are caused by earlier events.
+pragmatizm|judging ideas by their practical results.
+idealizm|the belief that reality is shaped by the mind; also pursuing high ideals.
+ahlaksızlık|wicked or immoral behaviour.
+ikiyüzlülük|pretending to have beliefs you do not really hold.
+dalkavukluk|excessive flattery of powerful people for gain.
+kurnazlık|cleverness used to deceive.
+sinsilik|the quality of being sly and deceitful.
+kibirli|behaving as if you are better than others.
+alaycı|using mocking remarks.
+inatçı|refusing to change your mind.
+çekingen|reluctant to speak or show feelings; reserved.
+geveze|fond of talking a great deal.
+cimri|unwilling to spend money.
+savurgan|spending money carelessly.
+titiz|very careful and precise.
+dikkatsiz|not paying enough attention.
+zeki|quick to learn and understand.
+bilgiç|too concerned with showing off knowledge or small details.
+gösterişli|designed to attract attention and impress.
+sade|simple, without decoration.
+zarif|graceful and stylish.
+kaba|impolite and offensive.
+nazik|friendly, generous and considerate.
+acımasız|showing no pity.
+merhametli|showing compassion and forgiveness.
+yorulmak bilmez|working hard without getting tired.
+dayanılmaz|too painful or unpleasant to bear.
+geri dönülmez|impossible to reverse.
+vazgeçmek|to give up something willingly.
+yüceltmek|to praise and honour greatly.
+aşağılamak|to make someone feel ashamed and foolish.
+kışkırtmak|to deliberately cause an angry reaction.
+yatıştırmak|to calm someone by giving them what they want.
+hafifletmek|to make pain or trouble less severe.
+ağırlaştırmak|to make a problem worse.
+dolandırmak|to cheat someone out of money.
+gasp etmek|to take power or property by force.
+bozguna uğratmak|to defeat completely and put to flight.
+kaçamak|avoiding a direct answer.
+yaltaklanmak|to act humbly to win favour.
+mırıldanmak|to speak quietly and unclearly.
+fısıldamak|to speak very softly.
+haykırmak|to cry out suddenly.
+kekelemek|to speak with sudden stops and repeated sounds.
+iç çekmek|to breathe out long and deeply, showing sadness or relief.
+ürpermek|to tremble with fear or cold.
+sendelemek|to walk unsteadily, almost falling.
+süzülmek|to move smoothly and silently.
+sürünmek|to move slowly on hands and knees or on the belly.
+pırıltı|a faint, wavering light.
+alacakaranlık|the soft light just after sunset.
+şafak|the first light of day.
+gündönümü|the longest or shortest day of the year.
+ekinoks|a day when day and night are of equal length.
+takımyıldız|a group of stars forming a recognisable pattern.
+kuyrukluyıldız|an icy body in space with a glowing tail.
+göktaşı|a piece of rock from space that has landed on Earth.
+tutulma|the darkening of the sun or moon by the shadow of another body.
+serap|an optical illusion, such as water seen in the desert.
+girdap|water spinning rapidly in a circle.
+çığ|a mass of snow sliding rapidly down a mountain.
+bataklık|soft, wet, muddy land.
+uçurum|a steep high face of rock.
+kanyon|a deep, narrow valley cut by a river.
+sarkıt|a rock formation hanging from a cave ceiling.
+kehribar|hard yellow fossilised tree resin.
+zümrüt|a bright green precious stone.
+yakut|a deep red precious stone.
+safir|a bright blue precious stone.
+inci|a small shiny gem that grows inside an oyster.
+fildişi|the hard white material of elephant tusks.
+parşömen|animal skin prepared for writing on.
+mühür|a stamp used to show a document is genuine.
+arma|the emblem of a family or nation.
+sancak|a flag carried as the symbol of a group.
+mahzen|an underground room used for storage.
+labirent|a complicated network of paths in which it is hard to find your way.
+gizem|something that cannot be explained.
+kâhin|a person believed to foretell the future.
+simyacı|a person who uses magical powers; a sorcerer.
+büyülü|under a magic spell; charming.
+ölümsüz|living for ever.
+ölümlü|subject to death.
+sonsuzluk|time without end.
+kader|the events believed to be fixed in advance for a person.
+tesadüf|an unplanned meeting of events.
+uyanış|the act of waking up or becoming aware.
+aydınlanma|the state of gaining spiritual or intellectual understanding.
+çileci|living a strict life without pleasures.
+münzevi|a person who lives alone, away from society.
+gezgin|a person who travels from place to place.
+sürgün|being forced to live away from your country.
+hasret|a deep longing for someone or something.
+huşu|deep respect mixed with wonder.
+dehşet|intense fear and shock.
+vahşet|an extremely cruel act.
+yıkım|great destruction.
+kıyamet|the end of the world.
+diriliş|rising from the dead.
+kurtuluş|being saved from harm or loss.
+yozlaşma|decline to a worse moral or physical state.
+meşruiyet|conformity to the law; being acceptable.
+otokrasi|government by one person with total power.
+oligarşi|government by a small group of people.
+anarşi|a state of disorder with no government.
+tiranlık|cruel and unfair rule.
+hegemonya|dominance of one group over others.
+sömürgecilik|the policy of taking control of other countries.
+emperyalizm|the policy of extending a country's power over others.
+milliyetçilik|strong devotion to one's own nation.
+kozmopolit|including people from many countries.
+gerici|opposed to social change.
+ilerici|in favour of social reform.
+muhafazakâr|wishing to preserve traditional values.
+liberal|in favour of individual freedom.
+radikal|favouring complete change.
+ılımlı|not extreme.
+tarafsız|not supporting any side.
+önyargısız|free from prejudice.
+kayıtsız şartsız|without any conditions.
+vazgeçilmezlik|the quality of being absolutely necessary.
+anlaşılırlık|the quality of being easy to understand.
+karşılıklılık|the practice of exchanging things equally.
+tutarlılık|the quality of being logical and consistent.
+özerklik|the right to govern oneself.
+çokkültürlülük|the presence of several cultures in one society.
+kendiliğindenlik|acting without planning.
+duyarsızlaştırma|making someone less sensitive to something.
+anlamsızlık|the lack of meaning or purpose.
+yabancılaşma|the feeling of being isolated from others.
+içgörü|a deep understanding of a situation.
+sezgi|the ability to know something without reasoning.
+önsezi|a feeling that something is about to happen.
+hayranlık uyandırıcı|inspiring wonder and respect.
+amca|the brother of your father or mother.
+teyze|the sister of your mother or father.
+kuzen|the child of your uncle or aunt.
+torun|the child of your son or daughter.
+dede|the father of your father or mother.
+nine|the mother of your father or mother.
+düğün|a marriage ceremony and celebration.
+parti|a social gathering for fun; also a political organisation.
+bayram|a day or period of religious or national celebration.
+pazar|a place where goods are bought and sold, often outdoors.
+dükkan|a small store where goods are sold.
+fırın|an enclosed space for baking and roasting food.
+buzdolabı|an electric cupboard that keeps food cold.
+battaniye|a thick cover used on a bed.
+yastık|a soft cushion for the head in bed.
+havlu|a cloth used for drying the body.
+sabun|a substance used with water for washing.
+diş fırçası|a small brush for cleaning teeth.
+tarak|a toothed tool for tidying hair.
+gözlük|lenses in a frame worn to see better.
+eldiven|a covering for the hand.
+atkı|a long piece of cloth worn around the neck.
+ceket|a short coat with sleeves.
+pantolon|a garment covering each leg separately.
+etek|a garment hanging from the waist.
+çorap|a soft covering for the foot.
+yüzük|a small circle of metal worn on a finger.
+kolye|a piece of jewellery worn around the neck.
+şemsiye|a folding device that protects from rain or sun.
+cüzdan|a small flat case for money and cards.
+düzenlemek|to arrange things in order.
+desteklemek|to help or encourage someone.
+güçlendirmek|to make stronger.
+zayıflatmak|to make weaker.
+azaltmak|to make smaller in amount.
+artırmak|to make larger in amount.
+sağlamak|to supply something needed.
+içermek|to have something inside or as part.
+ortaya çıkmak|to come into view or into existence.
+yansıtmak|to throw back light or images; to show.
+belirlemek|to establish exactly.
+tanımlamak|to state the meaning of something.
+uygulamak|to put a plan or rule into action.
+yararlanmak|to get an advantage from something.
+katılmak|to take part.
+ayırt etmek|to recognise the difference between things.
+dönüştürmek|to change into a different form.
+dağıtmak|to share out among people or places.
+yaymak|to extend over a wider area.
+yoğunlaşmak|to focus all attention on something.
+dayanmak|to suffer patiently; to last.
+ilerlemek|to move forward.
+gerçekleştirmek|to succeed in completing something.
+ödünç almak|to take something to use and return later.
+kiralamak|to pay to use something for a time.
+sigorta|an arrangement that pays you if something is lost or damaged.
+emeklilik|the period after you stop working.
+başvuru|a formal request for a job or right.
+mülakat|a formal meeting to assess a candidate.
+deneyimli|having knowledge gained over time.
+yetkili|having official permission.
+bağımlılık|the inability to stop using something harmful.
+alışveriş|the activity of buying things.
+indirim|a reduction in price.
+garanti|a written promise that a product will work.
+şikayet|a statement that something is wrong.
+gönüllü|a person who works without being paid.
+bağış|money or goods given to help.
+kampanya|an organised effort to achieve a goal.
+anket|a set of questions to gather people's opinions.
+istatistiksel|relating to statistics.
+ortalama|the sum of numbers divided by how many there are.
+oran|the relationship between two amounts.
+yüzde|an amount expressed as part of a hundred.
+grafik|a diagram showing data.
+tablo|a chart arranged in rows and columns; also a painting.
+bölüm|one of the sections of a book.
+özet|a short version giving the main points.
+taslak|an early version of a piece of writing.
+kaynakça|a list of sources used in a piece of work.
+dipnot|a note at the bottom of a page.
+alıntı|words repeated from another source.
+özgeçmiş|a summary of a person's education and work.
+sertifika|an official document proving something.
+diploma|a certificate awarded for finishing studies.
+burs|money given to pay for a student's studies.
+sınav|a formal test of knowledge.
+not|a mark given for school work; also a short written message.
+ödev|school work to be done at home.
+ders|a period of time spent teaching a subject.
+sözlük|a book listing words with their meanings.
+dilbilgisi|the rules of a language.
+telaffuz|the way a word is spoken.
+akıcı|able to speak or write smoothly.
+cümle|a group of words expressing a complete thought.
+paragraf|a section of writing about one idea.
+harf|a written symbol for a sound.
+hece|a single unit of sound in a word.
+ünlem|a word or cry expressing emotion.
+noktalama|the marks used in writing to separate sentences.

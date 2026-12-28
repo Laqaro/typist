@@ -1,0 +1,271 @@
+su|die klare, farblose Flüssigkeit, die als Regen fällt und die alle Lebewesen brauchen.
+ateş|die Flammen, Hitze und Licht, die entstehen, wenn etwas brennt.
+ev|ein Gebäude, in dem Menschen wohnen.
+kitap|gebundene, bedruckte Seiten in einem Einband, die zum Lesen bestimmt sind.
+kedi|ein kleines, pelziges Haustier mit Schnurrhaaren, das miaut.
+köpek|ein bellendes Haustier und der älteste tierische Begleiter des Menschen.
+elma|eine runde Frucht mit roter, gelber oder grüner Schale und knackigem Fruchtfleisch.
+ekmek|ein Grundnahrungsmittel aus Mehl, Wasser und Hefe, im Ofen gebacken.
+güneş|der Stern im Zentrum unseres Sonnensystems, der der Erde Licht und Wärme gibt.
+ay|der natürliche Begleiter der Erde, der nachts am Himmel leuchtet.
+yıldız|eine riesige Kugel aus glühendem Gas, nachts als Lichtpunkt am Himmel sichtbar.
+deniz|die große Salzwassermasse, die den Großteil der Erdoberfläche bedeckt.
+dağ|eine sehr hohe natürliche Erhebung des Geländes, viel höher als ein Hügel.
+ağaç|eine hohe Pflanze mit verholztem Stamm, Ästen und Blättern.
+çiçek|der farbige, oft duftende Teil einer Pflanze, der Samen bildet.
+kılıç|eine Hiebwaffe mit langer, scharfer Metallklinge und Griff.
+kalkan|ein breiter Schutz, den man im Kampf trägt, um Schläge abzuwehren.
+ejderha|ein riesiges, geflügeltes, feuerspeiendes Reptil aus Sagen.
+kale|ein großes, starkes Gebäude mit dicken Mauern zur Verteidigung.
+kapı|eine bewegliche Platte, die den Eingang eines Raumes öffnet und schließt.
+anahtar|ein kleines geformtes Metallstück zum Öffnen und Schließen eines Schlosses.
+altın|ein kostbares, glänzendes gelbes Metall, das nicht rostet.
+gece|die dunkle Zeit zwischen Sonnenuntergang und Sonnenaufgang.
+gün|ein Zeitraum von vierundzwanzig Stunden, in dem sich die Erde einmal dreht.
+zaman|das fortlaufende Vergehen von Augenblicken, gemessen in Sekunden, Stunden und Jahren.
+yol|ein Weg oder eine Strecke von einem Ort zum anderen.
+arkadaş|ein Mensch, den man gut kennt, mag und dem man vertraut.
+el|der Körperteil am Ende des Arms mit vier Fingern und einem Daumen.
+kafa|der oberste Körperteil, der Gehirn, Augen und Mund trägt.
+okul|eine Einrichtung, in der Kinder unterrichtet werden.
+şehir|ein großer Ort, an dem viele Menschen leben und arbeiten.
+kral|ein Mann, der ein Land meist durch Erbfolge regiert.
+kraliçe|eine Frau, die ein Land regiert, oder die Gemahlin eines Königs.
+savaş|ein bewaffneter Kampf zwischen Staaten oder Gruppen.
+barış|ein Zustand ohne Krieg, in Ruhe und Eintracht.
+büyü|die Kunst, mit Zaubersprüchen Unmögliches geschehen zu lassen.
+gölge|die dunkle Fläche, die entsteht, wenn etwas das Licht verdeckt.
+ışık|die Energie der Sonne oder einer Lampe, durch die wir sehen können.
+rüzgar|bewegte Luft, die über das Land streicht, mal sanft, mal stark.
+buz|zu festem Zustand gefrorenes Wasser.
+taş|ein kleines Stück Fels; das harte, feste Material des Bodens.
+kuş|ein Tier mit Federn, Flügeln und Schnabel, das Eier legt.
+balık|ein Wassertier mit Flossen, das durch Kiemen atmet.
+at|ein großes, kräftiges Tier mit Mähne zum Reiten und Ziehen von Lasten.
+yemek|Nahrung, besonders ein gekochtes Gericht.
+süt|die weiße Flüssigkeit, mit der Säugetiere ihre Jungen ernähren.
+kırmızı|die Farbe von Blut und reifen Erdbeeren.
+mavi|die Farbe des klaren Himmels und des Meeres.
+yeşil|die Farbe von Gras und Blättern.
+siyah|die dunkelste Farbe, die kein Licht zurückwirft.
+küçük|gering in Größe, Menge oder Bedeutung.
+hızlı|sich schnell bewegend oder fähig, sich schnell zu bewegen.
+güçlü|mit großer Kraft, Wirkung oder Widerstandsfähigkeit.
+orman|eine große, dicht mit Bäumen bewachsene Fläche.
+nehir|ein großes fließendes Gewässer, das ins Meer oder in einen See mündet.
+hazine|ein versteckter Vorrat an Gold, Juwelen und Kostbarkeiten.
+canavar|ein großes, furchterregendes und oft böses Wesen.
+kahraman|ein Mensch, der für seinen Mut und große Taten bewundert wird.
+zindan|ein dunkles, oft unterirdisches Gefängnis oder Verlies.
+iksir|ein Trank, dem magische oder heilende Kräfte zugeschrieben werden.
+kemik|eines der harten Teile, die das Skelett bilden.
+ruh|der unsichtbare Teil eines Menschen, der ihm Leben geben soll.
+bilgelik|die Fähigkeit, Wissen und Erfahrung für ein gutes Urteil zu nutzen.
+cesaret|die Kraft, sich Gefahr und Angst zu stellen.
+yolculuk|das Reisen von einem Ort zu einem anderen.
+pencere|eine meist verglaste Öffnung in der Wand für Licht und Luft.
+masa|ein Möbelstück mit flacher Platte und Beinen.
+sandalye|ein Sitzmöbel mit Rückenlehne für eine Person.
+bilgisayar|eine elektronische Maschine, die Daten speichert und verarbeitet.
+tehlike|die Möglichkeit, Schaden zu erleiden.
+deneyim|durch Tun und Erleben erworbenes Wissen und Können.
+özgürlük|die Möglichkeit, ohne Zwang zu handeln, zu sprechen und zu denken.
+karar|eine nach Überlegung getroffene Wahl zwischen Möglichkeiten.
+sağlık|der Zustand von Körper und Geist, besonders ohne Krankheit.
+bilgi|durch Lernen oder Erfahrung gewonnene Kenntnisse.
+gelecek|die Zeit, die noch kommen wird.
+tarih|die Erforschung vergangener Ereignisse oder diese Ereignisse selbst.
+hayal|ein im Geist entstandenes, nicht wirkliches Bild.
+savaşçı|ein tapferer und geschickter Kämpfer.
+sorumluluk|die Pflicht, sich um etwas zu kümmern und für sein Handeln einzustehen.
+güvenilir|so, dass man sich darauf verlassen kann.
+kaçınılmaz|so sicher, dass es nicht zu vermeiden ist.
+tutarlı|immer gleich handelnd oder denkend, ohne Widerspruch.
+kanıt|Tatsachen oder Zeichen, die zeigen, dass etwas wahr ist.
+etkilemek|eine Wirkung auf jemanden oder etwas haben.
+başarmak|etwas durch Anstrengung erfolgreich vollbringen.
+yeterli|so viel, wie gebraucht wird.
+belirsiz|mehrdeutig; nicht klar.
+tartışma|ein Gespräch, in dem gegensätzliche Ansichten vertreten werden.
+kuşku|das Gefühl, nicht sicher zu sein, ob etwas wahr ist.
+çaba|die Mühe und Energie, die man für ein Ziel aufwendet.
+olasılık|das Maß, wie wahrscheinlich etwas eintritt.
+yorumlamak|die Bedeutung von etwas erklären oder verstehen.
+sürdürülebilir|so, dass es lange bestehen kann, ohne Ressourcen zu erschöpfen.
+önyargı|eine unfaire Meinung, die ohne Kenntnis der Tatsachen gebildet wird.
+cömert|gern bereit, anderen zu geben und zu teilen.
+anne|eine Frau, die ein Kind geboren hat oder großzieht.
+baba|ein Mann als Elternteil.
+kardeş|ein Bruder oder eine Schwester.
+kız|ein Kind oder junger Mensch weiblichen Geschlechts.
+oğlan|ein Kind oder junger Mensch männlichen Geschlechts.
+adam|ein erwachsener männlicher Mensch.
+kadın|ein erwachsener weiblicher Mensch.
+bebek|ein sehr kleines Kind.
+öğretmen|ein Mensch, dessen Beruf das Unterrichten ist.
+öğrenci|ein Mensch, der an einer Schule oder Hochschule lernt.
+doktor|ein Mensch, der Kranke und Verletzte behandelt.
+yatak|ein Möbelstück zum Schlafen.
+oda|ein durch Wände abgetrennter Teil eines Gebäudes.
+mutfak|ein Raum, in dem Essen zubereitet und gekocht wird.
+bahçe|ein Stück Land am Haus, in dem Blumen, Gemüse oder Bäume wachsen.
+köy|eine kleine Ansammlung von Häusern auf dem Land.
+sokak|ein Weg in einer Stadt mit Häusern an beiden Seiten.
+araba|ein Straßenfahrzeug mit Motor und vier Rädern.
+otobüs|ein großes Fahrzeug, das viele Fahrgäste befördert.
+tren|eine Reihe von Wagen, die auf Schienen gezogen werden.
+uçak|ein Fahrzeug mit Flügeln und Triebwerken, das fliegt.
+gemi|ein großes Schiff, das Menschen oder Waren über das Meer bringt.
+bisiklet|ein Fahrzeug mit zwei Rädern, das man mit Pedalen antreibt.
+para|Münzen und Scheine, mit denen man bezahlt.
+iş|eine Tätigkeit, mit der man Geld verdient, oder jede mühevolle Aufgabe.
+sabah|der frühe Teil des Tages vom Sonnenaufgang bis Mittag.
+akşam|das Ende des Tages zwischen spätem Nachmittag und Nacht.
+hafta|ein Zeitraum von sieben Tagen.
+yıl|ein Zeitraum von zwölf Monaten, ein Umlauf der Erde um die Sonne.
+saat|ein Zeitraum von sechzig Minuten.
+dakika|ein Zeitraum von sechzig Sekunden.
+bugün|der gegenwärtige Tag.
+yarın|der Tag nach heute; im weiteren Sinn die nahe Zukunft.
+dün|der Tag vor heute.
+peynir|ein Lebensmittel aus geronnener und gereifter Milch.
+yumurta|das ovale Gebilde, das Vögel legen und in dem ein Junges heranwächst.
+et|das Fleisch von Tieren als Nahrung.
+tavuk|ein Hofvogel, der wegen seiner Eier und seines Fleisches gehalten wird.
+çay|ein heißes Getränk aus aufgegossenen getrockneten Teeblättern.
+kahve|ein anregendes heißes Getränk aus gerösteten Bohnen.
+şeker|ein süßer Stoff aus Zuckerrohr oder Zuckerrüben.
+tuz|ein weißer Stoff zum Würzen und Haltbarmachen von Speisen.
+pirinç|kleine weiße Körner einer Pflanze, die auf nassen Feldern wächst.
+çorba|eine flüssige Speise aus in Wasser gekochtem Fleisch oder Gemüse.
+muz|eine lange, gebogene Frucht mit gelber Schale.
+portakal|eine runde, saftige Zitrusfrucht mit orangefarbener Schale.
+limon|eine saure, saftige Zitrusfrucht mit gelber Schale.
+domates|eine weiche rote Frucht, die als Gemüse gegessen wird.
+patates|ein stärkehaltiges Gemüse, das unter der Erde wächst.
+sarı|die Farbe von Zitronen und Gold.
+beyaz|die Farbe von Schnee und Milch; die hellste Farbe.
+büyük|groß in Ausmaß, Menge oder Bedeutung.
+sıcak|von hoher Temperatur.
+soğuk|von niedriger Temperatur.
+yeni|vor Kurzem hergestellt oder zum ersten Mal benutzt.
+eski|vor langer Zeit hergestellt oder lange benutzt.
+güzel|angenehm anzusehen oder anzuhören.
+iyi|von hoher Qualität oder angenehm.
+kötü|unangenehm, schädlich oder von geringer Qualität.
+uzun|von großer Ausdehnung von einem Ende zum anderen.
+kısa|von geringer Länge oder Dauer.
+yavaş|mit geringer Geschwindigkeit.
+mutlu|zufrieden und froh.
+üzgün|unglücklich und betrübt.
+kolay|ohne große Mühe zu tun.
+zor|schwer zu tun oder zu verstehen.
+bir|die Zahl 1, die erste Zählzahl.
+iki|die Zahl 2, eins mehr als eins.
+üç|die Zahl 3, eins mehr als zwei.
+dört|die Zahl 4, eins mehr als drei.
+beş|die Zahl 5, eins mehr als vier.
+altı|die Zahl 6, eins mehr als fünf.
+yedi|die Zahl 7, eins mehr als sechs.
+sekiz|die Zahl 8, eins mehr als sieben.
+dokuz|die Zahl 9, eins mehr als acht.
+on|die Zahl 10, eins mehr als neun.
+yüz|die Zahl 100, zehnmal zehn.
+baş|der obere Körperteil mit Gehirn und Gesicht.
+göz|das Organ zum Sehen.
+kulak|das Organ zum Hören und für das Gleichgewicht.
+burun|der Teil des Gesichts zum Riechen und Atmen.
+ağız|die Öffnung im Gesicht zum Essen und Sprechen.
+ayak|der Körperteil am Ende des Beins, auf dem man steht.
+kalp|das Organ, das das Blut durch den Körper pumpt.
+saç|die Fäden, die auf dem Kopf wachsen.
+diş|einer der harten weißen Teile im Mund zum Beißen und Kauen.
+inek|ein großes weibliches Hoftier, gehalten für Milch und Fleisch.
+fare|ein kleines Nagetier mit langem Schwanz; auch das Gerät, das den Zeiger am Computer bewegt.
+ayı|ein großes, schweres Wildtier mit dichtem Fell.
+kurt|ein hundeähnliches Wildtier, das im Rudel jagt.
+aslan|eine große Raubkatze mit Mähne, König der Tiere genannt.
+yılan|ein langes Reptil ohne Beine, das über den Boden gleitet.
+domuz|ein Hoftier mit massigem Körper und kurzen Beinen, gehalten für Fleisch.
+koyun|ein Hoftier, gehalten für Wolle, Milch und Fleisch.
+yağmur|Wasser, das in Tropfen aus den Wolken fällt.
+kar|gefrorenes Wasser, das in weißen Flocken aus den Wolken fällt.
+bulut|eine weiße oder graue Masse aus Wasserdampf am Himmel.
+gökyüzü|der Raum über der Erde, den man beim Hinaufsehen erblickt.
+göl|ein großes stehendes Gewässer, von Land umgeben.
+ada|ein Stück Land, das ringsum von Wasser umgeben ist.
+kum|winzige Gesteinskörner an Stränden und in Wüsten.
+toprak|die lockere obere Bodenschicht, in der Pflanzen wachsen.
+yaprak|ein flacher, meist grüner Teil, der aus dem Stängel einer Pflanze wächst.
+çanta|ein Behälter mit Griffen oder Riemen zum Tragen von Dingen.
+ayakkabı|eine Bedeckung, die den Fuß schützt.
+elbise|ein einteiliges Kleidungsstück für Frauen; auch Kleidung allgemein.
+gömlek|ein Oberteil mit Kragen und Knöpfen.
+şapka|eine Bedeckung für den Kopf.
+telefon|ein Gerät, um mit jemandem in der Ferne zu sprechen oder Nachrichten zu senden.
+kalem|ein Gerät zum Schreiben oder Zeichnen.
+kağıt|dünne Blätter zum Beschreiben und Bedrucken.
+resim|ein gemaltes, gezeichnetes oder fotografiertes Bild.
+müzik|die Kunst, Töne in Rhythmus und Harmonie zu ordnen.
+oyun|eine Beschäftigung nach Regeln, die Spaß machen soll.
+şarkı|ein kurzes Musikstück mit Text, das gesungen wird.
+dil|ein System von Wörtern zur Verständigung; auch das Geschmacksorgan im Mund.
+kelime|eine Laut- oder Buchstabenfolge mit eigener Bedeutung.
+isim|das Wort, mit dem eine Person, ein Ort oder eine Sache bezeichnet wird.
+soru|eine Äußerung, mit der man eine Antwort erhalten will.
+cevap|das, was man auf eine Frage erwidert.
+renk|die Eigenschaft eines Gegenstands wie Rot oder Blau, die durch reflektiertes Licht entsteht.
+hediye|etwas, das man jemandem ohne Bezahlung schenkt.
+doğum|der Moment, in dem ein Kind oder Tier zur Welt kommt.
+aile|eine Gruppe verwandter Menschen, etwa Eltern und Kinder.
+yiyecek|alles, was Menschen und Tiere essen.
+içmek|Flüssigkeit in den Mund nehmen und schlucken.
+uyumak|mit geschlossenen Augen ruhen, ohne Bewusstsein.
+koşmak|sich schnell zu Fuß fortbewegen.
+yürümek|sich gehend fortbewegen, einen Fuß vor den anderen setzend.
+okumak|geschriebene Wörter ansehen und verstehen.
+yazmak|Buchstaben und Wörter auf eine Fläche bringen.
+görmek|mit den Augen wahrnehmen.
+duymak|mit den Ohren wahrnehmen.
+konuşmak|Wörter laut aussprechen.
+gelmek|sich auf den Sprecher oder einen Ort zubewegen.
+gitmek|sich an einen anderen Ort fortbewegen.
+vermek|jemandem etwas reichen.
+almak|etwas ergreifen und behalten.
+sevmek|tiefe Zuneigung zu jemandem oder etwas empfinden.
+bilmek|eine Information im Kopf haben.
+yapmak|etwas herstellen oder hervorbringen.
+açmak|etwas so bewegen, dass es nicht mehr geschlossen ist.
+kapatmak|etwas so bewegen, dass es nicht mehr offen ist.
+oynamak|an einem Spiel teilnehmen oder sich vergnügen.
+şarkı söylemek|mit der Stimme musikalische Töne hervorbringen.
+yüzmek|sich mit Armen und Beinen durchs Wasser bewegen.
+uçmak|sich durch die Luft bewegen.
+beklemek|an einem Ort bleiben, bis etwas geschieht.
+satın almak|etwas gegen Geld erwerben.
+sormak|etwas äußern, um eine Auskunft zu erhalten.
+yardım|Unterstützung für jemanden, der sie braucht.
+evet|ein Wort der Zustimmung.
+hayır|ein Wort der Ablehnung oder Verneinung.
+merhaba|ein Wort zur Begrüßung.
+teşekkürler|ein Wort, um Dank auszudrücken.
+lütfen|ein Wort, um höflich um etwas zu bitten.
+hastane|ein Ort, an dem Kranke und Verletzte versorgt werden.
+kütüphane|ein Ort, an dem Bücher zum Lesen und Ausleihen aufbewahrt werden.
+restoran|ein Ort, an dem man eine Mahlzeit kaufen und essen kann.
+market|ein großes Geschäft für Lebensmittel und Haushaltswaren.
+havalimanı|ein Ort, an dem Flugzeuge starten und landen.
+istasyon|ein Ort, an dem Züge oder Busse für Fahrgäste halten.
+köprü|ein Bauwerk über einen Fluss oder eine Straße, um sie zu überqueren.
+müze|ein Gebäude, in dem wertvolle Kunst- und Geschichtsobjekte ausgestellt werden.
+tiyatro|ein Gebäude, in dem Stücke aufgeführt werden, oder die Kunst des Schauspiels.
+sinema|ein Gebäude, in dem Filme gezeigt werden, oder die Filmkunst.
+park|eine öffentliche Grünanlage mit Bäumen in einer Stadt.
+plaj|ein Sand- oder Kiesstreifen am Meer.
+otel|ein Gebäude, in dem Reisende gegen Bezahlung übernachten.
+bilet|ein Schein, der zeigt, dass man für Eintritt oder Fahrt bezahlt hat.
+tatil|eine Zeit der Erholung ohne Arbeit oder Schule.
+seyahat|eine Reise von einem Ort zum anderen.
+harita|eine Zeichnung eines Gebiets mit Straßen, Flüssen und Orten.
+ülke|ein Gebiet mit eigener Regierung und Grenzen.
+dünya|der Planet, auf dem wir leben.

@@ -1,0 +1,264 @@
+varsayım|something accepted as true without proof.
+çelişki|a situation in which two things cannot both be true.
+şeffaflık|the quality of being open and clear for all to see.
+ayrımcılık|unfair treatment of people because of who they are.
+yolsuzluk|dishonest behaviour by people in power for personal gain.
+enflasyon|a general rise in prices over time.
+altyapı|the basic systems a country needs, such as roads and power.
+medeniyet|an advanced stage of human society and culture.
+felsefe|the study of the nature of knowledge, reality and existence.
+farkındalık|knowledge that something exists.
+dayanıklılık|the ability to recover quickly from difficulties.
+kayıtsızlık|a lack of interest or concern.
+güvenilirlik|the quality of being dependable.
+anlaşılmaz|impossible to understand.
+verimlilik|the ability to work well without wasting time or energy.
+tanıklık|a formal statement of what someone has seen or knows.
+muğlaklık|the quality of having more than one meaning.
+kinaye|an indirect remark that suggests something unpleasant.
+ikilem|a situation requiring a choice between two difficult options.
+paradoks|a statement that seems to contradict itself but may be true.
+safsata|clever but false reasoning.
+totoloji|saying the same thing twice in different words.
+anakronizm|something placed in the wrong period of time.
+epistemoloji|the branch of philosophy that studies knowledge.
+ontoloji|the branch of philosophy that studies the nature of being.
+metafizik|the branch of philosophy dealing with reality beyond the physical.
+diyalektik|a method of reasoning through the conflict of opposing ideas.
+nihilizm|the belief that life has no meaning or values.
+şüphecilik|an attitude of doubting that knowledge can be certain.
+determinizm|the belief that all events are caused by earlier events.
+pragmatizm|judging ideas by their practical results.
+idealizm|the belief that reality is shaped by the mind; also pursuing high ideals.
+ahlaksızlık|wicked or immoral behaviour.
+ikiyüzlülük|pretending to have beliefs you do not really hold.
+dalkavukluk|excessive flattery of powerful people for gain.
+kurnazlık|cleverness used to deceive.
+sinsilik|the quality of being sly and deceitful.
+kibirli|behaving as if you are better than others.
+alaycı|using mocking remarks.
+inatçı|refusing to change your mind.
+çekingen|reluctant to speak or show feelings; reserved.
+geveze|fond of talking a great deal.
+cimri|unwilling to spend money.
+savurgan|spending money carelessly.
+titiz|very careful and precise.
+dikkatsiz|not paying enough attention.
+zeki|quick to learn and understand.
+bilgiç|too concerned with showing off knowledge or small details.
+gösterişli|designed to attract attention and impress.
+sade|simple, without decoration.
+zarif|graceful and stylish.
+kaba|impolite and offensive.
+nazik|friendly, generous and considerate.
+acımasız|showing no pity.
+merhametli|showing compassion and forgiveness.
+yorulmak bilmez|working hard without getting tired.
+dayanılmaz|too painful or unpleasant to bear.
+geri dönülmez|impossible to reverse.
+vazgeçmek|to give up something willingly.
+yüceltmek|to praise and honour greatly.
+aşağılamak|to make someone feel ashamed and foolish.
+kışkırtmak|to deliberately cause an angry reaction.
+yatıştırmak|to calm someone by giving them what they want.
+hafifletmek|to make pain or trouble less severe.
+ağırlaştırmak|to make a problem worse.
+dolandırmak|to cheat someone out of money.
+gasp etmek|to take power or property by force.
+bozguna uğratmak|to defeat completely and put to flight.
+kaçamak|avoiding a direct answer.
+yaltaklanmak|to act humbly to win favour.
+mırıldanmak|to speak quietly and unclearly.
+fısıldamak|to speak very softly.
+haykırmak|to cry out suddenly.
+kekelemek|to speak with sudden stops and repeated sounds.
+iç çekmek|to breathe out long and deeply, showing sadness or relief.
+ürpermek|to tremble with fear or cold.
+sendelemek|to walk unsteadily, almost falling.
+süzülmek|to move smoothly and silently.
+sürünmek|to move slowly on hands and knees or on the belly.
+pırıltı|a faint, wavering light.
+alacakaranlık|the soft light just after sunset.
+şafak|the first light of day.
+gündönümü|the longest or shortest day of the year.
+ekinoks|a day when day and night are of equal length.
+takımyıldız|a group of stars forming a recognisable pattern.
+kuyrukluyıldız|an icy body in space with a glowing tail.
+göktaşı|a piece of rock from space that has landed on Earth.
+tutulma|the darkening of the sun or moon by the shadow of another body.
+serap|an optical illusion, such as water seen in the desert.
+girdap|water spinning rapidly in a circle.
+çığ|a mass of snow sliding rapidly down a mountain.
+bataklık|soft, wet, muddy land.
+uçurum|a steep high face of rock.
+kanyon|a deep, narrow valley cut by a river.
+sarkıt|a rock formation hanging from a cave ceiling.
+kehribar|hard yellow fossilised tree resin.
+zümrüt|a bright green precious stone.
+yakut|a deep red precious stone.
+safir|a bright blue precious stone.
+inci|a small shiny gem that grows inside an oyster.
+fildişi|the hard white material of elephant tusks.
+parşömen|animal skin prepared for writing on.
+mühür|a stamp used to show a document is genuine.
+arma|the emblem of a family or nation.
+sancak|a flag carried as the symbol of a group.
+mahzen|an underground room used for storage.
+labirent|a complicated network of paths in which it is hard to find your way.
+gizem|something that cannot be explained.
+kâhin|a person believed to foretell the future.
+simyacı|a person who uses magical powers; a sorcerer.
+büyülü|under a magic spell; charming.
+ölümsüz|living for ever.
+ölümlü|subject to death.
+sonsuzluk|time without end.
+kader|the events believed to be fixed in advance for a person.
+tesadüf|an unplanned meeting of events.
+uyanış|the act of waking up or becoming aware.
+aydınlanma|the state of gaining spiritual or intellectual understanding.
+çileci|living a strict life without pleasures.
+münzevi|a person who lives alone, away from society.
+gezgin|a person who travels from place to place.
+sürgün|being forced to live away from your country.
+hasret|a deep longing for someone or something.
+huşu|deep respect mixed with wonder.
+dehşet|intense fear and shock.
+vahşet|an extremely cruel act.
+yıkım|great destruction.
+kıyamet|the end of the world.
+diriliş|rising from the dead.
+kurtuluş|being saved from harm or loss.
+yozlaşma|decline to a worse moral or physical state.
+meşruiyet|conformity to the law; being acceptable.
+otokrasi|government by one person with total power.
+oligarşi|government by a small group of people.
+anarşi|a state of disorder with no government.
+tiranlık|cruel and unfair rule.
+hegemonya|dominance of one group over others.
+sömürgecilik|the policy of taking control of other countries.
+emperyalizm|the policy of extending a country's power over others.
+milliyetçilik|strong devotion to one's own nation.
+kozmopolit|including people from many countries.
+gerici|opposed to social change.
+ilerici|in favour of social reform.
+muhafazakâr|wishing to preserve traditional values.
+liberal|in favour of individual freedom.
+radikal|favouring complete change.
+ılımlı|not extreme.
+tarafsız|not supporting any side.
+önyargısız|free from prejudice.
+kayıtsız şartsız|without any conditions.
+vazgeçilmezlik|the quality of being absolutely necessary.
+anlaşılırlık|the quality of being easy to understand.
+karşılıklılık|the practice of exchanging things equally.
+tutarlılık|the quality of being logical and consistent.
+özerklik|the right to govern oneself.
+çokkültürlülük|the presence of several cultures in one society.
+kendiliğindenlik|acting without planning.
+duyarsızlaştırma|making someone less sensitive to something.
+anlamsızlık|the lack of meaning or purpose.
+yabancılaşma|the feeling of being isolated from others.
+içgörü|a deep understanding of a situation.
+sezgi|the ability to know something without reasoning.
+önsezi|a feeling that something is about to happen.
+hayranlık uyandırıcı|inspiring wonder and respect.
+amca|the brother of your father or mother.
+teyze|the sister of your mother or father.
+kuzen|the child of your uncle or aunt.
+torun|the child of your son or daughter.
+dede|the father of your father or mother.
+nine|the mother of your father or mother.
+düğün|a marriage ceremony and celebration.
+parti|a social gathering for fun; also a political organisation.
+bayram|a day or period of religious or national celebration.
+pazar|a place where goods are bought and sold, often outdoors.
+dükkan|a small store where goods are sold.
+fırın|an enclosed space for baking and roasting food.
+buzdolabı|an electric cupboard that keeps food cold.
+battaniye|a thick cover used on a bed.
+yastık|a soft cushion for the head in bed.
+havlu|a cloth used for drying the body.
+sabun|a substance used with water for washing.
+diş fırçası|a small brush for cleaning teeth.
+tarak|a toothed tool for tidying hair.
+gözlük|lenses in a frame worn to see better.
+eldiven|a covering for the hand.
+atkı|a long piece of cloth worn around the neck.
+ceket|a short coat with sleeves.
+pantolon|a garment covering each leg separately.
+etek|a garment hanging from the waist.
+çorap|a soft covering for the foot.
+yüzük|a small circle of metal worn on a finger.
+kolye|a piece of jewellery worn around the neck.
+şemsiye|a folding device that protects from rain or sun.
+cüzdan|a small flat case for money and cards.
+düzenlemek|to arrange things in order.
+desteklemek|to help or encourage someone.
+güçlendirmek|to make stronger.
+zayıflatmak|to make weaker.
+azaltmak|to make smaller in amount.
+artırmak|to make larger in amount.
+sağlamak|to supply something needed.
+içermek|to have something inside or as part.
+ortaya çıkmak|to come into view or into existence.
+yansıtmak|to throw back light or images; to show.
+belirlemek|to establish exactly.
+tanımlamak|to state the meaning of something.
+uygulamak|to put a plan or rule into action.
+yararlanmak|to get an advantage from something.
+katılmak|to take part.
+ayırt etmek|to recognise the difference between things.
+dönüştürmek|to change into a different form.
+dağıtmak|to share out among people or places.
+yaymak|to extend over a wider area.
+yoğunlaşmak|to focus all attention on something.
+dayanmak|to suffer patiently; to last.
+ilerlemek|to move forward.
+gerçekleştirmek|to succeed in completing something.
+ödünç almak|to take something to use and return later.
+kiralamak|to pay to use something for a time.
+sigorta|an arrangement that pays you if something is lost or damaged.
+emeklilik|the period after you stop working.
+başvuru|a formal request for a job or right.
+mülakat|a formal meeting to assess a candidate.
+deneyimli|having knowledge gained over time.
+yetkili|having official permission.
+bağımlılık|the inability to stop using something harmful.
+alışveriş|the activity of buying things.
+indirim|a reduction in price.
+garanti|a written promise that a product will work.
+şikayet|a statement that something is wrong.
+gönüllü|a person who works without being paid.
+bağış|money or goods given to help.
+kampanya|an organised effort to achieve a goal.
+anket|a set of questions to gather people's opinions.
+istatistiksel|relating to statistics.
+ortalama|the sum of numbers divided by how many there are.
+oran|the relationship between two amounts.
+yüzde|an amount expressed as part of a hundred.
+grafik|a diagram showing data.
+tablo|a chart arranged in rows and columns; also a painting.
+bölüm|one of the sections of a book.
+özet|a short version giving the main points.
+taslak|an early version of a piece of writing.
+kaynakça|a list of sources used in a piece of work.
+dipnot|a note at the bottom of a page.
+alıntı|words repeated from another source.
+özgeçmiş|a summary of a person's education and work.
+sertifika|an official document proving something.
+diploma|a certificate awarded for finishing studies.
+burs|money given to pay for a student's studies.
+sınav|a formal test of knowledge.
+not|a mark given for school work; also a short written message.
+ödev|school work to be done at home.
+ders|a period of time spent teaching a subject.
+sözlük|a book listing words with their meanings.
+dilbilgisi|the rules of a language.
+telaffuz|the way a word is spoken.
+akıcı|able to speak or write smoothly.
+cümle|a group of words expressing a complete thought.
+paragraf|a section of writing about one idea.
+harf|a written symbol for a sound.
+hece|a single unit of sound in a word.
+ünlem|a word or cry expressing emotion.
+noktalama|the marks used in writing to separate sentences.

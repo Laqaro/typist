@@ -1,0 +1,271 @@
+su|renksiz, kokusuz ve tatsız olan, canlıların yaşaması için gerekli sıvıdır.
+ateş|yanan bir maddeden çıkan, ısı ve ışık veren alevdir.
+ev|insanların içinde yaşadığı, barındığı yapıdır.
+kitap|ciltlenmiş sayfalardan oluşan, okunmak için yazılmış eserdir.
+kedi|evlerde beslenen, yumuşak tüylü, miyavlayan küçük memeli hayvandır.
+köpek|insanın en eski evcil dostu sayılan, havlayan memeli hayvandır.
+elma|ağaçta yetişen, kırmızı, sarı ya da yeşil kabuklu, sulu bir meyvedir.
+ekmek|undan yoğrulup fırında pişirilen temel besindir.
+güneş|Dünya'ya ısı ve ışık veren, gökyüzündeki en parlak yıldızdır.
+ay|Dünya'nın çevresinde dönen ve geceleri parlayan doğal uydudur.
+yıldız|gece gökyüzünde ışıklı bir nokta gibi görünen dev gök cismidir.
+deniz|yeryüzünün büyük bölümünü kaplayan geniş tuzlu su kütlesidir.
+dağ|çevresine göre çok yüksek olan, sivri ya da geniş tepeli yer şeklidir.
+ağaç|gövdesi odunlaşmış, dalları ve yaprakları olan uzun ömürlü bitkidir.
+çiçek|bitkilerin renkli, çoğu zaman güzel kokulu üreme organıdır.
+kılıç|uzun, keskin metal ağızlı, elle kullanılan savaş silahıdır.
+kalkan|savaşta darbelere karşı korunmak için taşınan siperdir.
+ejderha|masallarda ateş püskürten, kanatlı, dev sürüngen yaratıktır.
+kale|düşmana karşı korunmak için yapılmış, surlarla çevrili sağlam yapıdır.
+kapı|bir yere girip çıkmayı sağlayan, açılıp kapanan bölümdür.
+anahtar|kilidi açıp kapamaya yarayan küçük metal araçtır.
+altın|sarı renkli, parlak, çok değerli ve paslanmayan bir metaldir.
+gece|güneşin batışından doğuşuna kadar süren karanlık zamandır.
+gün|Dünya'nın kendi çevresinde bir kez döndüğü, yirmi dört saatlik süredir.
+zaman|olayların art arda akıp gittiği, ölçülebilen süredir.
+yol|bir yerden başka bir yere gitmek için izlenen geçittir.
+arkadaş|birlikte vakit geçirilen, sevilen ve güvenilen kişidir.
+el|kolun ucunda bulunan, parmaklarıyla tutmaya yarayan organdır.
+kafa|insan ve hayvan vücudunun beyni taşıyan en üst bölümüdür.
+okul|öğrencilerin düzenli olarak eğitim gördüğü kurumdur.
+şehir|kalabalık nüfusun yaşadığı, büyük ve gelişmiş yerleşim yeridir.
+kral|bir ülkeyi soy yoluyla yöneten erkek hükümdardır.
+kraliçe|bir ülkeyi yöneten kadın hükümdar ya da kralın eşidir.
+savaş|devletler veya topluluklar arasındaki silahlı çatışmadır.
+barış|savaşın olmadığı, huzur ve uzlaşma içindeki durumdur.
+büyü|doğaüstü güçlerle olağanüstü sonuçlar yaratma sanatıdır.
+gölge|ışığın önüne bir cisim girince oluşan karanlık alandır.
+ışık|nesneleri görmemizi sağlayan, güneşten ya da lambadan yayılan enerjidir.
+rüzgar|havanın yer değiştirmesiyle oluşan hava akımıdır.
+buz|suyun donarak katılaşmış hâlidir.
+taş|yeryüzünde bulunan sert, katı mineral parçasıdır.
+kuş|tüylü, kanatlı, gagalı ve yumurtlayan hayvandır.
+balık|suda yaşayan, solungaçla nefes alan, yüzgeçli omurgalıdır.
+at|binilen ve yük taşıtılan, uzun yeleli güçlü evcil hayvandır.
+yemek|karnı doyurmak için pişirilip hazırlanan besindir.
+süt|memeli hayvanların yavrularını beslemek için salgıladığı beyaz sıvıdır.
+kırmızı|kanın ve gelinciğin rengine benzeyen ana renktir.
+mavi|açık gökyüzünün ve denizin rengidir.
+yeşil|çimenin ve yaprakların rengidir.
+siyah|ışığı hiç yansıtmayan, en koyu renktir.
+küçük|boyutu, hacmi ya da miktarı az olan anlamına gelir.
+hızlı|kısa sürede çok yol alan, çabuk hareket eden anlamına gelir.
+güçlü|kuvveti, etkisi ya da dayanıklılığı çok olan anlamına gelir.
+orman|sık ağaçlarla kaplı geniş alandır.
+nehir|kaynaktan doğup denize ya da göle akan büyük akarsudur.
+hazine|saklanmış, değerli eşya, altın ve mücevherler topluluğudur.
+canavar|korku veren, iri ve vahşi yaratıktır.
+kahraman|cesaretiyle büyük işler başaran, sevilen kişidir.
+zindan|yeraltında bulunan karanlık hapishane ya da mahzendir.
+iksir|büyülü ya da iyileştirici etkisi olduğuna inanılan içecektir.
+kemik|omurgalıların iskeletini oluşturan sert dokudur.
+ruh|canlıya hayat verdiğine inanılan, maddi olmayan özdür.
+bilgelik|bilgiyi derin bir anlayış ve iyi yargıyla birleştirme erdemidir.
+cesaret|tehlike karşısında korkuya yenilmeden davranabilme gücüdür.
+yolculuk|bir yerden başka bir yere yapılan gidiştir.
+pencere|binalarda ışık ve hava almak için açılmış camlı açıklıktır.
+masa|üzerinde yemek yenen ya da çalışılan, ayaklı mobilyadır.
+sandalye|bir kişinin oturması için yapılmış arkalıklı mobilyadır.
+bilgisayar|verileri işleyen, hesaplayan ve saklayan elektronik makinedir.
+tehlike|zarar görme ya da kötü bir sonuçla karşılaşma ihtimalidir.
+deneyim|yaşayarak ve uygulayarak edinilen bilgi ve beceridir.
+özgürlük|kişinin baskı altında olmadan dilediği gibi davranabilmesidir.
+karar|bir konuda düşünüp seçeneklerden birini seçme sonucudur.
+sağlık|vücudun ve ruhun hastalıksız, iyi durumda olmasıdır.
+bilgi|öğrenme, araştırma ya da gözlem yoluyla elde edilen gerçeklerdir.
+gelecek|henüz gelmemiş, ileride yaşanacak zamandır.
+tarih|geçmişte yaşanan olayları inceleyen bilim ya da bu olayların bütünüdür.
+hayal|zihinde canlandırılan, gerçekte olmayan düşüncedir.
+savaşçı|savaşmayı meslek edinmiş, cesur ve güçlü kişidir.
+sorumluluk|kişinin kendi davranışlarını ve görevlerini üstlenmesidir.
+güvenilir|kendisine güvenilebilen, sözünde duran anlamına gelir.
+kaçınılmaz|önüne geçilemeyen, mutlaka olacak anlamına gelir.
+tutarlı|söz ve davranışları birbiriyle çelişmeyen anlamına gelir.
+kanıt|bir şeyin doğruluğunu gösteren belge ya da delildir.
+etkilemek|bir kişi ya da şey üzerinde değişiklik yaratmaktır.
+başarmak|amaçlanan bir işi iyi sonuçlandırmaktır.
+yeterli|ihtiyacı karşılayacak kadar olan anlamına gelir.
+belirsiz|açık olmayan, birden fazla anlama gelebilen anlamına gelir.
+tartışma|farklı görüşlerin karşılıklı olarak savunulmasıdır.
+kuşku|bir şeyin doğruluğundan emin olamama durumudur.
+çaba|bir amaca ulaşmak için harcanan emek ve gayrettir.
+olasılık|bir olayın gerçekleşme ihtimalidir.
+yorumlamak|bir şeye kendi anlayışına göre anlam vermektir.
+sürdürülebilir|kaynakları tüketmeden uzun süre devam ettirilebilen anlamına gelir.
+önyargı|bir kişi ya da konu hakkında önceden edinilmiş, temelsiz yargıdır.
+cömert|elindekini başkalarıyla seve seve paylaşan anlamına gelir.
+anne|çocuğu dünyaya getiren ya da büyüten kadındır.
+baba|bir çocuğun erkek ebeveynidir.
+kardeş|aynı anne babadan doğmuş kişilerin birbirine göre adıdır.
+kız|kadın cinsiyetindeki çocuk ya da genç kişidir.
+oğlan|erkek cinsiyetindeki çocuk ya da gençtir.
+adam|yetişkin erkek kişidir.
+kadın|yetişkin dişi insandır.
+bebek|yeni doğmuş ya da çok küçük yaştaki çocuktur.
+öğretmen|öğrencilere bilgi ve beceri kazandıran meslek sahibidir.
+öğrenci|bir okulda ya da kursta eğitim gören kişidir.
+doktor|hastalıkları teşhis edip tedavi eden hekimdir.
+yatak|üzerinde uyunan, yumuşak döşekli mobilyadır.
+oda|bir binada duvarlarla ayrılmış yaşama bölümüdür.
+mutfak|yiyecek ve içeceklerin hazırlanıp pişirildiği yerdir.
+bahçe|evin çevresinde çiçek, sebze ya da ağaç yetiştirilen alandır.
+köy|tarımla geçinen, az nüfuslu küçük yerleşim yeridir.
+sokak|iki yanında evler bulunan, şehir içindeki yoldur.
+araba|motorla çalışan, tekerlekli kara taşıtıdır.
+otobüs|çok sayıda yolcu taşıyan büyük motorlu taşıttır.
+tren|raylar üzerinde giden, vagonlardan oluşan taşıttır.
+uçak|kanatları ve motoru sayesinde havada uçan taşıttır.
+gemi|denizde yolcu ya da yük taşıyan büyük deniz taşıtıdır.
+bisiklet|pedalla çevrilen iki tekerlekli taşıttır.
+para|mal ve hizmet alışverişinde kullanılan değer aracıdır.
+iş|bir sonuç elde etmek için yapılan uğraş ya da meslektir.
+sabah|gecenin bitip günün başladığı zamandır.
+akşam|güneşin batmasından gece olana kadar geçen zamandır.
+hafta|yedi günden oluşan zaman dilimidir.
+yıl|Dünya'nın Güneş çevresindeki bir turunu, yani on iki ayı kapsayan süredir.
+saat|günün yirmi dörtte biri olan, altmış dakikalık süredir.
+dakika|saatin altmışta biri olan, altmış saniyelik süredir.
+bugün|içinde bulunduğumuz gündür.
+yarın|bugünden sonra gelen gündür; geniş anlamda ise yakın geleceği ifade eder.
+dün|bugünden bir önceki gündür.
+peynir|sütün mayalanıp kesilmesiyle yapılan besindir.
+yumurta|kuşların ve bazı hayvanların içinde yavru gelişen kabuklu ürünüdür.
+et|hayvanların besin olarak tüketilen kas dokusudur.
+tavuk|eti ve yumurtası için beslenen kümes hayvanıdır.
+çay|kurutulmuş yapraklarının demlenmesiyle yapılan sıcak içecektir.
+kahve|kavrulmuş çekirdeklerinden yapılan, uyarıcı etkili içecektir.
+şeker|tatlılık vermek için kullanılan, şeker pancarı ya da kamışından elde edilen maddedir.
+tuz|yemeklere tat vermek için kullanılan beyaz, taneli maddedir.
+pirinç|sulak tarlalarda yetişen, pilavı yapılan tahıl tanesidir.
+çorba|sulu olarak pişirilip kaşıkla içilen yemektir.
+muz|sarı kabuklu, uzun ve kıvrık, tatlı tropik meyvedir.
+portakal|turuncu kabuklu, sulu ve dilimli turunçgil meyvesidir.
+limon|sarı kabuklu, ekşi suyu olan turunçgil meyvesidir.
+domates|kırmızı renkli, sulu, sebze olarak kullanılan meyvedir.
+patates|toprak altında yetişen, nişastalı yumru sebzedir.
+sarı|limonun ve altının rengine benzeyen ana renktir.
+beyaz|karın ve sütün rengidir; en açık renktir.
+büyük|boyutu, hacmi ya da önemi fazla olan anlamına gelir.
+sıcak|ısısı yüksek olan anlamına gelir.
+soğuk|ısısı düşük olan, üşüten anlamına gelir.
+yeni|az önce yapılmış ya da ilk kez kullanılan anlamına gelir.
+eski|uzun zaman önce yapılmış ya da çok kullanılmış anlamına gelir.
+güzel|göze ve gönle hoş gelen anlamına gelir.
+iyi|beğenilen, olumlu nitelikleri olan anlamına gelir.
+kötü|istenmeyen, zararlı ya da niteliği düşük anlamına gelir.
+uzun|bir ucundan öbür ucuna mesafesi fazla olan anlamına gelir.
+kısa|boyu ya da süresi az olan anlamına gelir.
+yavaş|hızı az olan, ağır hareket eden anlamına gelir.
+mutlu|sevinç ve memnuniyet içinde olan anlamına gelir.
+üzgün|keder ve hüzün duyan anlamına gelir.
+kolay|zahmetsizce yapılabilen anlamına gelir.
+zor|yapılması güç, çaba isteyen anlamına gelir.
+bir|ilk ve en küçük sayma sayısıdır.
+iki|birden sonra gelen sayıdır.
+üç|ikiden sonra gelen sayıdır.
+dört|üçten sonra gelen sayıdır.
+beş|dörtten sonra gelen sayıdır.
+altı|beşten sonra gelen sayıdır.
+yedi|altıdan sonra gelen sayıdır.
+sekiz|yediden sonra gelen sayıdır.
+dokuz|sekizden sonra gelen sayıdır.
+on|dokuzdan sonra gelen sayıdır.
+yüz|doksan dokuzdan sonra gelen sayıdır.
+baş|vücudun beyni, gözleri ve ağzı barındıran üst bölümüdür.
+göz|görmeyi sağlayan duyu organıdır.
+kulak|işitmeyi ve dengeyi sağlayan duyu organıdır.
+burun|koku almayı ve solunumu sağlayan yüz organıdır.
+ağız|yemek yemeye ve konuşmaya yarayan yüz açıklığıdır.
+ayak|bacağın ucunda bulunan, üzerine basılan organdır.
+kalp|kanı vücuda pompalayan kaslı organdır.
+saç|başta yetişen kıl topluluğudur.
+diş|ağızda bulunan, yiyecekleri ısırıp çiğnemeye yarayan sert organdır.
+inek|sütü ve eti için beslenen dişi büyükbaş hayvandır.
+fare|uzun kuyruklu, küçük kemirgen memeli hayvandır; bilgisayarda imleci yöneten aygıtın da adıdır.
+ayı|iri gövdeli, kalın tüylü, güçlü yabani memelidir.
+kurt|sürü hâlinde yaşayan, köpeğe benzeyen yabani yırtıcıdır.
+aslan|yeleli, güçlü, "ormanların kralı" diye bilinen büyük kedigildir.
+yılan|bacaksız, uzun gövdeli, sürünerek hareket eden sürüngendir.
+domuz|eti için beslenen, kalın gövdeli, kısa bacaklı memelidir.
+koyun|yünü, sütü ve eti için beslenen evcil hayvandır.
+yağmur|bulutlardan damlalar hâlinde düşen sudur.
+kar|kışın bulutlardan beyaz taneler hâlinde düşen donmuş sudur.
+bulut|gökyüzünde su buharının yoğunlaşmasıyla oluşan kümedir.
+gökyüzü|yerden bakıldığında başımızın üstünde görünen geniş boşluktur.
+göl|çevresi karayla kaplı, durgun büyük su birikintisidir.
+ada|her yanı suyla çevrili kara parçasıdır.
+kum|ufalanmış taş tanelerinden oluşan, kumsallarda bulunan maddedir.
+toprak|bitkilerin yetiştiği, yeryüzünün gevşek üst katmanıdır.
+yaprak|bitkilerin dallarında yetişen, genellikle yeşil, yassı organdır.
+çanta|eşya taşımak için kullanılan saplı ya da askılı kaptır.
+ayakkabı|ayağı korumak için giyilen giysidir.
+elbise|kadınların giydiği tek parça giysidir; genel olarak giysi anlamına da gelir.
+gömlek|yakalı, düğmeli, üst bedene giyilen giysidir.
+şapka|başı güneşten ve soğuktan korumak için giyilen başlıktır.
+telefon|uzaktaki biriyle sesli ya da yazılı iletişim kurmayı sağlayan araçtır.
+kalem|yazı yazmaya ya da çizim yapmaya yarayan araçtır.
+kağıt|üzerine yazı yazılan, ince yaprak biçiminde maddedir.
+resim|bir şeyin boya ya da kalemle yapılmış görüntüsüdür.
+müzik|seslerin uyum ve ritimle düzenlenmesinden doğan sanattır.
+oyun|eğlenmek için kurallara göre oynanan etkinliktir.
+şarkı|müzikle birlikte söylenen sözlü ezgidir.
+dil|insanların anlaşmak için kullandığı söz sistemidir; ağızdaki tat alma organıdır.
+kelime|tek başına bir anlam taşıyan ses ya da harf dizisidir.
+isim|bir kişiyi, yeri ya da şeyi belirtmek için kullanılan addır.
+soru|cevap almak amacıyla söylenen sözdür.
+cevap|bir soruya karşılık olarak verilen sözdür.
+renk|ışığın nesnelerden yansımasıyla gözde oluşan izlenimdir.
+hediye|birine sevgi ya da kutlama amacıyla verilen armağandır.
+doğum|bir canlının anne karnından dünyaya gelmesidir.
+aile|anne, baba ve çocuklardan oluşan topluluktur.
+yiyecek|canlıların beslenmek için yediği her türlü besindir.
+içmek|bir sıvıyı ağızdan yutmaktır.
+uyumak|gözleri kapayıp dinlenmek için bilinci kapalı duruma geçmektir.
+koşmak|hızlı adımlarla ilerlemektir.
+yürümek|ayakları sırayla atarak ilerlemektir.
+okumak|yazılı bir metni görerek anlamaktır.
+yazmak|harflerle bir şey kaydetmek ya da bir eser oluşturmaktır.
+görmek|gözle algılamaktır.
+duymak|sesleri kulakla algılamaktır.
+konuşmak|düşüncelerini sözle anlatmaktır.
+gelmek|bir yerden konuşulan yere doğru hareket etmektir.
+gitmek|bulunulan yerden başka bir yere doğru hareket etmektir.
+vermek|bir şeyi başkasına ulaştırmak ya da bırakmaktır.
+almak|bir şeyi elle tutup kendine geçirmektir.
+sevmek|birine ya da bir şeye sevgi ve bağlılık duymaktır.
+bilmek|bir konuda bilgi sahibi olmaktır.
+yapmak|bir şeyi meydana getirmek ya da gerçekleştirmektir.
+açmak|kapalı olan bir şeyi açık duruma getirmektir.
+kapatmak|açık olan bir şeyi kapalı duruma getirmektir.
+oynamak|eğlenmek için oyun ya da etkinlikle uğraşmaktır.
+şarkı söylemek|sesle bir ezgiyi sözleriyle seslendirmektir.
+yüzmek|suda kol ve bacak hareketleriyle ilerlemektir.
+uçmak|kanat ya da başka bir araçla havada hareket etmektir.
+beklemek|birinin gelmesini ya da bir şeyin olmasını ummaktır.
+satın almak|bir şeyi para karşılığında edinmektir.
+sormak|bir şeyi öğrenmek için soru yöneltmektir.
+yardım|güç durumdaki birine verilen destektir.
+evet|onaylama, kabul etme bildiren sözdür.
+hayır|olumsuz cevap veren, reddetme bildiren sözdür.
+merhaba|karşılaşıldığında söylenen selamlama sözüdür.
+teşekkürler|bir iyiliğe karşı minnet bildiren sözdür.
+lütfen|bir isteği kibarca belirtmek için kullanılan sözdür.
+hastane|hastaların muayene ve tedavi edildiği kurumdur.
+kütüphane|kitapların saklandığı ve okunduğu yerdir.
+restoran|para karşılığında yemek yenilen yerdir.
+market|yiyecek ve gündelik ihtiyaçların satıldığı mağazadır.
+havalimanı|uçakların kalkıp indiği, yolcuların karşılandığı yerdir.
+istasyon|trenlerin ya da otobüslerin durup yolcu aldığı yerdir.
+köprü|bir akarsuyun ya da vadinin iki yakasını birleştiren yapıdır.
+müze|sanat ve tarih eserlerinin sergilendiği kurumdur.
+tiyatro|oyunların sahnede seyirciye sunulduğu sanat ve yapıdır.
+sinema|filmlerin gösterildiği salon ya da film sanatıdır.
+park|şehirde dinlenmek için ayrılmış ağaçlı yeşil alandır.
+plaj|deniz kıyısında yüzülen ve güneşlenilen kumsaldır.
+otel|yolcuların para karşılığında konakladığı yapıdır.
+bilet|bir yere girmek ya da taşıta binmek için alınan kâğıttır.
+tatil|işe ya da okula ara verilen dinlenme dönemidir.
+seyahat|bir yerden başka bir yere yapılan yolculuktur.
+harita|yeryüzünün bir bölümünü küçültülmüş olarak gösteren çizimdir.
+ülke|sınırları belli, bir devletin egemenliğindeki topraktır.
+dünya|üzerinde yaşadığımız gezegendir.
